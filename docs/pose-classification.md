@@ -120,3 +120,55 @@ through pose extraction and CSV combination. The command does not require a
 known exercise label for the new video; it returns the predicted class and all
 six probabilities. This initial model has no trained unknown class or calibrated
 confidence threshold.
+
+## Feature-importance diagnostics
+
+```sh
+.venv/bin/python tools/pose/feature_importance.py
+```
+
+This loads the saved LSTM and its original split manifest, rebuilds inputs using
+the saved training-only preprocessing, and scores permutation importance on the
+nine **validation** chunks. It also fits a random forest on training-window
+summaries as a second model. It does not alter or refit the LSTM.
+
+For each numeric feature, its trajectory and validity indicator are permuted
+together across clips, preserving within-clip time order. All statistics for a
+forest feature move together. Scores cover individual features, six joint groups,
+and five feature families, using 20 repeated permutations. A larger mean drop in
+macro F1 indicates greater model reliance; groups overlap across different
+grouping schemes, so their scores are not additive.
+
+The forest uses 300 trees, minimum leaf size 3 and balanced class weights. Inputs
+are each feature's window mean, standard deviation, minimum, maximum and valid
+fraction, with training-only median imputation. Its built-in impurity scores are
+also exported, but these are training-based and can favor continuous variables.
+
+Outputs go under `data/processed/experiments/lstm_pilot_v2/feature_importance/`:
+`permutation_importance.csv`, `forest_impurity_importance.csv`, `summary.json`,
+`joint_importance.png`, and `family_importance.png`. Use a fresh `--output` folder
+when rerunning. The input landmark checksum must match the saved experiment.
+
+This is exploratory analysis: only nine validation chunks are available, features
+are correlated, and permutations can violate physical consistency. Scores measure
+reliance, not causal effects or the benefit of adding a feature. To select feature
+sets, retrain controlled ablations using validation results; do not repeatedly
+select features using final test scores. Built-in tree and permutation methods
+have different limitations; see [scikit-learn's guidance](https://scikit-learn.org/stable/modules/permutation_importance.html).
+
+
+## Group classification and exploration
+
+Install analysis dependencies with `.venv/bin/python -m pip install -r requirements-analysis.txt`.
+
+The current group baseline consumes nonoverlapping four-second snippets from the central 60% of each recording. It summarizes all native-rate extracted frames using 80 angle features, then trains a Random Forest with a whole-video holdout. This does not preserve within-snippet order. The next planned sequence experiment is a four-second CNN–LSTM using 120 temporal samples and landmark coordinates, following Zhao et al.; it is not implemented in this update. Native extraction remains at each source video's frame rate.
+
+```sh
+.venv/bin/python tools/pose/train_group_baseline.py --library data/processed/library/20261127T194602Z/landmarks --output data/processed/experiments/group_rf_baseline
+.venv/bin/python tools/pose/cluster_video_profiles.py --library data/processed/library/20261127T194602Z/landmarks --exclude-group bear --exclude-group lunge --output data/processed/experiments/video_profiles
+.venv/bin/python tools/pose/plot_video_clusters.py --input data/processed/experiments/video_profiles/video_clusters.csv --output data/processed/experiments/video_profiles/tsne_plotly.html
+```
+
+`plot_video_clusters.py` only renders saved coordinates and labels; it does not refit clustering or t-SNE. Video profiles use six angle-bin ratios, three percentiles, and standard deviation for each of eight angle measurements. The snapshot and exclusion files record which videos contribute. Dataset names, IDs, and group labels are metadata rather than clustering inputs. Generated datasets, trained models, and HTML outputs remain local. The baseline metrics, source/split manifest, and held-out video predictions are retained in `reports/group_rf_baseline/` for review.
+
+The library processor reads a fixed `input_manifest.json` of source paths and byte sizes under its `--output` directory. It checks existing extraction hashes/settings before skipping, writes progress to `status.json`, then combines landmarks and derives temporal features. Existing output directories with incompatible metadata require explicit handling rather than silent reuse.

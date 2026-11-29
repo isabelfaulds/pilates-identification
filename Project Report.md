@@ -42,13 +42,22 @@ Raw video → MediaPipe landmarks → angle and temporal features
 - Combined landmarks: `data/processed/landmarks.csv`
 - Landmarks with engineered features: `data/processed/features/frames.csv`
 
-The current dataset contains nine video sequences and 17,785 frame rows. These
+The processed training dataset contains nine video sequences and 17,785 frame rows. These
 rows are correlated observations, not 17,785 independent training examples.
 Landmark extraction, feature processing, and a preliminary six-class LSTM
 experiment are implemented. This experiment uses held-out sections of the same
 recordings; independent-recording evaluation remains future work.
 
-### Current Features
+### Feature Engineering
+
+
+| Feature | Captures |
+| --- | --- |
+| Joint angles | Body configuration |
+| Lagged angles | Previous configurations |
+| Trailing averages | Smoothed configuration |
+| Lagged averages | Previous smoothed configurations |
+| Angle change per second | Speed and direction of angle change |
 
 Each frame retains its video identity, timestamp, landmarks, and confidence
 information. Video names and IDs are metadata, not classifier inputs.
@@ -76,6 +85,15 @@ These features use current or past observations only. History resets between
 videos or annotated segments, across long frame gaps, and when an angle becomes
 invalid. Some features require up to 1.5 seconds of valid history to become
 available. Training and inference must use the same history and warm-up rules.
+
+#### Feature Importance
+
+![Joint-group feature importance for LSTM and random forest](docs/examples/joint-feature-importance.png)
+
+The chart shows the mean drop in validation macro F1 when all features for a joint
+are permuted together. Larger drops indicate greater model reliance. Error bars
+show variation across 20 permutations, not confidence intervals. Scores use nine
+validation snippets and are exploratory.
 
 ### Possible Additional Features
 
@@ -131,3 +149,118 @@ See [experiment details](docs/pose-classification.md) for commands, artifacts,
 class mappings and limitations.
 
 The small [pilot results snapshot](reports/lstm_pilot/README.md) is included in the repository; bulk data and trained model files remain local.
+
+### Exploratory Feature Importance
+
+Feature reliance was measured on the nine validation snippets using 20 repeated
+permutations. For the LSTM, each selected feature's full time sequence and its
+validity flag were moved together between snippets; time order was preserved.
+Joint groups move all angle, lag, average and rate features for that joint.
+Family groups move all features of one type.
+
+| Feature family | LSTM mean macro-F1 drop | Random forest mean macro-F1 drop |
+| --- | ---: | ---: |
+| Lagged angles | 0.375 | 0.210 |
+| Current joint angles | 0.344 | -0.010 |
+| Trailing averages | 0.256 | -0.004 |
+| Angle change per second | 0.164 | 0.053 |
+| Lagged averages | 0.134 | 0.039 |
+
+Larger positive drops indicate greater reliance by the fitted model. The LSTM's
+largest joint-group effects were right hip (0.415), left hip (0.392), and left
+elbow (0.328). The forest relied most on right hip (0.386) and right elbow (0.274).
+The forest uses window-level mean, standard deviation, minimum, maximum and valid
+fraction statistics, rather than the LSTM's ordered inputs.
+
+These scores do not prove that an added feature improves performance over a model
+retrained without it. Correlated features can substitute for each other, and
+permutation can create unrealistic combinations. Small negative values do not
+establish that a feature is harmful. Nine same-recording validation snippets are
+too few for stable rankings; permutation standard deviations are not population
+confidence intervals. Feature-set ablations should be compared on validation data
+before drawing conclusions, leaving a final independent test set untouched.
+
+### Name Analysis
+
+Exercise names often combine a core movement with equipment-position modifiers,
+support points, and additional actions. These parts may not contribute equally
+to the movement category.
+
+#### Reverse
+
+In this library's terminology, “reverse” means performing the position at the
+back end of the carriage. It may describe equipment position rather than a
+different movement family. We can compare matched exercises with and without
+“reverse” to test whether their angle patterns remain similar. A weak effect on
+angles is a hypothesis, not an established result; camera viewpoint and movement
+phase should be considered in the comparison.
+
+#### Giant
+
+“Giant” may have a limited contribution to the core movement category. We can
+compare matched variations to test whether it changes joint-angle ranges or
+motion patterns enough to justify a separate category. This remains a hypothesis.
+
+#### Example: Giant side plank elbow and foot leg raise
+
+- Core movement: side plank.
+- Modifier: giant.
+- Support points: elbow and foot.
+- Additional action: leg raise.
+
+For a broader movement label, side plank is the key phrase. The other components
+can remain separate tags rather than automatically becoming separate classes.
+Support points and the leg raise may still produce useful differences in the
+features or movement sequence.
+
+
+### Exploratory Two-Second Clustering
+
+The first run used the completed 172-video processing snapshot. After trimming the first 10 and last 5 seconds and filtering for landmark coverage, 170 videos contributed 2,892 non-overlapping two-second windows, capped at 20 per video. Exercise names, IDs, and name-derived groups were excluded from clustering inputs.
+
+Each window has 26 summary features: joint-angle means and standard deviations, mean absolute angle velocities, torso/body inclination, relative hip elevation, and ankle separation. Median imputation, percentile clipping, and standard scaling precede K-means. These summaries capture configuration and movement magnitude, but do not retain the order of frames within a window.
+
+Among 2–10 clusters, two had the highest silhouette score (0.348). The split primarily reflects lower versus higher angle variability and velocity: 2,452 windows versus 440. Both contain bear-related examples, so these clusters should not yet be labeled as exercise families. Tracking noise can also increase apparent motion. The assignments were identical across three additional random seeds, which checks initialization stability rather than semantic validity.
+
+![Two-second window clusters and video overview](docs/examples/clustering-2s.png)
+
+The left panel shows windows; the right shows each video's mean window position, colored by its most frequent cluster. PCA displays approximately 38% of feature variance in two dimensions; clustering uses the full standardized feature space. Video averages discard ordering and can conceal multiple movement phases. Candidate plots for 3–10 clusters and representative frames are saved alongside the experiment for further inspection.
+
+Run: `.venv/bin/python tools/pose/cluster_windows.py --library data/processed/library/20261122T180852Z/landmarks --output data/processed/experiments/clustering_2s_library`
+
+Outputs include `window_clusters.csv`, `video_clusters.csv` (cluster proportions per video), `window_features.csv`, candidate scores, plots, representative frames, and preprocessing parameters. Use a new output folder for another run.
+
+
+### Video-Level Angle Distributions
+
+This experiment represents each video with 72 features: six duration-weighted 30-degree bin ratios and the 10th, 50th, and 90th angle percentiles for each of six joint angles, torso inclination, and body inclination. It uses the central 60% of each video, retaining every available frame within that interval. Missing measurements do not enter the ratios or percentiles. Videos require at least 60% average valid coverage across the eight measurements and at least 10% for every measurement. No missing-value imputation is used. Names, IDs, and coverage values are metadata, not clustering inputs.
+
+Of 348 completed outputs in the snapshot, 165 passed the filters and 183 were excluded. This substantial exclusion can bias the sample toward well-tracked views. K-means runs on standardized features; among 2–10 clusters, two had the highest silhouette (0.206). Assignments were identical across three additional initialization seeds. Cluster 0 contains 113 videos and has horizontal-torso representatives such as Bear press and Bear wheelbarrow leg push. Cluster 1 contains 52 videos and has upright representatives such as Elevator split squat and Fifth lunge split squat. These are provisional interpretations, not verified categories.
+
+![Video-level angle profiles, t-SNE display](docs/examples/video-profile-tsne.png)
+
+Each point is one video. t-SNE is used only for display; clustering occurs in the 72-dimensional standardized feature space. Summaries discard temporal order and simultaneous joint relationships. Correlated ratio/percentile columns, rare bins, camera viewpoint, and tracking coverage can influence clusters. Candidate results for 3–10 clusters are also saved.
+
+Script: `tools/pose/cluster_video_profiles.py`. Outputs: `data/processed/experiments/video_profiles_72/`, including video_features.csv, video_clusters.csv, coverage.csv, excluded.json, preprocessing parameters, plots, and a standalone explore.html with hover names and clickable exercise links. Four unit tests check duration weighting, missing-value denominators, angle boundaries, and percentile summaries.
+
+
+### Joint Angle Variation
+
+Added duration-weighted population standard deviation (`std_deg`) for each of the six joint angles and torso/body inclination. The video profile now has 80 features. Standard deviation measures spread in degrees; it does not measure speed or preserve movement order. Invalid observations are excluded from both the weighted mean and variance. Camera changes and tracking noise can also increase variation.
+
+The comparison uses the same original 348-video snapshot and coverage thresholds, excluding bear and lunge groups as before. It retains 99 videos; the best silhouette score among 2–10 clusters selects 6 clusters. Outputs are under `data/processed/experiments/video_profiles_variation/`, including a separate Plotly HTML. The earlier 72-feature results remain available. Five feature tests pass, including a hand-calculated weighted standard deviation and zero variation for a constant angle.
+
+
+### First Group Classification Baseline
+
+Zhao et al. (2024) use four-second clips at 30 fps (120 frames), with 33 XYZ landmarks per frame and a CNN–LSTM. They split by video, holding out 25% for testing and 20% of the remaining training set for validation. Kim et al. (2023) acquire at 30 fps and classify single frames using 132 values (33 landmarks × XYZ and visibility), with dense layers of 128, 64, and 16 neurons. A moving average of the last ten predictions reduces flicker. Their joint angles and joint-distance changes support posture comparison and repetition counting, rather than the classifier input. Neither method section describes the angle-bin ratios or percentile features used in our exploratory pipeline, or a lower processing fps.
+
+Sources: [Zhao et al.](https://www.researchgate.net/publication/381024848_Classification_of_Pilates_Using_MediaPipe_and_Machine_Learning), [Kim et al.](https://link.springer.com/chapter/10.1007/978-3-031-43950-6_1).
+
+Our initial supervised baseline is a Random Forest using the 80 angle-distribution and standard-deviation features from nonoverlapping four-second snippets within the central 60% of each video. It uses all native-rate processed frames, duration-weighted; no additional fps subsampling or MediaPipe extraction is needed. This is a separate baseline, not a reproduction of either paper. Only groups with at least six recordings with usable snippets are retained. Elevator lunge is merged into lunge; ambiguous multi-group recordings are omitted. Training weights give equal total weight per video within each class and per class. Hyperparameters are fixed, without selecting on the test set.
+
+After coverage filtering, the initial three classes are bear, lunge, and quadruped kick. There are 70 training videos (402 snippets) and 24 held-out videos (111 snippets), split once by video with seed 42. No video IDs or exact source hashes overlap across train/test. Bear has 39 train/13 test videos; lunge 23/8; quadruped kick 8/3.
+
+Snippet accuracy is 90.1%, macro F1 0.781, compared with 64.0% accuracy for the most-frequent-class baseline. Averaging snippet probabilities within each test video gives 20/24 correct (83.3%), macro F1 0.726. Bear is correct for 11/13 videos, lunge 8/8, and quadruped kick 1/3. All four video errors confuse bear with quadruped kick. The small kick holdout and shared library/instructors limit interpretation; this does not demonstrate new-person generalization. Video-title labels and central trimming remain provisional, and there is no unknown class.
+
+Script: `tools/pose/train_group_baseline.py`. Outputs: `data/processed/experiments/group_rf_baseline/`, with the saved model, source/split manifest, clip features, per-clip/per-video predictions, metrics and confusion matrix. Seven focused tests covering profile features, label resolution and video splitting pass.

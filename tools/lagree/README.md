@@ -41,3 +41,27 @@ default to 0.
 See [the pose pipeline](../../docs/pose-pipeline.md). It processes all local
 videos under `data/raw/`, independently of the CSV download selections, and saves
 results under `data/processed/landmarks/`.
+
+## Slow, resumable catalog batch
+
+```sh
+node tools/lagree/download.cjs --first 100 --min-delay 30 --max-delay 44 --list
+node tools/lagree/download.cjs --first 100 --min-delay 30 --max-delay 44
+```
+
+Selects the first 100 catalog rows (alphabetical order), without changing the
+`training_data` selections. Existing nonempty files are skipped. Duplicate
+sanitized names receive a `__<video_id>` suffix. Files continue to save in
+`data/raw/`; the pose extractor recognizes the suffixed filenames.
+
+The batch waits a random integer number of seconds in the configured range
+between video attempts. This reduces request frequency; it does not guarantee
+that a site permits or accepts automation. HTTP 401/403/429, visible verification
+challenges, and other download errors stop the batch rather than retrying.
+
+Progress is written to `data/processed/download_batches/first_100/status.json`.
+It contains the PID, current phase, next download time, and per-video outcomes.
+The lock file prevents two copies of the same batch from running together. Use
+SIGINT/SIGTERM to stop; rerunning the command skips completed files and resumes
+remaining work. This does not download the whole library or change training
+labels automatically.

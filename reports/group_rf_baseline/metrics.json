@@ -1,0 +1,170 @@
+{
+  "snapshot_processed_videos": 389,
+  "classes": [
+    "bear",
+    "lunge",
+    "quadruped kick"
+  ],
+  "training_videos": 70,
+  "test_videos": 24,
+  "training_clips": 402,
+  "test_clips": 111,
+  "counts_by_group": {
+    "bear": {
+      "train_videos": 39,
+      "test_videos": 13
+    },
+    "lunge": {
+      "train_videos": 23,
+      "test_videos": 8
+    },
+    "quadruped kick": {
+      "train_videos": 8,
+      "test_videos": 3
+    }
+  },
+  "clip_accuracy": 0.9009009009009009,
+  "clip_macro_f1": 0.7813765182186234,
+  "majority_clip_accuracy": 0.6396396396396397,
+  "video_accuracy": 0.8333333333333334,
+  "video_macro_f1": 0.7264957264957266,
+  "video_report": {
+    "bear": {
+      "precision": 0.8461538461538461,
+      "recall": 0.8461538461538461,
+      "f1-score": 0.8461538461538461,
+      "support": 13.0
+    },
+    "lunge": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 8.0
+    },
+    "quadruped kick": {
+      "precision": 0.3333333333333333,
+      "recall": 0.3333333333333333,
+      "f1-score": 0.3333333333333333,
+      "support": 3.0
+    },
+    "accuracy": 0.8333333333333334,
+    "macro avg": {
+      "precision": 0.7264957264957266,
+      "recall": 0.7264957264957266,
+      "f1-score": 0.7264957264957266,
+      "support": 24.0
+    },
+    "weighted avg": {
+      "precision": 0.8333333333333334,
+      "recall": 0.8333333333333334,
+      "f1-score": 0.8333333333333334,
+      "support": 24.0
+    }
+  },
+  "video_confusion_matrix": [
+    [
+      11,
+      0,
+      2
+    ],
+    [
+      0,
+      8,
+      0
+    ],
+    [
+      2,
+      0,
+      1
+    ]
+  ],
+  "features": [
+    "left_elbow_angle_ratio_0_30",
+    "left_elbow_angle_ratio_30_60",
+    "left_elbow_angle_ratio_60_90",
+    "left_elbow_angle_ratio_90_120",
+    "left_elbow_angle_ratio_120_150",
+    "left_elbow_angle_ratio_150_180",
+    "left_elbow_angle_p10_deg",
+    "left_elbow_angle_p50_deg",
+    "left_elbow_angle_p90_deg",
+    "left_elbow_angle_std_deg",
+    "right_elbow_angle_ratio_0_30",
+    "right_elbow_angle_ratio_30_60",
+    "right_elbow_angle_ratio_60_90",
+    "right_elbow_angle_ratio_90_120",
+    "right_elbow_angle_ratio_120_150",
+    "right_elbow_angle_ratio_150_180",
+    "right_elbow_angle_p10_deg",
+    "right_elbow_angle_p50_deg",
+    "right_elbow_angle_p90_deg",
+    "right_elbow_angle_std_deg",
+    "left_knee_angle_ratio_0_30",
+    "left_knee_angle_ratio_30_60",
+    "left_knee_angle_ratio_60_90",
+    "left_knee_angle_ratio_90_120",
+    "left_knee_angle_ratio_120_150",
+    "left_knee_angle_ratio_150_180",
+    "left_knee_angle_p10_deg",
+    "left_knee_angle_p50_deg",
+    "left_knee_angle_p90_deg",
+    "left_knee_angle_std_deg",
+    "right_knee_angle_ratio_0_30",
+    "right_knee_angle_ratio_30_60",
+    "right_knee_angle_ratio_60_90",
+    "right_knee_angle_ratio_90_120",
+    "right_knee_angle_ratio_120_150",
+    "right_knee_angle_ratio_150_180",
+    "right_knee_angle_p10_deg",
+    "right_knee_angle_p50_deg",
+    "right_knee_angle_p90_deg",
+    "right_knee_angle_std_deg",
+    "left_hip_angle_ratio_0_30",
+    "left_hip_angle_ratio_30_60",
+    "left_hip_angle_ratio_60_90",
+    "left_hip_angle_ratio_90_120",
+    "left_hip_angle_ratio_120_150",
+    "left_hip_angle_ratio_150_180",
+    "left_hip_angle_p10_deg",
+    "left_hip_angle_p50_deg",
+    "left_hip_angle_p90_deg",
+    "left_hip_angle_std_deg",
+    "right_hip_angle_ratio_0_30",
+    "right_hip_angle_ratio_30_60",
+    "right_hip_angle_ratio_60_90",
+    "right_hip_angle_ratio_90_120",
+    "right_hip_angle_ratio_120_150",
+    "right_hip_angle_ratio_150_180",
+    "right_hip_angle_p10_deg",
+    "right_hip_angle_p50_deg",
+    "right_hip_angle_p90_deg",
+    "right_hip_angle_std_deg",
+    "torso_inclination_ratio_0_30",
+    "torso_inclination_ratio_30_60",
+    "torso_inclination_ratio_60_90",
+    "torso_inclination_ratio_90_120",
+    "torso_inclination_ratio_120_150",
+    "torso_inclination_ratio_150_180",
+    "torso_inclination_p10_deg",
+    "torso_inclination_p50_deg",
+    "torso_inclination_p90_deg",
+    "torso_inclination_std_deg",
+    "body_inclination_ratio_0_30",
+    "body_inclination_ratio_30_60",
+    "body_inclination_ratio_60_90",
+    "body_inclination_ratio_90_120",
+    "body_inclination_ratio_120_150",
+    "body_inclination_ratio_150_180",
+    "body_inclination_p10_deg",
+    "body_inclination_p50_deg",
+    "body_inclination_p90_deg",
+    "body_inclination_std_deg"
+  ],
+  "method": "Random forest, four-second nonoverlapping windows in central 60%, native-frame duration-weighted angle profiles, per-video/per-class equal training weight, seed42 whole-video stratified holdout. Classes with <6 valid videos omitted. Elevator merged into lunge; ambiguous multi-group clips omitted.",
+  "limitations": [
+    "Video-title labels and central trimming not frame verified.",
+    "Same library/instructors may occur on both sides; this does not establish new-person generalization.",
+    "Only groups meeting coverage/count thresholds included; no unknown class.",
+    "No temporal ordering in these 80 features; this baseline is not a reproduction of either paper."
+  ]
+}

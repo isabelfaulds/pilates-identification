@@ -1,0 +1,4 @@
+-r requirements-training.txt
+matplotlib==3.11.2
+plotly==7.2.0
+dtaidistance==2.5.1
