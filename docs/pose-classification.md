@@ -187,3 +187,19 @@ TimeDistributed Conv1D layers learn features over the landmark axis per frame; a
 ```
 
 Outputs include the Keras model, preprocessing parameters, clip split/coverage manifest, history, held-out clip/video predictions and metrics. Generated files remain under the ignored experiment directory. Validation is withheld from the forest's original training pool, and confidence exclusions can change the usable clips, so model scores are not a strictly identical-data comparison.
+
+
+## Selected-category sequence runs
+
+The category-level `output/lagree/category_counts.csv` now owns the `use_in_training` selection. Refresh it with `tools/lagree/category_counts.py`; selections persist by category name. The exercise catalog's `ignore=1` excludes a recording from new training datasets. Multi-label overlaps among selected categories are also excluded.
+
+```sh
+.venv/bin/python tools/lagree/category_counts.py
+.venv/bin/python tools/pose/prepare_group_sequences.py --library data/processed/library/20261127T194602Z/landmarks --output data/processed/experiments/selected_groups_inputs
+.venv/bin/python tools/pose/train_group_cnn_lstm.py --library data/processed/library/20261127T194602Z/landmarks --baseline data/processed/experiments/selected_groups_inputs --output data/processed/experiments/selected_groups_model
+.venv/bin/python tools/pose/summarize_sequence_run.py data/processed/experiments/selected_groups_model
+```
+
+Preparation freezes the catalog and source selection, requires strictly more than ten processed non-ignored recordings per selected category, and caps bear at twenty explicitly listed basic/press/pulse/extended variants. Coordinate coverage can reduce usable counts afterward. This is name-based selection, not visual verification. Full videos are extracted; snippet preparation uses whole recordings under 30 seconds and the central 60% otherwise. The saved clip and video manifests make training independent of later catalog edits. `--baseline` names the input-manifest directory; it need not contain a trained Random Forest.
+
+The five-class rerun artifacts in `reports/selected_groups_cnn_lstm_v2/` document 20/21 held-out videos correct, including 3/4 quadruped kicks. The expanded eight-class run remains local while training; its results are not substituted for the completed five-class metrics.

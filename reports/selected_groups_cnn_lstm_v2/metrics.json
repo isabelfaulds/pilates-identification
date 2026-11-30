@@ -1,0 +1,114 @@
+{
+  "classes": [
+    "abdominal crunch",
+    "bear",
+    "elevator lunge",
+    "quadruped kick",
+    "side plank"
+  ],
+  "split_clips": {
+    "train": 405,
+    "validation": 128,
+    "test": 196
+  },
+  "split_videos": {
+    "train": 43,
+    "validation": 13,
+    "test": 21
+  },
+  "epochs": 24,
+  "clip_accuracy": 0.9285714285714286,
+  "clip_macro_f1": 0.9338647802235567,
+  "video_accuracy": 0.9523809523809523,
+  "video_macro_f1": 0.9532467532467532,
+  "video_report": {
+    "abdominal crunch": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "bear": {
+      "precision": 0.8333333333333334,
+      "recall": 1.0,
+      "f1-score": 0.9090909090909091,
+      "support": 5.0
+    },
+    "elevator lunge": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 4.0
+    },
+    "quadruped kick": {
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1-score": 0.8571428571428571,
+      "support": 4.0
+    },
+    "side plank": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 5.0
+    },
+    "accuracy": 0.9523809523809523,
+    "macro avg": {
+      "precision": 0.9666666666666668,
+      "recall": 0.95,
+      "f1-score": 0.9532467532467532,
+      "support": 21.0
+    },
+    "weighted avg": {
+      "precision": 0.9603174603174603,
+      "recall": 0.9523809523809523,
+      "f1-score": 0.9511440940012369,
+      "support": 21.0
+    }
+  },
+  "video_confusion_matrix": [
+    [
+      3,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      4,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      3,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      5
+    ]
+  ],
+  "skipped_clips": 0,
+  "limitations": [
+    "Small same-library pilot; not unseen-person evaluation.",
+    "Central trim and title-derived group labels not frame verified.",
+    "Inspired by Zhao, not exact reproduction: smaller model, world-coordinate normalization, confidence masking and training-only imputation.",
+    "Same source holdout as forest, but coverage exclusions and validation withholding change usable data.",
+    "Missing coordinates imputed without explicit model mask; camera cuts and left/right errors may matter."
+  ]
+}

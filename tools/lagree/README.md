@@ -65,3 +65,23 @@ The lock file prevents two copies of the same batch from running together. Use
 SIGINT/SIGTERM to stop; rerunning the command skips completed files and resumes
 remaining work. This does not download the whole library or change training
 labels automatically.
+
+## Category counts
+
+Refresh `output/lagree/category_counts.csv` after changing catalog labels and before
+reading its counts:
+
+```sh
+.venv/bin/python tools/lagree/category_counts.py
+```
+
+Each video counts once per distinct group. `uncategorized` counts videos with no
+group label, so the sum of all rows can exceed the number of catalog videos.
+The catalog remains the source of truth; this CSV is a derived snapshot.
+
+`use_in_training` is a category-level selection: `1` means selected and `0`
+means not selected. Refresh preserves selections by category name; new categories
+start at `0`. This is separate from the per-video `training_data` download flag.
+Existing training scripts do not yet consume this category selection.
+
+The per-video catalog `ignore` column marks training exclusions (`1`/`0`) and is preserved by exercise ID during refresh. It does not delete raw videos or stop landmark extraction. Group counts include ignored videos.

@@ -11,7 +11,10 @@ ROOT = Path(__file__).resolve().parents[2]
 
 
 def combine_csvs(input_dir, output):
-    sources = sorted(input_dir.glob('*/frames.csv'))
+    sources = sorted(
+        source for source in input_dir.glob('*/frames.csv')
+        if not source.parent.name.startswith('.')
+    )
     if not sources:
         raise ValueError(f'No per-video frames.csv files under {input_dir}')
     output.parent.mkdir(parents=True, exist_ok=True)

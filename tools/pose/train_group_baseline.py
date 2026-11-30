@@ -34,7 +34,7 @@ def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--library',type=Path,required=True);p.add_argument('--output',type=Path,required=True);p.add_argument('--catalog',type=Path,default=Path('output/lagree/micro-exercises.csv'));args=p.parse_args();args.output.mkdir(parents=True,exist_ok=True)
     catalog={r['id']:r for r in csv.DictReader(args.catalog.open())};paths=sorted(x for x in args.library.glob('*/summary.json') if (x.parent/'sequence.npz').is_file());videos=[];clips=[];excluded=[]
     for path in paths:
-        s=json.loads(path.read_text());row=catalog.get(s['video_id']);group=resolve_group(row['group']) if row else None
+        s=json.loads(path.read_text());row=catalog.get(s['video_id']);group=resolve_group(row['group']) if row and row.get('ignore', '0') != '1' else None
         if group is None:continue
         with np.load(path.parent/'sequence.npz',allow_pickle=False) as d:
             t=d['timestamp_s'];step=float(np.median(np.diff(t)));duration=float(t[-1]+step)

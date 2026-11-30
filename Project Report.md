@@ -273,3 +273,28 @@ The sequence model uses 120 temporal samples × 33 landmarks × XYZ per four-sec
 Early stopping finished after 18 epochs. Held-out clip accuracy is 89.1%, macro F1 0.669. Averaging clip probabilities per video gives 21/24 correct (87.5%) and macro F1 0.617: bear 13/13, lunge 8/8, quadruped kick 0/3. One kick video is predicted bear and two are predicted lunge. The Random Forest has lower overall video accuracy (83.3%) but higher macro F1 (0.726). The CNN–LSTM therefore does not improve performance across all groups. Differences in validation withholding and one coverage exclusion also limit a direct model comparison.
 
 The next diagnostic is to inspect the kick holdout and its landmark coverage, labels, and predictions. The test split should remain fixed; repeated model selection should use validation data rather than these test results. This remains a small same-library evaluation with no unknown class or verified frame-level labels. Four sequence/split tests and the complete 50-test Python suite pass. Review artifacts are under `reports/group_cnn_lstm/`; the model and generated coordinates remain local.
+
+
+### Excluding Ambiguous Multi-Label Videos
+
+For the initial single-label classifier, we exclude videos that belong to more than one selected training category. Combination exercises may contain different movement phases, so assigning their entire sequence to one category would introduce ambiguous supervision. Catalog group labels are retained for reference, while a per-video `ignore` column records exclusion (`1` = exclude from training, `0` = not explicitly excluded). Category-level `use_in_training` remains a separate selection. Category counts describe all labeled catalog videos, including ignored examples; actual training counts must apply the ignore flag and coverage filters.
+
+The initially excluded videos are Bear plank to pike combo (bear + plank to pike), Cobra plank to pike push up bear combo (bear + plank to pike), and Pissing bear froggy kick alt static (bear + quadruped kick). Future training-set construction should also reject any newly ambiguous overlap among selected categories. Previously saved experiment manifests and metrics remain historical snapshots.
+
+
+### Selected Categories: Second Sequence Run
+
+A new four-second CNN–LSTM run uses categories selected in `category_counts.csv` with strictly more than ten completed non-ignored, unambiguous recordings at snapshot time. Eligible categories are abdominal crunch, bear, Elevator lunge, quadruped kick and side plank. Plank to pike has exactly ten after ignored combinations are excluded, so is omitted; skating and runner lunge also have insufficient processed recordings in this snapshot.
+
+Bear is capped at 20 explicitly listed basic/press/pulse/extended examples, chosen by names rather than visual review. One abdominal-crunch recording fails the coordinate-coverage threshold, leaving 10 abdominal crunch, 20 bear, 15 Elevator lunge, 14 quadruped kick and 18 side plank videos. This gives 77 usable recordings and 729 nonoverlapping four-second snippets: 405 training, 128 validation and 196 test. All snippets from a video stay in one split; exact source hashes are disjoint across splits. Videos under 30 seconds use the full available interval; longer recordings use the central 60%. Full-video extraction is unchanged.
+
+Inputs and catalog snapshot are frozen in `data/processed/experiments/selected_groups_v2_inputs/`; training outputs are in `data/processed/experiments/selected_groups_cnn_lstm_v2/`. A supervisor records completion/failure and automatically writes learning curves, a held-out video confusion matrix, and README after training. Results are pending; the existing three-class metrics do not describe this new run. The background extraction queue continues prioritizing the remaining selected videos, followed by the rest of the library.
+
+
+### Completed Extraction and Expanded Eight-Category Run
+
+All 1,160 videos finished landmark extraction and the combined CSV/temporal feature stages completed. Final combination initially encountered a hidden directory left by an interrupted extraction; the combiner now skips hidden staging directories while continuing to validate visible completed sequences. A regression test covers this case.
+
+The five-class selected-group run completed after 24 epochs with 92.9% held-out clip accuracy, macro F1 0.934, and 20/21 videos correct (95.2%), video macro F1 0.953. One quadruped-kick video was predicted as bear. All three abdominal-crunch, five bear, four Elevator-lunge and five side-plank test videos were correct; quadruped kick was correct for 3/4. This small same-library test does not establish unseen-person performance.
+
+With full extraction available, a fresh dataset includes all eight selected categories. After coordinate-coverage filtering: abdominal crunch 21, bear 20, Elevator lunge 15, plank to pike 25, quadruped kick 14, runner lunge 46, side plank 71 and skating 14. The same name-selected 20 bears are retained. This gives 226 videos and 2,102 four-second snippets. Ignored multi-label recordings remain excluded. The model and preprocessing are unchanged, with whole-video train/validation/test separation, validation-loss early stopping and an unchanged 40-epoch maximum. Inputs are frozen at `data/processed/experiments/selected_groups_v3_inputs/`; outputs go to `data/processed/experiments/selected_groups_cnn_lstm_v3/`. The expanded class set and new split prevent a direct accuracy comparison with v2. Results are pending.
