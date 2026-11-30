@@ -88,7 +88,10 @@ async function main() {
     const rows = [...records.values()].sort((a,b) => a.name.localeCompare(b.name) || a.id.localeCompare(b.id));
     const groupRules = [
       [/bear/i, 'bear'],
+      [/pigeon/i, 'pigeon stretch'],
+      [/froggy|donkey kick/i, 'quadruped kick'],
       [/elevator/i, 'elevator lunge'],
+      [/lunge|escalator/i, 'lunge'],
       [/plank to pike/i, 'plank to pike'],
       [/spider kick/i, 'spider kick'],
       [/standing (?:inner|outer) thighs?/i, 'standing thigh'],

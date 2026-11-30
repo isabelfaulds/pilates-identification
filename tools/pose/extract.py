@@ -44,7 +44,8 @@ def filename(name):
 
 
 def metadata_for(video, catalog):
-    matches = [row for row in catalog if filename(row['name']) == video.name]
+    matches = [row for row in catalog if filename(row['name']) == video.name or
+               filename(row['name']).removesuffix('.mp4') + '__' + row.get('id','') + '.mp4' == video.name]
     if len(matches) > 1:
         raise ValueError(f'Ambiguous catalog name: {video.name}')
     if matches:

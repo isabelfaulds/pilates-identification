@@ -222,7 +222,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/08iGNrmM",
-      "group": "",
+      "group": "quadruped kick",
       "training_data": 0
     },
     {
@@ -244,7 +244,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/M12GH2iW",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -255,7 +255,7 @@
       "machine": "Micro",
       "body_position": "Back",
       "url": "https://www.lagreeod.com/exercises/8dO4qCX2",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -266,7 +266,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/BBUOPk7O",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -1146,7 +1146,7 @@
       "machine": "Micro",
       "body_position": "Front",
       "url": "https://www.lagreeod.com/exercises/nJlVRhR4",
-      "group": "",
+      "group": "quadruped kick",
       "training_data": 0
     },
     {
@@ -1168,7 +1168,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/9uiKXYvG",
-      "group": "",
+      "group": "quadruped kick",
       "training_data": 0
     },
     {
@@ -1179,7 +1179,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/A3wc9bbe",
-      "group": "",
+      "group": "quadruped kick",
       "training_data": 0
     },
     {
@@ -1190,7 +1190,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/mFfBEC8u",
-      "group": "",
+      "group": "quadruped kick",
       "training_data": 0
     },
     {
@@ -1256,7 +1256,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/jMjQb1wQ",
-      "group": "elevator lunge",
+      "group": "elevator lunge; lunge",
       "training_data": 1
     },
     {
@@ -1267,7 +1267,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/VSfgWIPX",
-      "group": "elevator lunge",
+      "group": "elevator lunge; lunge",
       "training_data": 0
     },
     {
@@ -1278,7 +1278,7 @@
       "machine": "Micro",
       "body_position": "Front",
       "url": "https://www.lagreeod.com/exercises/xfZFJYro",
-      "group": "elevator lunge",
+      "group": "elevator lunge; lunge",
       "training_data": 0
     },
     {
@@ -1289,7 +1289,7 @@
       "machine": "Micro",
       "body_position": "Front",
       "url": "https://www.lagreeod.com/exercises/m5BmmjJ8",
-      "group": "elevator lunge",
+      "group": "elevator lunge; lunge",
       "training_data": 0
     },
     {
@@ -1300,7 +1300,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/gKL8VOgx",
-      "group": "elevator lunge",
+      "group": "elevator lunge; lunge",
       "training_data": 0
     },
     {
@@ -1311,7 +1311,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/pZiK2TXW",
-      "group": "elevator lunge",
+      "group": "elevator lunge; lunge",
       "training_data": 0
     },
     {
@@ -1322,7 +1322,7 @@
       "machine": "Micro",
       "body_position": "Front",
       "url": "https://www.lagreeod.com/exercises/9U5lkANG",
-      "group": "elevator lunge",
+      "group": "elevator lunge; lunge",
       "training_data": 0
     },
     {
@@ -1333,7 +1333,7 @@
       "machine": "Micro",
       "body_position": "Front",
       "url": "https://www.lagreeod.com/exercises/H5sESMJO",
-      "group": "elevator lunge",
+      "group": "elevator lunge; lunge",
       "training_data": 0
     },
     {
@@ -1344,7 +1344,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/dyYV80Yz",
-      "group": "elevator lunge",
+      "group": "elevator lunge; lunge",
       "training_data": 0
     },
     {
@@ -1355,7 +1355,7 @@
       "machine": "Micro",
       "body_position": "Front",
       "url": "https://www.lagreeod.com/exercises/YEMC5OsE",
-      "group": "elevator lunge",
+      "group": "elevator lunge; lunge",
       "training_data": 0
     },
     {
@@ -1388,7 +1388,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/ymIrDcfY",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -1399,7 +1399,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/ggmUkeTy",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -1410,7 +1410,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/rUQB46II",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -1421,7 +1421,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/qdl5hEev",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -1432,7 +1432,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/wUXyp7lk",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -1443,7 +1443,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/Wz1L908R",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -1454,7 +1454,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/0rrF6G5D",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -1465,7 +1465,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/Hdl8cVek",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -1476,7 +1476,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/6QywtwBh",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -1487,7 +1487,7 @@
       "machine": "Micro",
       "body_position": "Front",
       "url": "https://www.lagreeod.com/exercises/tKjlxI0D",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -1498,7 +1498,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/rwk8ncOc",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -1509,7 +1509,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/y6MZ0GRp",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -1520,7 +1520,7 @@
       "machine": "Micro",
       "body_position": "Front",
       "url": "https://www.lagreeod.com/exercises/AOkgh0vG",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -1531,7 +1531,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/K1XLQhiR",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -1542,7 +1542,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/DJrybCPO",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -1553,7 +1553,7 @@
       "machine": "Micro",
       "body_position": "Front",
       "url": "https://www.lagreeod.com/exercises/NVc0oRjc",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -1564,7 +1564,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/RxudI7Tc",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -1575,7 +1575,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/MuL7dU7D",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -1586,7 +1586,7 @@
       "machine": "Micro",
       "body_position": "Front",
       "url": "https://www.lagreeod.com/exercises/zJUqrRZa",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -1597,7 +1597,7 @@
       "machine": "Micro",
       "body_position": "Front",
       "url": "https://www.lagreeod.com/exercises/f0xI6VVV",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -1729,7 +1729,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/zFXTLPY3",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -1740,7 +1740,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/4q3ZPRNi",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -1751,7 +1751,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/G9TtGuWM",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -1762,7 +1762,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/XK33gDAS",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -1773,7 +1773,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/JqkOGVLs",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -1784,7 +1784,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/8WXwfzvM",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -1795,7 +1795,7 @@
       "machine": "Micro",
       "body_position": "Back",
       "url": "https://www.lagreeod.com/exercises/cRw6rX8t",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -1806,7 +1806,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/YIYhOhLc",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -1817,7 +1817,7 @@
       "machine": "Micro",
       "body_position": "Back",
       "url": "https://www.lagreeod.com/exercises/gKOt44Oq",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -1828,7 +1828,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/MgQtsGgh",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -1839,7 +1839,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/4evB95DE",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -1850,7 +1850,7 @@
       "machine": "Micro",
       "body_position": "Back",
       "url": "https://www.lagreeod.com/exercises/t19LfLCF",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -1861,7 +1861,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/rCilRsjX",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -1872,7 +1872,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/T69qnzGI",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -1883,7 +1883,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/Yrjv8tWt",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -1894,7 +1894,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/WEX9bGx1",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -1905,7 +1905,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/A2MrYuMi",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -1916,7 +1916,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/WrWbDz6Z",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -1927,7 +1927,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/iW42seHM",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -1982,7 +1982,7 @@
       "machine": "Micro",
       "body_position": "Front",
       "url": "https://www.lagreeod.com/exercises/pBQNKQB4",
-      "group": "",
+      "group": "quadruped kick",
       "training_data": 0
     },
     {
@@ -1993,7 +1993,7 @@
       "machine": "Micro",
       "body_position": "Back",
       "url": "https://www.lagreeod.com/exercises/DN5juReE",
-      "group": "",
+      "group": "quadruped kick",
       "training_data": 0
     },
     {
@@ -2004,7 +2004,7 @@
       "machine": "Micro",
       "body_position": "Back",
       "url": "https://www.lagreeod.com/exercises/8jQKWb7p",
-      "group": "",
+      "group": "quadruped kick",
       "training_data": 0
     },
     {
@@ -2015,7 +2015,7 @@
       "machine": "Micro",
       "body_position": "Back",
       "url": "https://www.lagreeod.com/exercises/y519I2PH",
-      "group": "",
+      "group": "quadruped kick",
       "training_data": 0
     },
     {
@@ -2026,7 +2026,7 @@
       "machine": "Micro",
       "body_position": "Back",
       "url": "https://www.lagreeod.com/exercises/pzMTUcs0",
-      "group": "",
+      "group": "quadruped kick",
       "training_data": 0
     },
     {
@@ -2037,7 +2037,7 @@
       "machine": "Micro",
       "body_position": "Back",
       "url": "https://www.lagreeod.com/exercises/8xPLaxYx",
-      "group": "",
+      "group": "quadruped kick",
       "training_data": 0
     },
     {
@@ -2048,7 +2048,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/zK5OT0zr",
-      "group": "",
+      "group": "quadruped kick",
       "training_data": 0
     },
     {
@@ -2180,7 +2180,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/2L8vwYpm",
-      "group": "",
+      "group": "quadruped kick",
       "training_data": 0
     },
     {
@@ -2191,7 +2191,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/BrTfHrxI",
-      "group": "",
+      "group": "quadruped kick",
       "training_data": 0
     },
     {
@@ -2202,7 +2202,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/mtLoaWkW",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -2213,7 +2213,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/A42bttNk",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -2224,7 +2224,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/kq9bNjRP",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -2235,7 +2235,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/gKbvXAWq",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -2246,7 +2246,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/NCIhCQI6",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -2257,7 +2257,7 @@
       "machine": "Micro",
       "body_position": "Front",
       "url": "https://www.lagreeod.com/exercises/O1Rh8gmQ",
-      "group": "",
+      "group": "pigeon stretch",
       "training_data": 0
     },
     {
@@ -3346,7 +3346,7 @@
       "machine": "Micro",
       "body_position": "Front",
       "url": "https://www.lagreeod.com/exercises/OzEsLIwm",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -3357,7 +3357,7 @@
       "machine": "Micro",
       "body_position": "Front",
       "url": "https://www.lagreeod.com/exercises/Yk63atG5",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -3368,7 +3368,7 @@
       "machine": "Micro",
       "body_position": "Front",
       "url": "https://www.lagreeod.com/exercises/8LRuZ9Mq",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -4902,7 +4902,7 @@
     },
     {
       "id": "fkrN8Nyn",
-      "name": "Mega ”4” quad cross over stretch",
+      "name": "Mega \u201d4\u201d quad cross over stretch",
       "duration": "01:07",
       "difficulty": "Intermediate",
       "machine": "Micro",
@@ -5359,7 +5359,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/PFjDOfES",
-      "group": "",
+      "group": "pigeon stretch",
       "training_data": 0
     },
     {
@@ -5381,7 +5381,7 @@
       "machine": "Micro",
       "body_position": "Front",
       "url": "https://www.lagreeod.com/exercises/p9EZUmfG",
-      "group": "bear",
+      "group": "bear; quadruped kick",
       "training_data": 0
     },
     {
@@ -6481,7 +6481,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/tSCKuQEt",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -6525,7 +6525,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/ehoWL0PS",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -6536,7 +6536,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/ndqxJXkK",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -6547,7 +6547,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/ARWiZd72",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -8076,7 +8076,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/6HEko7Ec",
-      "group": "",
+      "group": "pigeon stretch",
       "training_data": 0
     },
     {
@@ -8549,7 +8549,7 @@
       "machine": "Micro",
       "body_position": "Front",
       "url": "https://www.lagreeod.com/exercises/MkEo6VmD",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -8560,7 +8560,7 @@
       "machine": "Micro",
       "body_position": "Front",
       "url": "https://www.lagreeod.com/exercises/CYYZKabB",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -8571,7 +8571,7 @@
       "machine": "Micro",
       "body_position": "Front",
       "url": "https://www.lagreeod.com/exercises/ZkA9rO2O",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -8582,7 +8582,7 @@
       "machine": "Micro",
       "body_position": "Front",
       "url": "https://www.lagreeod.com/exercises/tBLyLLc3",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -8593,7 +8593,7 @@
       "machine": "Micro",
       "body_position": "Front",
       "url": "https://www.lagreeod.com/exercises/NYWf7guL",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -8604,7 +8604,7 @@
       "machine": "Micro",
       "body_position": "Front",
       "url": "https://www.lagreeod.com/exercises/UG0CougU",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -8615,7 +8615,7 @@
       "machine": "Micro",
       "body_position": "Front",
       "url": "https://www.lagreeod.com/exercises/BItJszsR",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -9341,7 +9341,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/oKO48hDp",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -9352,7 +9352,7 @@
       "machine": "Micro",
       "body_position": "Back",
       "url": "https://www.lagreeod.com/exercises/kTS5b6rA",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -9363,7 +9363,7 @@
       "machine": "Micro",
       "body_position": "Back",
       "url": "https://www.lagreeod.com/exercises/kWCmNH3q",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -9374,7 +9374,7 @@
       "machine": "Micro",
       "body_position": "Back",
       "url": "https://www.lagreeod.com/exercises/p24iXGSi",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -9385,7 +9385,7 @@
       "machine": "Micro",
       "body_position": "Back",
       "url": "https://www.lagreeod.com/exercises/DXdWO5sZ",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -9396,7 +9396,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/TO2u9u6f",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -9407,7 +9407,7 @@
       "machine": "Micro",
       "body_position": "Back",
       "url": "https://www.lagreeod.com/exercises/a0KNvsQ8",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -9418,7 +9418,7 @@
       "machine": "Micro",
       "body_position": "Back",
       "url": "https://www.lagreeod.com/exercises/F6OxfblD",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -9429,7 +9429,7 @@
       "machine": "Micro",
       "body_position": "Back",
       "url": "https://www.lagreeod.com/exercises/1hNvwYBM",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -9440,7 +9440,7 @@
       "machine": "Micro",
       "body_position": "Back",
       "url": "https://www.lagreeod.com/exercises/bv0g6TvW",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -9451,7 +9451,7 @@
       "machine": "Micro",
       "body_position": "Back",
       "url": "https://www.lagreeod.com/exercises/lKA7Nh5b",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -9462,7 +9462,7 @@
       "machine": "Micro",
       "body_position": "Back",
       "url": "https://www.lagreeod.com/exercises/farjDRMP",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -9473,7 +9473,7 @@
       "machine": "Micro",
       "body_position": "Back",
       "url": "https://www.lagreeod.com/exercises/jNQxx8kK",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -9484,7 +9484,7 @@
       "machine": "Micro",
       "body_position": "Back",
       "url": "https://www.lagreeod.com/exercises/VUJWctmJ",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -9693,7 +9693,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/zfNkjOYE",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -9704,7 +9704,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/GhxGIAOe",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -9715,7 +9715,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/S2WvHAPe",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -9726,7 +9726,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/Evy6HYaJ",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -9737,7 +9737,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/BRvZSWk8",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -9748,7 +9748,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/vfGbgTBs",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -9759,7 +9759,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/X9AthKfS",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -9770,7 +9770,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/4GVvIKiq",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -9781,7 +9781,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/ALHHs49D",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -9792,7 +9792,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/iVkpJpyQ",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -9803,7 +9803,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/aO4F7T3P",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -9814,7 +9814,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/6VI5yzmc",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -9825,7 +9825,7 @@
       "machine": "Micro",
       "body_position": "Front",
       "url": "https://www.lagreeod.com/exercises/011pdrWS",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -9836,7 +9836,7 @@
       "machine": "Micro",
       "body_position": "Front",
       "url": "https://www.lagreeod.com/exercises/NK7XzULx",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -9847,7 +9847,7 @@
       "machine": "Micro",
       "body_position": "Front",
       "url": "https://www.lagreeod.com/exercises/1QUrNWy9",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -9858,7 +9858,7 @@
       "machine": "Micro",
       "body_position": "Front",
       "url": "https://www.lagreeod.com/exercises/5MlrQ3p9",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -9869,7 +9869,7 @@
       "machine": "Micro",
       "body_position": "Front",
       "url": "https://www.lagreeod.com/exercises/OTaBQQi0",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -9880,7 +9880,7 @@
       "machine": "Micro",
       "body_position": "Front",
       "url": "https://www.lagreeod.com/exercises/osZhEseY",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -9891,7 +9891,7 @@
       "machine": "Micro",
       "body_position": "Front",
       "url": "https://www.lagreeod.com/exercises/1uTm6HbB",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -9902,7 +9902,7 @@
       "machine": "Micro",
       "body_position": "Front",
       "url": "https://www.lagreeod.com/exercises/XgyhBrbX",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -9913,7 +9913,7 @@
       "machine": "Micro",
       "body_position": "Front",
       "url": "https://www.lagreeod.com/exercises/cFLeWYAS",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -9924,7 +9924,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/NQmILhT4",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -9935,7 +9935,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/jM0qjtTH",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -9946,7 +9946,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/u8RKC423",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -9957,7 +9957,7 @@
       "machine": "Micro",
       "body_position": "Front",
       "url": "https://www.lagreeod.com/exercises/vUbV0CvV",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -9968,7 +9968,7 @@
       "machine": "Micro",
       "body_position": "Front",
       "url": "https://www.lagreeod.com/exercises/3bpFlXCT",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -9979,7 +9979,7 @@
       "machine": "Micro",
       "body_position": "Front",
       "url": "https://www.lagreeod.com/exercises/pbxT7wgi",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -9990,7 +9990,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/Otdphy8j",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -10001,7 +10001,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/dVseGdko",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -10012,7 +10012,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/mMT77cji",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -10023,7 +10023,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/w3pTF3pg",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -10034,7 +10034,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/cmnaVhQS",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -10045,7 +10045,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/H9LTcy4F",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -10056,7 +10056,7 @@
       "machine": "Micro",
       "body_position": "Front",
       "url": "https://www.lagreeod.com/exercises/wbc7AfZp",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -10067,7 +10067,7 @@
       "machine": "Micro",
       "body_position": "Front",
       "url": "https://www.lagreeod.com/exercises/XmnMF1Fc",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -10078,7 +10078,7 @@
       "machine": "Micro",
       "body_position": "Front",
       "url": "https://www.lagreeod.com/exercises/dz2cJ7p0",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -10089,7 +10089,7 @@
       "machine": "Micro",
       "body_position": "Front",
       "url": "https://www.lagreeod.com/exercises/VrUUlWCV",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -10100,7 +10100,7 @@
       "machine": "Micro",
       "body_position": "Front",
       "url": "https://www.lagreeod.com/exercises/uwhQ7MUe",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -10111,7 +10111,7 @@
       "machine": "Micro",
       "body_position": "Front",
       "url": "https://www.lagreeod.com/exercises/umtiHfvD",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -11035,7 +11035,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/krRwczEs",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -11343,7 +11343,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/La43oYuz",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -11783,7 +11783,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/cCkiJE8E",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -11794,7 +11794,7 @@
       "machine": "Micro",
       "body_position": "Back",
       "url": "https://www.lagreeod.com/exercises/h5JZiaby",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -11805,7 +11805,7 @@
       "machine": "Micro",
       "body_position": "Back",
       "url": "https://www.lagreeod.com/exercises/Jm7SkoZ8",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -11816,7 +11816,7 @@
       "machine": "Micro",
       "body_position": "Back",
       "url": "https://www.lagreeod.com/exercises/wpQgnxeI",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -11827,7 +11827,7 @@
       "machine": "Micro",
       "body_position": "Back",
       "url": "https://www.lagreeod.com/exercises/To1xsihu",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -11838,7 +11838,7 @@
       "machine": "Micro",
       "body_position": "Back",
       "url": "https://www.lagreeod.com/exercises/grjUYjMP",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -11849,7 +11849,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/NaxvKuCc",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -11860,7 +11860,7 @@
       "machine": "Micro",
       "body_position": "Back",
       "url": "https://www.lagreeod.com/exercises/hVslsEvU",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -11871,7 +11871,7 @@
       "machine": "Micro",
       "body_position": "Back",
       "url": "https://www.lagreeod.com/exercises/GgHBU5I0",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -11882,7 +11882,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/a5lhvC8L",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -11893,7 +11893,7 @@
       "machine": "Micro",
       "body_position": "Back",
       "url": "https://www.lagreeod.com/exercises/ieMRgdeY",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -11904,7 +11904,7 @@
       "machine": "Micro",
       "body_position": "Back",
       "url": "https://www.lagreeod.com/exercises/A5g1QitS",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -11915,7 +11915,7 @@
       "machine": "Micro",
       "body_position": "Back",
       "url": "https://www.lagreeod.com/exercises/Sh2P9gbd",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -11926,7 +11926,7 @@
       "machine": "Micro",
       "body_position": "Back",
       "url": "https://www.lagreeod.com/exercises/aaD69GDD",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -11937,7 +11937,7 @@
       "machine": "Micro",
       "body_position": "Back",
       "url": "https://www.lagreeod.com/exercises/WYYXpJWy",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -12619,7 +12619,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/IOhU08Jq",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -12630,7 +12630,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/kYVj3UVm",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -12641,7 +12641,7 @@
       "machine": "Micro",
       "body_position": "Back",
       "url": "https://www.lagreeod.com/exercises/5HICVLHo",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -12652,7 +12652,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/pzhV72ld",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -12663,7 +12663,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/kPDo3kOM",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -12674,7 +12674,7 @@
       "machine": "Micro",
       "body_position": "Back",
       "url": "https://www.lagreeod.com/exercises/XnDCMFxk",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -12685,7 +12685,7 @@
       "machine": "Micro",
       "body_position": "Back",
       "url": "https://www.lagreeod.com/exercises/KEqT1zkr",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -12696,7 +12696,7 @@
       "machine": "Micro",
       "body_position": "Back",
       "url": "https://www.lagreeod.com/exercises/YCoMr5xy",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -12707,7 +12707,7 @@
       "machine": "Micro",
       "body_position": "Back",
       "url": "https://www.lagreeod.com/exercises/bbs56Th1",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -12718,7 +12718,7 @@
       "machine": "Micro",
       "body_position": "Back",
       "url": "https://www.lagreeod.com/exercises/nzQMLz9r",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -12729,7 +12729,7 @@
       "machine": "Micro",
       "body_position": "-",
       "url": "https://www.lagreeod.com/exercises/SocyhSf4",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -12740,7 +12740,7 @@
       "machine": "Micro",
       "body_position": "Back",
       "url": "https://www.lagreeod.com/exercises/EHxzqY6D",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
@@ -12751,7 +12751,7 @@
       "machine": "Micro",
       "body_position": "Back",
       "url": "https://www.lagreeod.com/exercises/IHRtdFo1",
-      "group": "",
+      "group": "lunge",
       "training_data": 0
     },
     {
