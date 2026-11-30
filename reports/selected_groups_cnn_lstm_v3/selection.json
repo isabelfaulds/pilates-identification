@@ -1,0 +1,71 @@
+{
+  "processed_counts": {
+    "runner lunge": 46,
+    "quadruped kick": 14,
+    "side plank": 71,
+    "bear": 161,
+    "skating": 14,
+    "plank to pike": 25,
+    "abdominal crunch": 23,
+    "elevator lunge": 15
+  },
+  "eligible_categories": [
+    "abdominal crunch",
+    "bear",
+    "elevator lunge",
+    "plank to pike",
+    "quadruped kick",
+    "runner lunge",
+    "side plank",
+    "skating"
+  ],
+  "usable_video_counts": {
+    "abdominal crunch": 21,
+    "bear": 20,
+    "elevator lunge": 15,
+    "plank to pike": 25,
+    "quadruped kick": 14,
+    "runner lunge": 46,
+    "side plank": 71,
+    "skating": 14
+  },
+  "bear_preference_names": [
+    "Bear",
+    "Bear 2",
+    "Bear heavy",
+    "Bear press",
+    "Bear press heavy",
+    "Bear pulse",
+    "Bear pulse heavy",
+    "Bear pulse and push",
+    "Bear push extended",
+    "Extended bear",
+    "Extended bear press",
+    "Reverse bear",
+    "Reverse bear 2",
+    "Reverse bear heavy",
+    "Reverse bear press",
+    "Reverse bear press heavy",
+    "Reverse bear pulse",
+    "Reverse bear pulse heavy",
+    "Giant bear",
+    "Giant bear 2"
+  ],
+  "bear_selection": "Explicit name-based selection, not visual review. No kicks, twists, pikes or combination names.",
+  "excluded": [
+    {
+      "video_id": "asc5T4RD",
+      "name": "Abdominal crunch",
+      "group": "abdominal crunch",
+      "reason": "No clip with >=60% observed body coordinates"
+    },
+    {
+      "video_id": "4526Bc1d",
+      "name": "Reverse giant super crunch",
+      "group": "abdominal crunch",
+      "reason": "No clip with >=60% observed body coordinates"
+    }
+  ],
+  "trim": "Whole video if <30 s, otherwise central 60%; full native extraction unchanged.",
+  "clips": 2102
+}

@@ -297,4 +297,30 @@ All 1,160 videos finished landmark extraction and the combined CSV/temporal feat
 
 The five-class selected-group run completed after 24 epochs with 92.9% held-out clip accuracy, macro F1 0.934, and 20/21 videos correct (95.2%), video macro F1 0.953. One quadruped-kick video was predicted as bear. All three abdominal-crunch, five bear, four Elevator-lunge and five side-plank test videos were correct; quadruped kick was correct for 3/4. This small same-library test does not establish unseen-person performance.
 
-With full extraction available, a fresh dataset includes all eight selected categories. After coordinate-coverage filtering: abdominal crunch 21, bear 20, Elevator lunge 15, plank to pike 25, quadruped kick 14, runner lunge 46, side plank 71 and skating 14. The same name-selected 20 bears are retained. This gives 226 videos and 2,102 four-second snippets. Ignored multi-label recordings remain excluded. The model and preprocessing are unchanged, with whole-video train/validation/test separation, validation-loss early stopping and an unchanged 40-epoch maximum. Inputs are frozen at `data/processed/experiments/selected_groups_v3_inputs/`; outputs go to `data/processed/experiments/selected_groups_cnn_lstm_v3/`. The expanded class set and new split prevent a direct accuracy comparison with v2. Results are pending.
+With full extraction available, a fresh dataset includes all eight selected categories. After coordinate-coverage filtering: abdominal crunch 21, bear 20, Elevator lunge 15, plank to pike 25, quadruped kick 14, runner lunge 46, side plank 71 and skating 14. The same name-selected 20 bears are retained. This gives 226 videos and 2,102 four-second snippets. Ignored multi-label recordings remain excluded. The model and preprocessing are unchanged, with whole-video train/validation/test separation, validation-loss early stopping and an unchanged 40-epoch maximum. Inputs are frozen at `data/processed/experiments/selected_groups_v3_inputs/`; outputs go to `data/processed/experiments/selected_groups_cnn_lstm_v3/`. The expanded class set and new split prevent a direct accuracy comparison with v2. Completed results follow below.
+
+
+### Eight-Category CNN–LSTM Results
+
+The expanded run completed after 31 epochs with validation-loss early stopping. Its 226 videos were split into 131 training, 35 validation and 60 test videos, contributing 1,191 training, 348 validation and 563 test four-second clips. Held-out clip accuracy is 86.5%, macro F1 0.853. Averaging clip probabilities per video gives 53/60 correct (88.3%), macro F1 0.860.
+
+| Category | Correct test videos | Total test videos |
+| --- | ---: | ---: |
+| Abdominal crunch | 6 | 6 |
+| Bear | 4 | 5 |
+| Elevator lunge | 4 | 4 |
+| Plank to pike | 7 | 7 |
+| Quadruped kick | 2 | 4 |
+| Runner lunge | 8 | 12 |
+| Side plank | 18 | 18 |
+| Skating | 4 | 4 |
+
+![Eight-category learning curves](reports/selected_groups_cnn_lstm_v3/learning_curves.png)
+
+![Eight-category video confusion matrix](reports/selected_groups_cnn_lstm_v3/video_confusion_matrix.png)
+
+The seven video errors are Assisted froggy kick and Froggy kick right MPC → plank to pike; Bear pulse → plank to pike; Runner lunge 2 pulse, Runner lunge deep pulse, and Runner lunge pulse → Elevator lunge; Runner lunge stay hinge double kick and twist → side plank. Three of four runner-lunge errors are pulse variations predicted as Elevator lunge. This suggests an area for validation-set diagnostics, rather than establishing the cause. Shared poses, camera viewpoint, tracking errors, and reduced movement range are possible explanations that need inspection.
+
+Several categories have only four to seven test recordings. Perfect recall in those groups is therefore provisional, and does not demonstrate performance on unseen people or independent recordings. There is no unknown class. These eight-class scores are not directly comparable to the earlier five-class scores because both the classes and split changed. Any subsequent tuning should use validation data; preserve these test results as a fixed experiment rather than selecting models from repeated test checks.
+
+Review artifacts are saved in `reports/selected_groups_cnn_lstm_v3/`: metrics, history, selection/run configuration, clip split manifest, held-out clip/video predictions and plots. The trained Keras model and full processed dataset remain local.

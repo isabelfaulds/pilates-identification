@@ -1,0 +1,180 @@
+{
+  "classes": [
+    "abdominal crunch",
+    "bear",
+    "elevator lunge",
+    "plank to pike",
+    "quadruped kick",
+    "runner lunge",
+    "side plank",
+    "skating"
+  ],
+  "split_clips": {
+    "train": 1191,
+    "validation": 348,
+    "test": 563
+  },
+  "split_videos": {
+    "train": 131,
+    "validation": 35,
+    "test": 60
+  },
+  "epochs": 31,
+  "clip_accuracy": 0.8650088809946714,
+  "clip_macro_f1": 0.8531169037181332,
+  "video_accuracy": 0.8833333333333333,
+  "video_macro_f1": 0.8599163334457451,
+  "video_report": {
+    "abdominal crunch": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6.0
+    },
+    "bear": {
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1-score": 0.8888888888888888,
+      "support": 5.0
+    },
+    "elevator lunge": {
+      "precision": 0.5714285714285714,
+      "recall": 1.0,
+      "f1-score": 0.7272727272727273,
+      "support": 4.0
+    },
+    "plank to pike": {
+      "precision": 0.7,
+      "recall": 1.0,
+      "f1-score": 0.8235294117647058,
+      "support": 7.0
+    },
+    "quadruped kick": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 4.0
+    },
+    "runner lunge": {
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.8,
+      "support": 12.0
+    },
+    "side plank": {
+      "precision": 0.9473684210526315,
+      "recall": 1.0,
+      "f1-score": 0.972972972972973,
+      "support": 18.0
+    },
+    "skating": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 4.0
+    },
+    "accuracy": 0.8833333333333333,
+    "macro avg": {
+      "precision": 0.9023496240601503,
+      "recall": 0.8708333333333333,
+      "f1-score": 0.8599163334457451,
+      "support": 60.0
+    },
+    "weighted avg": {
+      "precision": 0.9206390977443609,
+      "recall": 0.8833333333333333,
+      "f1-score": 0.8816403569344745,
+      "support": 60.0
+    }
+  },
+  "video_confusion_matrix": [
+    [
+      6,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      4,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      7,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      2,
+      2,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      3,
+      0,
+      0,
+      8,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      18,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      4
+    ]
+  ],
+  "skipped_clips": 0,
+  "limitations": [
+    "Small same-library pilot; not unseen-person evaluation.",
+    "Central trim and title-derived group labels not frame verified.",
+    "Inspired by Zhao, not exact reproduction: smaller model, world-coordinate normalization, confidence masking and training-only imputation.",
+    "Same source holdout as forest, but coverage exclusions and validation withholding change usable data.",
+    "Missing coordinates imputed without explicit model mask; camera cuts and left/right errors may matter."
+  ]
+}

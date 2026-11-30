@@ -1,0 +1,564 @@
+video_id,exercise_name,group,start_s,end_s,split,observed_fraction,predicted_group
+08iGNrmM,Assisted froggy kick,quadruped kick,13.3,17.3,test,0.9376262626262626,plank to pike
+08iGNrmM,Assisted froggy kick,quadruped kick,17.3,21.3,test,0.7638888888888888,plank to pike
+08iGNrmM,Assisted froggy kick,quadruped kick,21.3,25.3,test,0.8108585858585858,plank to pike
+08iGNrmM,Assisted froggy kick,quadruped kick,25.3,29.3,test,0.7934343434343434,plank to pike
+08iGNrmM,Assisted froggy kick,quadruped kick,29.3,33.3,test,0.86489898989899,plank to pike
+08iGNrmM,Assisted froggy kick,quadruped kick,33.3,37.3,test,0.8063131313131313,plank to pike
+08iGNrmM,Assisted froggy kick,quadruped kick,37.3,41.3,test,1.0,plank to pike
+08iGNrmM,Assisted froggy kick,quadruped kick,41.3,45.3,test,0.9363636363636364,bear
+08iGNrmM,Assisted froggy kick,quadruped kick,45.3,49.3,test,0.8704545454545455,plank to pike
+0vCDM80S,Reverse plank to pike 2,plank to pike,11.88,15.88,test,0.8411616161616161,plank to pike
+0vCDM80S,Reverse plank to pike 2,plank to pike,15.88,19.880000000000003,test,0.8714646464646465,plank to pike
+0vCDM80S,Reverse plank to pike 2,plank to pike,19.880000000000003,23.880000000000003,test,0.8098484848484848,plank to pike
+0vCDM80S,Reverse plank to pike 2,plank to pike,23.880000000000003,27.880000000000003,test,0.8714646464646465,plank to pike
+0vCDM80S,Reverse plank to pike 2,plank to pike,27.880000000000003,31.880000000000003,test,0.8714646464646465,plank to pike
+0vCDM80S,Reverse plank to pike 2,plank to pike,31.880000000000003,35.88,test,0.8714646464646465,plank to pike
+0vCDM80S,Reverse plank to pike 2,plank to pike,35.88,39.88,test,0.9106060606060606,bear
+0vCDM80S,Reverse plank to pike 2,plank to pike,39.88,43.88,test,0.8631313131313131,plank to pike
+1uTm6HbB,Runner lunge front kick and hinge,runner lunge,17.6,21.6,test,0.8414141414141414,runner lunge
+1uTm6HbB,Runner lunge front kick and hinge,runner lunge,21.6,25.6,test,0.8414141414141414,runner lunge
+1uTm6HbB,Runner lunge front kick and hinge,runner lunge,25.6,29.6,test,0.8414141414141414,runner lunge
+1uTm6HbB,Runner lunge front kick and hinge,runner lunge,29.6,33.6,test,0.8484848484848485,runner lunge
+1uTm6HbB,Runner lunge front kick and hinge,runner lunge,33.6,37.6,test,0.8484848484848485,runner lunge
+1uTm6HbB,Runner lunge front kick and hinge,runner lunge,37.6,41.6,test,0.8484848484848485,runner lunge
+1uTm6HbB,Runner lunge front kick and hinge,runner lunge,41.6,45.6,test,0.8484848484848485,runner lunge
+1uTm6HbB,Runner lunge front kick and hinge,runner lunge,45.6,49.6,test,0.8484848484848485,runner lunge
+1uTm6HbB,Runner lunge front kick and hinge,runner lunge,49.6,53.6,test,0.8484848484848485,runner lunge
+1uTm6HbB,Runner lunge front kick and hinge,runner lunge,53.6,57.6,test,0.9366161616161616,runner lunge
+1uTm6HbB,Runner lunge front kick and hinge,runner lunge,57.6,61.6,test,1.0,runner lunge
+1uTm6HbB,Runner lunge front kick and hinge,runner lunge,61.6,65.6,test,1.0,runner lunge
+1uTm6HbB,Runner lunge front kick and hinge,runner lunge,65.6,69.6,test,0.9340909090909091,runner lunge
+40FfbN1T,Reverse giant side plank elbow and foot torso twist,side plank,14.030683333333336,18.030683333333336,test,0.9916666666666667,side plank
+40FfbN1T,Reverse giant side plank elbow and foot torso twist,side plank,18.030683333333336,22.030683333333336,test,0.9916666666666667,side plank
+40FfbN1T,Reverse giant side plank elbow and foot torso twist,side plank,22.030683333333336,26.030683333333336,test,0.9916666666666667,side plank
+40FfbN1T,Reverse giant side plank elbow and foot torso twist,side plank,26.030683333333336,30.030683333333336,test,0.9820707070707071,side plank
+40FfbN1T,Reverse giant side plank elbow and foot torso twist,side plank,30.030683333333336,34.030683333333336,test,0.943939393939394,side plank
+40FfbN1T,Reverse giant side plank elbow and foot torso twist,side plank,34.030683333333336,38.030683333333336,test,0.9525252525252526,side plank
+40FfbN1T,Reverse giant side plank elbow and foot torso twist,side plank,46.030683333333336,50.030683333333336,test,0.9608585858585859,side plank
+40FfbN1T,Reverse giant side plank elbow and foot torso twist,side plank,50.030683333333336,54.030683333333336,test,0.8866161616161616,side plank
+4GVvIKiq,Runner lunge 2 pulse,runner lunge,8.973333333333334,12.973333333333334,test,0.8085858585858586,runner lunge
+4GVvIKiq,Runner lunge 2 pulse,runner lunge,12.973333333333334,16.973333333333336,test,0.8414141414141414,elevator lunge
+4GVvIKiq,Runner lunge 2 pulse,runner lunge,16.973333333333336,20.973333333333336,test,0.8414141414141414,elevator lunge
+4GVvIKiq,Runner lunge 2 pulse,runner lunge,20.973333333333336,24.973333333333336,test,0.8414141414141414,elevator lunge
+4GVvIKiq,Runner lunge 2 pulse,runner lunge,24.973333333333336,28.973333333333336,test,0.8414141414141414,elevator lunge
+4GVvIKiq,Runner lunge 2 pulse,runner lunge,28.973333333333336,32.973333333333336,test,0.8414141414141414,elevator lunge
+4l4ig4WR,Scrambled side plank hand side crunch,side plank,21.98,25.98,test,0.9015151515151515,side plank
+4l4ig4WR,Scrambled side plank hand side crunch,side plank,25.98,29.98,test,0.9022727272727272,side plank
+4l4ig4WR,Scrambled side plank hand side crunch,side plank,29.98,33.980000000000004,test,0.9194444444444444,side plank
+4l4ig4WR,Scrambled side plank hand side crunch,side plank,33.980000000000004,37.980000000000004,test,0.9343434343434344,side plank
+4l4ig4WR,Scrambled side plank hand side crunch,side plank,37.980000000000004,41.980000000000004,test,0.9558080808080808,side plank
+4l4ig4WR,Scrambled side plank hand side crunch,side plank,41.980000000000004,45.980000000000004,test,0.9611111111111111,side plank
+4l4ig4WR,Scrambled side plank hand side crunch,side plank,45.980000000000004,49.980000000000004,test,0.9330808080808081,side plank
+4l4ig4WR,Scrambled side plank hand side crunch,side plank,49.980000000000004,53.980000000000004,test,0.9265151515151515,side plank
+4l4ig4WR,Scrambled side plank hand side crunch,side plank,53.980000000000004,57.980000000000004,test,0.9444444444444444,side plank
+4l4ig4WR,Scrambled side plank hand side crunch,side plank,57.980000000000004,61.980000000000004,test,0.9436868686868687,side plank
+4l4ig4WR,Scrambled side plank hand side crunch,side plank,61.980000000000004,65.98,test,0.9732323232323232,side plank
+4l4ig4WR,Scrambled side plank hand side crunch,side plank,65.98,69.98,test,0.9916666666666667,side plank
+4l4ig4WR,Scrambled side plank hand side crunch,side plank,69.98,73.98,test,0.9916666666666667,side plank
+4l4ig4WR,Scrambled side plank hand side crunch,side plank,73.98,77.98,test,0.8090909090909091,side plank
+4l4ig4WR,Scrambled side plank hand side crunch,side plank,77.98,81.98,test,0.7313131313131314,side plank
+4l4ig4WR,Scrambled side plank hand side crunch,side plank,81.98,85.98,test,0.7583333333333333,side plank
+6VI5yzmc,Runner lunge deep pulse,runner lunge,11.1111,15.1111,test,0.8414141414141414,elevator lunge
+6VI5yzmc,Runner lunge deep pulse,runner lunge,15.1111,19.1111,test,0.8414141414141414,runner lunge
+6VI5yzmc,Runner lunge deep pulse,runner lunge,19.1111,23.1111,test,0.8414141414141414,runner lunge
+6VI5yzmc,Runner lunge deep pulse,runner lunge,23.1111,27.1111,test,0.8343434343434344,elevator lunge
+6VI5yzmc,Runner lunge deep pulse,runner lunge,27.1111,31.1111,test,0.8272727272727273,elevator lunge
+6VI5yzmc,Runner lunge deep pulse,runner lunge,31.1111,35.1111,test,0.8343434343434344,elevator lunge
+6VI5yzmc,Runner lunge deep pulse,runner lunge,35.1111,39.1111,test,0.8414141414141414,elevator lunge
+6VI5yzmc,Runner lunge deep pulse,runner lunge,39.1111,43.1111,test,0.8414141414141414,elevator lunge
+8jQKWb7p,Flying froggy kick butterfly,quadruped kick,11.961950000000002,15.961950000000002,test,0.8151515151515152,bear
+8jQKWb7p,Flying froggy kick butterfly,quadruped kick,15.961950000000002,19.96195,test,0.8242424242424242,bear
+8jQKWb7p,Flying froggy kick butterfly,quadruped kick,19.96195,23.96195,test,0.7734848484848484,quadruped kick
+8jQKWb7p,Flying froggy kick butterfly,quadruped kick,23.96195,27.96195,test,0.9308080808080809,quadruped kick
+8jQKWb7p,Flying froggy kick butterfly,quadruped kick,27.96195,31.96195,test,0.9169191919191919,plank to pike
+8jQKWb7p,Flying froggy kick butterfly,quadruped kick,31.96195,35.96195,test,0.9042929292929293,plank to pike
+8jQKWb7p,Flying froggy kick butterfly,quadruped kick,35.96195,39.96195,test,0.8646464646464647,bear
+8jQKWb7p,Flying froggy kick butterfly,quadruped kick,39.96195,43.96195,test,0.8267676767676768,quadruped kick
+9U5lkANG,Elevator lunge descending twist,elevator lunge,15.198516666666666,19.198516666666666,test,0.7767676767676768,runner lunge
+9U5lkANG,Elevator lunge descending twist,elevator lunge,19.198516666666666,23.198516666666666,test,0.8292929292929293,elevator lunge
+9U5lkANG,Elevator lunge descending twist,elevator lunge,23.198516666666666,27.198516666666666,test,0.8383838383838383,elevator lunge
+9U5lkANG,Elevator lunge descending twist,elevator lunge,27.198516666666666,31.198516666666666,test,0.822979797979798,elevator lunge
+9U5lkANG,Elevator lunge descending twist,elevator lunge,31.198516666666666,35.19851666666666,test,0.8267676767676768,elevator lunge
+9U5lkANG,Elevator lunge descending twist,elevator lunge,35.19851666666666,39.19851666666666,test,0.8272727272727273,elevator lunge
+9U5lkANG,Elevator lunge descending twist,elevator lunge,39.19851666666666,43.19851666666666,test,0.8924242424242425,elevator lunge
+9U5lkANG,Elevator lunge descending twist,elevator lunge,43.19851666666666,47.19851666666666,test,0.8765151515151515,elevator lunge
+9U5lkANG,Elevator lunge descending twist,elevator lunge,47.19851666666666,51.19851666666666,test,0.8833333333333333,elevator lunge
+9U5lkANG,Elevator lunge descending twist,elevator lunge,51.19851666666666,55.19851666666666,test,0.7404040404040404,plank to pike
+9U5lkANG,Elevator lunge descending twist,elevator lunge,55.19851666666666,59.19851666666666,test,0.9893939393939394,plank to pike
+9Zf5zv9t,Skating and twist,skating,10.218541666666667,14.218541666666667,test,0.9101010101010101,skating
+9Zf5zv9t,Skating and twist,skating,14.218541666666667,18.218541666666667,test,0.8808080808080808,skating
+9Zf5zv9t,Skating and twist,skating,18.218541666666667,22.218541666666667,test,0.8628787878787879,skating
+9Zf5zv9t,Skating and twist,skating,22.218541666666667,26.218541666666667,test,0.9388888888888889,skating
+9Zf5zv9t,Skating and twist,skating,26.218541666666667,30.218541666666667,test,0.871969696969697,skating
+9Zf5zv9t,Skating and twist,skating,30.218541666666667,34.21854166666667,test,0.8787878787878788,skating
+9Zf5zv9t,Skating and twist,skating,34.21854166666667,38.21854166666667,test,0.954040404040404,skating
+9uiKXYvG,Donkey kick,quadruped kick,22.680991666666667,26.680991666666667,test,0.8714646464646465,quadruped kick
+9uiKXYvG,Donkey kick,quadruped kick,26.680991666666667,30.680991666666667,test,0.8714646464646465,quadruped kick
+9uiKXYvG,Donkey kick,quadruped kick,30.680991666666667,34.68099166666667,test,0.8765151515151515,quadruped kick
+9uiKXYvG,Donkey kick,quadruped kick,34.68099166666667,38.68099166666667,test,0.8714646464646465,quadruped kick
+9uiKXYvG,Donkey kick,quadruped kick,38.68099166666667,42.68099166666667,test,0.8744949494949495,quadruped kick
+9uiKXYvG,Donkey kick,quadruped kick,42.68099166666667,46.68099166666667,test,0.9916666666666667,quadruped kick
+9uiKXYvG,Donkey kick,quadruped kick,46.68099166666667,50.68099166666667,test,0.9595959595959596,quadruped kick
+9uiKXYvG,Donkey kick,quadruped kick,50.68099166666667,54.68099166666667,test,0.9328282828282828,quadruped kick
+9uiKXYvG,Donkey kick,quadruped kick,54.68099166666667,58.68099166666667,test,0.9717171717171718,quadruped kick
+9uiKXYvG,Donkey kick,quadruped kick,58.68099166666667,62.68099166666667,test,0.9265151515151515,quadruped kick
+9uiKXYvG,Donkey kick,quadruped kick,62.68099166666667,66.68099166666667,test,0.9409090909090909,quadruped kick
+9uiKXYvG,Donkey kick,quadruped kick,66.68099166666667,70.68099166666667,test,0.9881313131313131,quadruped kick
+9uiKXYvG,Donkey kick,quadruped kick,70.68099166666667,74.68099166666667,test,0.9419191919191919,quadruped kick
+9uiKXYvG,Donkey kick,quadruped kick,74.68099166666667,78.68099166666667,test,0.9232323232323232,quadruped kick
+9uiKXYvG,Donkey kick,quadruped kick,78.68099166666667,82.68099166666667,test,0.9406565656565656,quadruped kick
+9uiKXYvG,Donkey kick,quadruped kick,82.68099166666667,86.68099166666667,test,0.9633838383838383,quadruped kick
+9uiKXYvG,Donkey kick,quadruped kick,86.68099166666667,90.68099166666667,test,0.9315656565656566,quadruped kick
+9wICFHTb,Alternate skating,skating,10.819141666666667,14.819141666666667,test,0.9585858585858585,skating
+9wICFHTb,Alternate skating,skating,14.819141666666667,18.819141666666667,test,0.9053030303030303,skating
+9wICFHTb,Alternate skating,skating,18.819141666666667,22.819141666666667,test,0.9017676767676768,skating
+9wICFHTb,Alternate skating,skating,22.819141666666667,26.819141666666667,test,0.9648989898989899,skating
+9wICFHTb,Alternate skating,skating,26.819141666666667,30.819141666666667,test,0.9522727272727273,skating
+9wICFHTb,Alternate skating,skating,30.819141666666667,34.81914166666667,test,0.9113636363636364,skating
+9wICFHTb,Alternate skating,skating,34.81914166666667,38.81914166666667,test,0.9015151515151515,skating
+9wICFHTb,Alternate skating,skating,38.81914166666667,42.81914166666667,test,0.9303030303030303,skating
+A0alzR7T,Decline reverse plank to pike,plank to pike,20.604258333333334,24.604258333333334,test,0.7974747474747474,plank to pike
+A0alzR7T,Decline reverse plank to pike,plank to pike,24.604258333333334,28.604258333333334,test,0.7343434343434343,plank to pike
+A0alzR7T,Decline reverse plank to pike,plank to pike,28.604258333333334,32.604258333333334,test,0.842929292929293,plank to pike
+A0alzR7T,Decline reverse plank to pike,plank to pike,32.604258333333334,36.604258333333334,test,0.925,plank to pike
+A0alzR7T,Decline reverse plank to pike,plank to pike,36.604258333333334,40.604258333333334,test,0.8444444444444444,plank to pike
+A0alzR7T,Decline reverse plank to pike,plank to pike,40.604258333333334,44.604258333333334,test,0.7431818181818182,plank to pike
+A0alzR7T,Decline reverse plank to pike,plank to pike,44.604258333333334,48.604258333333334,test,0.7669191919191919,plank to pike
+BItJszsR,Reverse runner lunge stay hinge pulse,runner lunge,17.66,21.66,test,0.8053030303030303,runner lunge
+BItJszsR,Reverse runner lunge stay hinge pulse,runner lunge,21.66,25.66,test,0.8017676767676768,runner lunge
+BItJszsR,Reverse runner lunge stay hinge pulse,runner lunge,25.66,29.66,test,0.8,runner lunge
+BItJszsR,Reverse runner lunge stay hinge pulse,runner lunge,29.66,33.66,test,0.831060606060606,runner lunge
+BItJszsR,Reverse runner lunge stay hinge pulse,runner lunge,33.66,37.66,test,0.8227272727272728,runner lunge
+BItJszsR,Reverse runner lunge stay hinge pulse,runner lunge,37.66,41.66,test,0.8391414141414142,runner lunge
+BItJszsR,Reverse runner lunge stay hinge pulse,runner lunge,41.66,45.66,test,0.8338383838383838,runner lunge
+BItJszsR,Reverse runner lunge stay hinge pulse,runner lunge,45.66,49.66,test,0.8532828282828283,runner lunge
+BItJszsR,Reverse runner lunge stay hinge pulse,runner lunge,49.66,53.66,test,0.8214646464646465,runner lunge
+BItJszsR,Reverse runner lunge stay hinge pulse,runner lunge,53.66,57.66,test,0.8368686868686869,runner lunge
+BItJszsR,Reverse runner lunge stay hinge pulse,runner lunge,57.66,61.66,test,0.831060606060606,runner lunge
+BItJszsR,Reverse runner lunge stay hinge pulse,runner lunge,61.66,65.66,test,0.8414141414141414,runner lunge
+BItJszsR,Reverse runner lunge stay hinge pulse,runner lunge,65.66,69.66,test,0.8088383838383838,runner lunge
+BrTfHrxI,Froggy kick right MPC,quadruped kick,10.653333333333334,14.653333333333334,test,0.8772727272727273,plank to pike
+BrTfHrxI,Froggy kick right MPC,quadruped kick,14.653333333333334,18.653333333333336,test,0.8123737373737374,plank to pike
+BrTfHrxI,Froggy kick right MPC,quadruped kick,18.653333333333336,22.653333333333336,test,0.8618686868686869,plank to pike
+BrTfHrxI,Froggy kick right MPC,quadruped kick,22.653333333333336,26.653333333333336,test,0.8694444444444445,quadruped kick
+BrTfHrxI,Froggy kick right MPC,quadruped kick,26.653333333333336,30.653333333333336,test,0.9138888888888889,bear
+BrTfHrxI,Froggy kick right MPC,quadruped kick,30.653333333333336,34.653333333333336,test,0.853030303030303,plank to pike
+BrTfHrxI,Froggy kick right MPC,quadruped kick,34.653333333333336,38.653333333333336,test,0.8664141414141414,quadruped kick
+Evy6HYaJ,Runner lunge 2 hinge and kick,runner lunge,9.45945,13.45945,test,0.8815656565656566,runner lunge
+Evy6HYaJ,Runner lunge 2 hinge and kick,runner lunge,13.45945,17.45945,test,0.9196969696969697,runner lunge
+Evy6HYaJ,Runner lunge 2 hinge and kick,runner lunge,17.45945,21.45945,test,0.8414141414141414,runner lunge
+Evy6HYaJ,Runner lunge 2 hinge and kick,runner lunge,21.45945,25.45945,test,0.8414141414141414,runner lunge
+Evy6HYaJ,Runner lunge 2 hinge and kick,runner lunge,25.45945,29.45945,test,0.8414141414141414,runner lunge
+Evy6HYaJ,Runner lunge 2 hinge and kick,runner lunge,29.45945,33.459450000000004,test,0.8414141414141414,runner lunge
+Evy6HYaJ,Runner lunge 2 hinge and kick,runner lunge,33.459450000000004,37.459450000000004,test,0.8414141414141414,runner lunge
+FmGlfIah,Bear,bear,11.333333333333334,15.333333333333334,test,0.8085858585858586,plank to pike
+FmGlfIah,Bear,bear,15.333333333333334,19.333333333333336,test,0.8626262626262626,plank to pike
+FmGlfIah,Bear,bear,19.333333333333336,23.333333333333336,test,0.777020202020202,bear
+FmGlfIah,Bear,bear,23.333333333333336,27.333333333333336,test,0.7595959595959596,bear
+FmGlfIah,Bear,bear,31.333333333333336,35.333333333333336,test,0.7929292929292929,bear
+FmGlfIah,Bear,bear,39.333333333333336,43.333333333333336,test,0.7575757575757576,bear
+Fqjk4jVo,Reverse plank to pike to push up,plank to pike,18.16,22.16,test,0.7689393939393939,plank to pike
+Fqjk4jVo,Reverse plank to pike to push up,plank to pike,22.16,26.16,test,0.7391414141414141,plank to pike
+Fqjk4jVo,Reverse plank to pike to push up,plank to pike,26.16,30.16,test,0.7388888888888889,plank to pike
+Fqjk4jVo,Reverse plank to pike to push up,plank to pike,30.16,34.16,test,0.7765151515151515,plank to pike
+Fqjk4jVo,Reverse plank to pike to push up,plank to pike,34.16,38.16,test,0.7840909090909091,plank to pike
+Fqjk4jVo,Reverse plank to pike to push up,plank to pike,38.16,42.16,test,0.7681818181818182,plank to pike
+Fqjk4jVo,Reverse plank to pike to push up,plank to pike,42.16,46.16,test,0.7888888888888889,plank to pike
+Fqjk4jVo,Reverse plank to pike to push up,plank to pike,46.16,50.16,test,0.7315656565656565,plank to pike
+Fqjk4jVo,Reverse plank to pike to push up,plank to pike,50.16,54.16,test,0.7818181818181819,plank to pike
+Fqjk4jVo,Reverse plank to pike to push up,plank to pike,54.16,58.16,test,0.8646464646464647,plank to pike
+Fqjk4jVo,Reverse plank to pike to push up,plank to pike,58.16,62.16,test,0.921969696969697,plank to pike
+Fqjk4jVo,Reverse plank to pike to push up,plank to pike,62.16,66.16,test,0.9217171717171717,plank to pike
+Fqjk4jVo,Reverse plank to pike to push up,plank to pike,66.16,70.16,test,0.9133838383838384,plank to pike
+KaDDV7hp,Bear pulse heavy,bear,15.353333333333333,19.35333333333333,test,0.9553030303030303,bear
+KaDDV7hp,Bear pulse heavy,bear,19.35333333333333,23.35333333333333,test,0.9532828282828283,bear
+KaDDV7hp,Bear pulse heavy,bear,23.35333333333333,27.35333333333333,test,0.9515151515151515,bear
+KaDDV7hp,Bear pulse heavy,bear,27.353333333333328,31.353333333333328,test,0.9527777777777777,bear
+KaDDV7hp,Bear pulse heavy,bear,31.353333333333325,35.353333333333325,test,0.9616161616161616,bear
+KaDDV7hp,Bear pulse heavy,bear,35.353333333333325,39.353333333333325,test,0.9568181818181818,bear
+KaDDV7hp,Bear pulse heavy,bear,39.353333333333325,43.353333333333325,test,0.9575757575757575,bear
+KaDDV7hp,Bear pulse heavy,bear,43.353333333333325,47.353333333333325,test,0.9664141414141414,bear
+KaDDV7hp,Bear pulse heavy,bear,47.35333333333332,51.35333333333332,test,0.9707070707070707,bear
+KaDDV7hp,Bear pulse heavy,bear,51.35333333333332,55.35333333333332,test,0.9583333333333334,bear
+KaDDV7hp,Bear pulse heavy,bear,55.35333333333332,59.35333333333332,test,0.9356060606060606,bear
+NK7XzULx,Runner lunge double kick and hinge,runner lunge,21.893333333333334,25.893333333333334,test,0.8414141414141414,runner lunge
+NK7XzULx,Runner lunge double kick and hinge,runner lunge,25.893333333333334,29.893333333333334,test,0.8414141414141414,runner lunge
+NK7XzULx,Runner lunge double kick and hinge,runner lunge,29.893333333333334,33.89333333333333,test,0.8414141414141414,runner lunge
+NK7XzULx,Runner lunge double kick and hinge,runner lunge,33.89333333333333,37.89333333333333,test,0.8414141414141414,runner lunge
+NK7XzULx,Runner lunge double kick and hinge,runner lunge,37.89333333333333,41.89333333333333,test,0.8414141414141414,runner lunge
+NK7XzULx,Runner lunge double kick and hinge,runner lunge,41.89333333333333,45.89333333333333,test,0.8414141414141414,runner lunge
+NK7XzULx,Runner lunge double kick and hinge,runner lunge,45.89333333333333,49.89333333333333,test,0.8169191919191919,runner lunge
+NK7XzULx,Runner lunge double kick and hinge,runner lunge,49.89333333333333,53.89333333333333,test,0.8414141414141414,runner lunge
+NK7XzULx,Runner lunge double kick and hinge,runner lunge,53.89333333333333,57.89333333333333,test,0.8414141414141414,runner lunge
+NK7XzULx,Runner lunge double kick and hinge,runner lunge,57.89333333333333,61.89333333333333,test,0.8482323232323232,runner lunge
+NK7XzULx,Runner lunge double kick and hinge,runner lunge,61.89333333333333,65.89333333333333,test,0.8679292929292929,runner lunge
+NK7XzULx,Runner lunge double kick and hinge,runner lunge,65.89333333333333,69.89333333333333,test,0.8558080808080808,runner lunge
+NK7XzULx,Runner lunge double kick and hinge,runner lunge,69.89333333333333,73.89333333333333,test,0.8391414141414142,runner lunge
+NK7XzULx,Runner lunge double kick and hinge,runner lunge,73.89333333333333,77.89333333333333,test,0.8515151515151516,runner lunge
+NK7XzULx,Runner lunge double kick and hinge,runner lunge,77.89333333333333,81.89333333333333,test,0.8671717171717171,runner lunge
+NK7XzULx,Runner lunge double kick and hinge,runner lunge,81.89333333333333,85.89333333333333,test,0.8396464646464646,runner lunge
+NoXwUbv1,Reverse side plank nighthawk elbow and knee,side plank,10.2102,14.2102,test,0.8992424242424243,side plank
+NoXwUbv1,Reverse side plank nighthawk elbow and knee,side plank,14.2102,18.2102,test,0.73989898989899,side plank
+NoXwUbv1,Reverse side plank nighthawk elbow and knee,side plank,18.2102,22.2102,test,0.7527777777777778,side plank
+NoXwUbv1,Reverse side plank nighthawk elbow and knee,side plank,22.2102,26.2102,test,0.8386363636363636,side plank
+NoXwUbv1,Reverse side plank nighthawk elbow and knee,side plank,26.2102,30.2102,test,0.7883838383838384,plank to pike
+NoXwUbv1,Reverse side plank nighthawk elbow and knee,side plank,30.2102,34.2102,test,0.8078282828282828,side plank
+NoXwUbv1,Reverse side plank nighthawk elbow and knee,side plank,34.2102,38.2102,test,0.8186868686868687,side plank
+Pv5FgBxe,Reverse giant side plank elbow and foot clam,side plank,12.345666666666666,16.345666666666666,test,0.9916666666666667,side plank
+Pv5FgBxe,Reverse giant side plank elbow and foot clam,side plank,16.345666666666666,20.345666666666666,test,0.9833333333333333,side plank
+Pv5FgBxe,Reverse giant side plank elbow and foot clam,side plank,20.345666666666666,24.345666666666666,test,0.9502525252525252,side plank
+Pv5FgBxe,Reverse giant side plank elbow and foot clam,side plank,24.345666666666666,28.345666666666666,test,0.9707070707070707,side plank
+Pv5FgBxe,Reverse giant side plank elbow and foot clam,side plank,28.345666666666666,32.345666666666666,test,0.9343434343434344,side plank
+Pv5FgBxe,Reverse giant side plank elbow and foot clam,side plank,32.345666666666666,36.345666666666666,test,0.9815656565656565,side plank
+Pv5FgBxe,Reverse giant side plank elbow and foot clam,side plank,36.345666666666666,40.345666666666666,test,0.9777777777777777,side plank
+Pv5FgBxe,Reverse giant side plank elbow and foot clam,side plank,40.345666666666666,44.345666666666666,test,0.972979797979798,side plank
+Pv5FgBxe,Reverse giant side plank elbow and foot clam,side plank,44.345666666666666,48.345666666666666,test,0.9851010101010101,side plank
+RGRo3AYd,Giant side plank nighthawk elbow and foot,side plank,16.383033333333334,20.383033333333334,test,0.9916666666666667,side plank
+RGRo3AYd,Giant side plank nighthawk elbow and foot,side plank,20.383033333333334,24.383033333333334,test,0.9891414141414141,side plank
+RGRo3AYd,Giant side plank nighthawk elbow and foot,side plank,24.383033333333334,28.383033333333334,test,0.8972222222222223,side plank
+RGRo3AYd,Giant side plank nighthawk elbow and foot,side plank,28.383033333333334,32.38303333333333,test,0.9916666666666667,side plank
+RGRo3AYd,Giant side plank nighthawk elbow and foot,side plank,32.38303333333333,36.38303333333333,test,0.9916666666666667,side plank
+RGRo3AYd,Giant side plank nighthawk elbow and foot,side plank,36.38303333333333,40.38303333333333,test,0.9313131313131313,plank to pike
+RGRo3AYd,Giant side plank nighthawk elbow and foot,side plank,40.38303333333333,44.38303333333333,test,0.9641414141414142,side plank
+RGRo3AYd,Giant side plank nighthawk elbow and foot,side plank,44.38303333333333,48.38303333333333,test,0.9833333333333333,side plank
+RGRo3AYd,Giant side plank nighthawk elbow and foot,side plank,48.38303333333333,52.38303333333333,test,0.975,side plank
+RGRo3AYd,Giant side plank nighthawk elbow and foot,side plank,52.38303333333333,56.38303333333333,test,0.9732323232323232,plank to pike
+RGRo3AYd,Giant side plank nighthawk elbow and foot,side plank,56.38303333333333,60.38303333333333,test,0.9916666666666667,side plank
+RGRo3AYd,Giant side plank nighthawk elbow and foot,side plank,60.38303333333333,64.38303333333333,test,0.9916666666666667,side plank
+RPb5RKnz,Bear pulse,bear,8.906666666666666,12.906666666666666,test,0.7464646464646465,plank to pike
+RPb5RKnz,Bear pulse,bear,28.906666666666666,32.906666666666666,test,0.9340909090909091,bear
+Rc5X8rqn,Plank to pike heavy,plank to pike,23.52,27.52,test,0.8292929292929293,plank to pike
+Rc5X8rqn,Plank to pike heavy,plank to pike,27.52,31.52,test,0.7914141414141415,plank to pike
+Rc5X8rqn,Plank to pike heavy,plank to pike,31.52,35.519999999999996,test,0.8080808080808081,plank to pike
+Rc5X8rqn,Plank to pike heavy,plank to pike,35.519999999999996,39.519999999999996,test,0.771969696969697,plank to pike
+Rc5X8rqn,Plank to pike heavy,plank to pike,39.519999999999996,43.519999999999996,test,0.7803030303030303,plank to pike
+Rc5X8rqn,Plank to pike heavy,plank to pike,43.519999999999996,47.519999999999996,test,0.8113636363636364,plank to pike
+Rc5X8rqn,Plank to pike heavy,plank to pike,47.519999999999996,51.519999999999996,test,0.8017676767676768,plank to pike
+Rc5X8rqn,Plank to pike heavy,plank to pike,51.519999999999996,55.519999999999996,test,0.8075757575757576,plank to pike
+Rc5X8rqn,Plank to pike heavy,plank to pike,55.519999999999996,59.519999999999996,test,0.7967171717171717,plank to pike
+Rc5X8rqn,Plank to pike heavy,plank to pike,59.519999999999996,63.519999999999996,test,0.8113636363636364,plank to pike
+Rc5X8rqn,Plank to pike heavy,plank to pike,63.519999999999996,67.52,test,0.7863636363636364,plank to pike
+Rc5X8rqn,Plank to pike heavy,plank to pike,67.52,71.52,test,0.7714646464646465,plank to pike
+Rc5X8rqn,Plank to pike heavy,plank to pike,71.52,75.52,test,0.7512626262626263,plank to pike
+Rc5X8rqn,Plank to pike heavy,plank to pike,75.52,79.52,test,0.7643939393939394,plank to pike
+Rc5X8rqn,Plank to pike heavy,plank to pike,79.52,83.52,test,0.9772727272727273,plank to pike
+Rc5X8rqn,Plank to pike heavy,plank to pike,83.52,87.52,test,0.9664141414141414,plank to pike
+Rc5X8rqn,Plank to pike heavy,plank to pike,87.52,91.52,test,0.9414141414141414,plank to pike
+TsLByceb,Giant side plank elbow and foot leg raise,side plank,9.134125000000001,13.134125000000001,test,0.9916666666666667,side plank
+TsLByceb,Giant side plank elbow and foot leg raise,side plank,13.134125000000001,17.134125,test,0.9833333333333333,side plank
+TsLByceb,Giant side plank elbow and foot leg raise,side plank,17.134125,21.134125,test,0.9916666666666667,side plank
+TsLByceb,Giant side plank elbow and foot leg raise,side plank,21.134125,25.134125,test,0.9916666666666667,side plank
+TsLByceb,Giant side plank elbow and foot leg raise,side plank,25.134125,29.134125,test,0.9916666666666667,side plank
+TsLByceb,Giant side plank elbow and foot leg raise,side plank,29.134125,33.134125,test,0.9916666666666667,side plank
+UYNvFFW8,Giant side plank elbow and foot leg circle,side plank,8.75875,12.75875,test,0.9820707070707071,side plank
+UYNvFFW8,Giant side plank elbow and foot leg circle,side plank,12.75875,16.75875,test,0.9803030303030303,side plank
+UYNvFFW8,Giant side plank elbow and foot leg circle,side plank,16.75875,20.75875,test,0.9916666666666667,side plank
+UYNvFFW8,Giant side plank elbow and foot leg circle,side plank,20.75875,24.75875,test,0.9916666666666667,side plank
+UYNvFFW8,Giant side plank elbow and foot leg circle,side plank,24.75875,28.75875,test,0.9916666666666667,side plank
+UYNvFFW8,Giant side plank elbow and foot leg circle,side plank,28.75875,32.75875,test,0.9916666666666667,side plank
+VEFoXCLk,Giant side plank nighthawk elbow and knee,side plank,9.300958333333332,13.300958333333332,test,0.9452020202020202,side plank
+VEFoXCLk,Giant side plank nighthawk elbow and knee,side plank,13.300958333333332,17.300958333333334,test,0.8936868686868686,side plank
+VEFoXCLk,Giant side plank nighthawk elbow and knee,side plank,17.300958333333334,21.300958333333334,test,0.9058080808080808,side plank
+VEFoXCLk,Giant side plank nighthawk elbow and knee,side plank,21.300958333333334,25.300958333333334,test,0.9482323232323232,side plank
+VEFoXCLk,Giant side plank nighthawk elbow and knee,side plank,25.300958333333334,29.300958333333334,test,0.9454545454545454,side plank
+VEFoXCLk,Giant side plank nighthawk elbow and knee,side plank,29.300958333333334,33.300958333333334,test,0.9194444444444444,plank to pike
+VSfgWIPX,Elevator lunge carriage kick,elevator lunge,13.700000000000001,17.700000000000003,test,0.8484848484848485,elevator lunge
+VSfgWIPX,Elevator lunge carriage kick,elevator lunge,17.700000000000003,21.700000000000003,test,0.8414141414141414,elevator lunge
+VSfgWIPX,Elevator lunge carriage kick,elevator lunge,21.700000000000003,25.700000000000003,test,0.8414141414141414,elevator lunge
+VSfgWIPX,Elevator lunge carriage kick,elevator lunge,25.700000000000006,29.700000000000006,test,0.8414141414141414,elevator lunge
+VSfgWIPX,Elevator lunge carriage kick,elevator lunge,29.70000000000001,33.70000000000001,test,0.8414141414141414,elevator lunge
+VSfgWIPX,Elevator lunge carriage kick,elevator lunge,33.70000000000001,37.70000000000001,test,0.8414141414141414,elevator lunge
+VSfgWIPX,Elevator lunge carriage kick,elevator lunge,37.70000000000001,41.70000000000001,test,0.8414141414141414,elevator lunge
+VSfgWIPX,Elevator lunge carriage kick,elevator lunge,41.70000000000002,45.70000000000002,test,0.8414141414141414,elevator lunge
+VSfgWIPX,Elevator lunge carriage kick,elevator lunge,45.70000000000002,49.70000000000002,test,0.8414141414141414,elevator lunge
+VSfgWIPX,Elevator lunge carriage kick,elevator lunge,49.70000000000002,53.70000000000002,test,0.8414141414141414,elevator lunge
+W8nnnXj9,Reverse bear heavy,bear,15.846666666666668,19.846666666666668,test,0.7757575757575758,bear
+W8nnnXj9,Reverse bear heavy,bear,19.846666666666668,23.846666666666668,test,0.7813131313131313,bear
+W8nnnXj9,Reverse bear heavy,bear,23.846666666666668,27.846666666666668,test,0.7813131313131313,bear
+W8nnnXj9,Reverse bear heavy,bear,27.846666666666668,31.846666666666668,test,0.7813131313131313,bear
+W8nnnXj9,Reverse bear heavy,bear,31.846666666666668,35.846666666666664,test,0.7797979797979798,bear
+W8nnnXj9,Reverse bear heavy,bear,35.846666666666664,39.846666666666664,test,0.7747474747474747,bear
+W8nnnXj9,Reverse bear heavy,bear,39.846666666666664,43.846666666666664,test,0.7833333333333333,bear
+W8nnnXj9,Reverse bear heavy,bear,43.846666666666664,47.846666666666664,test,0.8984848484848484,plank to pike
+W8nnnXj9,Reverse bear heavy,bear,47.846666666666664,51.846666666666664,test,0.9383838383838384,bear
+W8nnnXj9,Reverse bear heavy,bear,51.846666666666664,55.846666666666664,test,0.7348484848484849,plank to pike
+X8qDwn1A,Reverse side plank elbow and foot torso twist,side plank,12.245566666666667,16.24556666666667,test,0.9916666666666667,side plank
+X8qDwn1A,Reverse side plank elbow and foot torso twist,side plank,16.24556666666667,20.24556666666667,test,0.9916666666666667,side plank
+X8qDwn1A,Reverse side plank elbow and foot torso twist,side plank,20.24556666666667,24.24556666666667,test,0.9292929292929293,plank to pike
+X8qDwn1A,Reverse side plank elbow and foot torso twist,side plank,24.245566666666672,28.245566666666672,test,0.7452020202020202,plank to pike
+X8qDwn1A,Reverse side plank elbow and foot torso twist,side plank,28.245566666666676,32.245566666666676,test,0.7861111111111111,plank to pike
+X8qDwn1A,Reverse side plank elbow and foot torso twist,side plank,32.245566666666676,36.245566666666676,test,0.7613636363636364,side plank
+X8qDwn1A,Reverse side plank elbow and foot torso twist,side plank,36.245566666666676,40.245566666666676,test,0.975,side plank
+X8qDwn1A,Reverse side plank elbow and foot torso twist,side plank,40.245566666666676,44.245566666666676,test,0.9833333333333333,side plank
+X8qDwn1A,Reverse side plank elbow and foot torso twist,side plank,44.24556666666668,48.24556666666668,test,0.9916666666666667,side plank
+XmnMF1Fc,Runner lunge stay hinge double kick,runner lunge,22.493333333333336,26.493333333333336,test,0.8414141414141414,runner lunge
+XmnMF1Fc,Runner lunge stay hinge double kick,runner lunge,26.493333333333336,30.493333333333336,test,0.8414141414141414,runner lunge
+XmnMF1Fc,Runner lunge stay hinge double kick,runner lunge,30.493333333333336,34.49333333333334,test,0.8414141414141414,runner lunge
+XmnMF1Fc,Runner lunge stay hinge double kick,runner lunge,34.49333333333334,38.49333333333334,test,0.8414141414141414,runner lunge
+XmnMF1Fc,Runner lunge stay hinge double kick,runner lunge,38.49333333333334,42.49333333333334,test,0.8414141414141414,runner lunge
+XmnMF1Fc,Runner lunge stay hinge double kick,runner lunge,42.49333333333334,46.49333333333334,test,0.8414141414141414,runner lunge
+XmnMF1Fc,Runner lunge stay hinge double kick,runner lunge,46.49333333333334,50.49333333333334,test,0.8414141414141414,runner lunge
+XmnMF1Fc,Runner lunge stay hinge double kick,runner lunge,50.49333333333334,54.49333333333334,test,0.9047979797979798,runner lunge
+XmnMF1Fc,Runner lunge stay hinge double kick,runner lunge,54.49333333333334,58.49333333333334,test,0.952020202020202,runner lunge
+XmnMF1Fc,Runner lunge stay hinge double kick,runner lunge,58.49333333333334,62.49333333333334,test,0.9017676767676768,runner lunge
+XmnMF1Fc,Runner lunge stay hinge double kick,runner lunge,62.49333333333334,66.49333333333334,test,0.9015151515151515,runner lunge
+XmnMF1Fc,Runner lunge stay hinge double kick,runner lunge,66.49333333333334,70.49333333333334,test,0.8987373737373737,runner lunge
+XmnMF1Fc,Runner lunge stay hinge double kick,runner lunge,70.49333333333334,74.49333333333334,test,0.8414141414141414,runner lunge
+XmnMF1Fc,Runner lunge stay hinge double kick,runner lunge,74.49333333333334,78.49333333333334,test,0.8414141414141414,runner lunge
+XmnMF1Fc,Runner lunge stay hinge double kick,runner lunge,78.49333333333334,82.49333333333334,test,0.8414141414141414,runner lunge
+XmnMF1Fc,Runner lunge stay hinge double kick,runner lunge,82.49333333333334,86.49333333333334,test,0.8414141414141414,runner lunge
+ZR7Mlo0T,Reverse giant side plank hand and foot,side plank,12.113333333333333,16.113333333333333,test,0.9916666666666667,side plank
+ZR7Mlo0T,Reverse giant side plank hand and foot,side plank,16.113333333333333,20.113333333333333,test,0.9916666666666667,side plank
+ZR7Mlo0T,Reverse giant side plank hand and foot,side plank,20.113333333333333,24.113333333333333,test,0.9916666666666667,side plank
+ZR7Mlo0T,Reverse giant side plank hand and foot,side plank,24.113333333333333,28.113333333333333,test,0.9916666666666667,side plank
+ZR7Mlo0T,Reverse giant side plank hand and foot,side plank,28.113333333333333,32.11333333333333,test,0.9916666666666667,side plank
+ZR7Mlo0T,Reverse giant side plank hand and foot,side plank,32.11333333333333,36.11333333333333,test,0.9916666666666667,side plank
+ZR7Mlo0T,Reverse giant side plank hand and foot,side plank,36.11333333333333,40.11333333333333,test,0.9916666666666667,side plank
+ZR7Mlo0T,Reverse giant side plank hand and foot,side plank,40.11333333333333,44.11333333333333,test,0.9916666666666667,side plank
+ZR7Mlo0T,Reverse giant side plank hand and foot,side plank,44.11333333333333,48.11333333333333,test,0.8474747474747475,plank to pike
+aoRB5fq5,Giant super crunch leg static,abdominal crunch,8.600258333333334,12.600258333333334,test,0.8343434343434344,abdominal crunch
+aoRB5fq5,Giant super crunch leg static,abdominal crunch,12.600258333333334,16.600258333333336,test,0.8045454545454546,abdominal crunch
+aoRB5fq5,Giant super crunch leg static,abdominal crunch,16.600258333333336,20.600258333333336,test,0.7893939393939394,abdominal crunch
+aoRB5fq5,Giant super crunch leg static,abdominal crunch,20.600258333333336,24.600258333333336,test,0.8232323232323232,abdominal crunch
+aoRB5fq5,Giant super crunch leg static,abdominal crunch,24.600258333333336,28.600258333333336,test,0.7977272727272727,abdominal crunch
+aoRB5fq5,Giant super crunch leg static,abdominal crunch,28.600258333333336,32.600258333333336,test,0.7722222222222223,abdominal crunch
+cFLeWYAS,Runner lunge hand off,runner lunge,22.5,26.5,test,0.8631313131313131,runner lunge
+cFLeWYAS,Runner lunge hand off,runner lunge,26.5,30.5,test,0.8696969696969697,runner lunge
+cFLeWYAS,Runner lunge hand off,runner lunge,30.5,34.5,test,0.8484848484848485,runner lunge
+cFLeWYAS,Runner lunge hand off,runner lunge,34.5,38.5,test,0.8484848484848485,runner lunge
+cFLeWYAS,Runner lunge hand off,runner lunge,38.5,42.5,test,0.8484848484848485,runner lunge
+cFLeWYAS,Runner lunge hand off,runner lunge,42.5,46.5,test,0.8484848484848485,runner lunge
+cFLeWYAS,Runner lunge hand off,runner lunge,46.5,50.5,test,0.8484848484848485,runner lunge
+cFLeWYAS,Runner lunge hand off,runner lunge,50.5,54.5,test,0.8484848484848485,runner lunge
+cFLeWYAS,Runner lunge hand off,runner lunge,54.5,58.5,test,0.8484848484848485,runner lunge
+cFLeWYAS,Runner lunge hand off,runner lunge,58.5,62.5,test,0.8484848484848485,runner lunge
+cFLeWYAS,Runner lunge hand off,runner lunge,62.5,66.5,test,0.9914141414141414,runner lunge
+cFLeWYAS,Runner lunge hand off,runner lunge,66.5,70.5,test,1.0,runner lunge
+cFLeWYAS,Runner lunge hand off,runner lunge,70.5,74.5,test,1.0,runner lunge
+cFLeWYAS,Runner lunge hand off,runner lunge,74.5,78.5,test,1.0,runner lunge
+cFLeWYAS,Runner lunge hand off,runner lunge,78.5,82.5,test,1.0,runner lunge
+cFLeWYAS,Runner lunge hand off,runner lunge,82.5,86.5,test,1.0,runner lunge
+cslXYMmH,Side plank elbow and knee side crunch,side plank,17.667650000000002,21.667650000000002,test,0.9916666666666667,side plank
+cslXYMmH,Side plank elbow and knee side crunch,side plank,21.667650000000002,25.667650000000002,test,0.9916666666666667,side plank
+cslXYMmH,Side plank elbow and knee side crunch,side plank,25.667650000000002,29.667650000000002,test,0.9916666666666667,side plank
+cslXYMmH,Side plank elbow and knee side crunch,side plank,29.667650000000002,33.66765,test,0.9916666666666667,side plank
+cslXYMmH,Side plank elbow and knee side crunch,side plank,33.66765,37.66765,test,0.9916666666666667,side plank
+cslXYMmH,Side plank elbow and knee side crunch,side plank,37.66765,41.66765,test,0.9833333333333333,side plank
+cslXYMmH,Side plank elbow and knee side crunch,side plank,41.66765,45.66765,test,0.975,side plank
+cslXYMmH,Side plank elbow and knee side crunch,side plank,49.66765,53.66765,test,0.7502525252525253,side plank
+cslXYMmH,Side plank elbow and knee side crunch,side plank,53.66765,57.66765,test,0.9058080808080808,side plank
+cslXYMmH,Side plank elbow and knee side crunch,side plank,57.66765,61.66765,test,0.7803030303030303,side plank
+cslXYMmH,Side plank elbow and knee side crunch,side plank,61.66765,65.66765000000001,test,0.9916666666666667,side plank
+cslXYMmH,Side plank elbow and knee side crunch,side plank,65.66765000000001,69.66765000000001,test,0.9916666666666667,side plank
+dVseGdko,Runner lunge pulse,runner lunge,8.953333333333333,12.953333333333333,test,0.805050505050505,runner lunge
+dVseGdko,Runner lunge pulse,runner lunge,12.953333333333333,16.953333333333333,test,0.8320707070707071,elevator lunge
+dVseGdko,Runner lunge pulse,runner lunge,16.953333333333333,20.953333333333333,test,0.8414141414141414,elevator lunge
+dVseGdko,Runner lunge pulse,runner lunge,20.953333333333333,24.953333333333333,test,0.8414141414141414,elevator lunge
+dVseGdko,Runner lunge pulse,runner lunge,24.953333333333333,28.953333333333333,test,0.8414141414141414,elevator lunge
+dVseGdko,Runner lunge pulse,runner lunge,28.953333333333333,32.95333333333333,test,0.8414141414141414,elevator lunge
+dz2cJ7p0,Runner lunge stay hinge double kick and twist,runner lunge,26.426666666666666,30.426666666666666,test,0.8325757575757575,runner lunge
+dz2cJ7p0,Runner lunge stay hinge double kick and twist,runner lunge,30.426666666666666,34.42666666666666,test,0.8414141414141414,runner lunge
+dz2cJ7p0,Runner lunge stay hinge double kick and twist,runner lunge,34.42666666666666,38.42666666666666,test,0.8414141414141414,elevator lunge
+dz2cJ7p0,Runner lunge stay hinge double kick and twist,runner lunge,38.42666666666666,42.42666666666666,test,0.8414141414141414,runner lunge
+dz2cJ7p0,Runner lunge stay hinge double kick and twist,runner lunge,42.42666666666666,46.42666666666666,test,0.85,runner lunge
+dz2cJ7p0,Runner lunge stay hinge double kick and twist,runner lunge,46.42666666666666,50.42666666666666,test,0.8626262626262626,side plank
+dz2cJ7p0,Runner lunge stay hinge double kick and twist,runner lunge,50.42666666666666,54.42666666666666,test,0.8287878787878787,side plank
+dz2cJ7p0,Runner lunge stay hinge double kick and twist,runner lunge,54.42666666666666,58.42666666666666,test,0.8053030303030303,side plank
+dz2cJ7p0,Runner lunge stay hinge double kick and twist,runner lunge,58.42666666666666,62.42666666666666,test,0.8053030303030303,side plank
+dz2cJ7p0,Runner lunge stay hinge double kick and twist,runner lunge,66.42666666666666,70.42666666666666,test,0.8512626262626263,side plank
+dz2cJ7p0,Runner lunge stay hinge double kick and twist,runner lunge,70.42666666666666,74.42666666666666,test,0.7777777777777778,side plank
+dz2cJ7p0,Runner lunge stay hinge double kick and twist,runner lunge,74.42666666666666,78.42666666666666,test,0.8232323232323232,side plank
+dz2cJ7p0,Runner lunge stay hinge double kick and twist,runner lunge,78.42666666666666,82.42666666666666,test,0.7914141414141415,side plank
+dz2cJ7p0,Runner lunge stay hinge double kick and twist,runner lunge,82.42666666666666,86.42666666666666,test,0.8015151515151515,side plank
+dz2cJ7p0,Runner lunge stay hinge double kick and twist,runner lunge,86.42666666666666,90.42666666666666,test,0.8505050505050505,runner lunge
+dz2cJ7p0,Runner lunge stay hinge double kick and twist,runner lunge,90.42666666666666,94.42666666666666,test,0.8318181818181818,runner lunge
+dz2cJ7p0,Runner lunge stay hinge double kick and twist,runner lunge,94.42666666666666,98.42666666666666,test,0.817929292929293,runner lunge
+dz2cJ7p0,Runner lunge stay hinge double kick and twist,runner lunge,98.42666666666666,102.42666666666666,test,0.8414141414141414,runner lunge
+fRhZJHb8,Side plank elbow and foot side crunch,side plank,11.76175,15.76175,test,0.9916666666666667,side plank
+fRhZJHb8,Side plank elbow and foot side crunch,side plank,15.76175,19.76175,test,0.9833333333333333,side plank
+fRhZJHb8,Side plank elbow and foot side crunch,side plank,19.76175,23.76175,test,0.9916666666666667,side plank
+fRhZJHb8,Side plank elbow and foot side crunch,side plank,23.76175,27.76175,test,0.9916666666666667,side plank
+fRhZJHb8,Side plank elbow and foot side crunch,side plank,35.76175,39.76175,test,0.9608585858585859,side plank
+fRhZJHb8,Side plank elbow and foot side crunch,side plank,39.76175,43.76175,test,0.9916666666666667,side plank
+ffgtxvKP,Scrambled side plank hand side kick,side plank,19.033333333333335,23.033333333333335,test,0.9090909090909091,skating
+ffgtxvKP,Scrambled side plank hand side kick,side plank,23.033333333333335,27.033333333333335,test,0.9090909090909091,skating
+ffgtxvKP,Scrambled side plank hand side kick,side plank,27.033333333333335,31.033333333333335,test,0.9090909090909091,side plank
+ffgtxvKP,Scrambled side plank hand side kick,side plank,31.033333333333335,35.03333333333333,test,0.9090909090909091,side plank
+ffgtxvKP,Scrambled side plank hand side kick,side plank,35.03333333333333,39.03333333333333,test,0.9090909090909091,side plank
+ffgtxvKP,Scrambled side plank hand side kick,side plank,39.03333333333333,43.03333333333333,test,0.9131313131313131,side plank
+ffgtxvKP,Scrambled side plank hand side kick,side plank,43.03333333333333,47.03333333333333,test,0.9381313131313131,side plank
+ffgtxvKP,Scrambled side plank hand side kick,side plank,47.03333333333333,51.03333333333333,test,0.9090909090909091,side plank
+ffgtxvKP,Scrambled side plank hand side kick,side plank,51.03333333333333,55.03333333333333,test,0.9919191919191919,side plank
+ffgtxvKP,Scrambled side plank hand side kick,side plank,55.03333333333333,59.03333333333333,test,1.0,side plank
+ffgtxvKP,Scrambled side plank hand side kick,side plank,59.03333333333333,63.03333333333333,test,0.8401515151515152,side plank
+gKL8VOgx,Elevator lunge deep lunge,elevator lunge,19.906666666666666,23.906666666666666,test,0.8414141414141414,runner lunge
+gKL8VOgx,Elevator lunge deep lunge,elevator lunge,23.906666666666666,27.906666666666666,test,0.8414141414141414,elevator lunge
+gKL8VOgx,Elevator lunge deep lunge,elevator lunge,27.906666666666666,31.906666666666666,test,0.8414141414141414,elevator lunge
+gKL8VOgx,Elevator lunge deep lunge,elevator lunge,31.906666666666666,35.906666666666666,test,0.8414141414141414,elevator lunge
+gKL8VOgx,Elevator lunge deep lunge,elevator lunge,35.906666666666666,39.906666666666666,test,0.8414141414141414,elevator lunge
+gKL8VOgx,Elevator lunge deep lunge,elevator lunge,39.906666666666666,43.906666666666666,test,0.8414141414141414,elevator lunge
+gKL8VOgx,Elevator lunge deep lunge,elevator lunge,43.906666666666666,47.906666666666666,test,0.8547979797979798,elevator lunge
+gKL8VOgx,Elevator lunge deep lunge,elevator lunge,47.906666666666666,51.906666666666666,test,0.8527777777777777,elevator lunge
+gKL8VOgx,Elevator lunge deep lunge,elevator lunge,51.906666666666666,55.906666666666666,test,0.9573232323232324,elevator lunge
+gKL8VOgx,Elevator lunge deep lunge,elevator lunge,55.906666666666666,59.906666666666666,test,0.9318181818181818,elevator lunge
+gKL8VOgx,Elevator lunge deep lunge,elevator lunge,59.906666666666666,63.906666666666666,test,0.8575757575757575,elevator lunge
+gKL8VOgx,Elevator lunge deep lunge,elevator lunge,63.906666666666666,67.90666666666667,test,0.8414141414141414,elevator lunge
+gKL8VOgx,Elevator lunge deep lunge,elevator lunge,67.90666666666667,71.90666666666667,test,0.8414141414141414,elevator lunge
+gKL8VOgx,Elevator lunge deep lunge,elevator lunge,71.90666666666667,75.90666666666667,test,0.8414141414141414,elevator lunge
+gzasTYPv,Reverse giant side plank elbow and knee leg circle,side plank,13.380033333333333,17.380033333333333,test,0.8113636363636364,side plank
+gzasTYPv,Reverse giant side plank elbow and knee leg circle,side plank,17.380033333333333,21.380033333333333,test,0.85,side plank
+gzasTYPv,Reverse giant side plank elbow and knee leg circle,side plank,21.380033333333333,25.380033333333333,test,0.9012626262626262,side plank
+gzasTYPv,Reverse giant side plank elbow and knee leg circle,side plank,25.380033333333333,29.380033333333333,test,0.9015151515151515,side plank
+gzasTYPv,Reverse giant side plank elbow and knee leg circle,side plank,29.380033333333333,33.38003333333333,test,0.9015151515151515,side plank
+gzasTYPv,Reverse giant side plank elbow and knee leg circle,side plank,33.38003333333333,37.38003333333333,test,0.9015151515151515,side plank
+gzasTYPv,Reverse giant side plank elbow and knee leg circle,side plank,37.38003333333333,41.38003333333333,test,0.9015151515151515,side plank
+gzasTYPv,Reverse giant side plank elbow and knee leg circle,side plank,41.38003333333333,45.38003333333333,test,0.8939393939393939,side plank
+gzasTYPv,Reverse giant side plank elbow and knee leg circle,side plank,45.38003333333333,49.38003333333333,test,0.8863636363636364,side plank
+gzasTYPv,Reverse giant side plank elbow and knee leg circle,side plank,49.38003333333333,53.38003333333333,test,0.8939393939393939,side plank
+hdKp7yc9,Skating ferris wheel,skating,12.095416666666667,16.095416666666665,test,0.9808080808080808,skating
+hdKp7yc9,Skating ferris wheel,skating,16.095416666666665,20.095416666666665,test,0.8967171717171717,skating
+hdKp7yc9,Skating ferris wheel,skating,20.095416666666665,24.095416666666665,test,0.9785353535353535,skating
+hdKp7yc9,Skating ferris wheel,skating,24.09541666666666,28.09541666666666,test,0.9757575757575757,skating
+hdKp7yc9,Skating ferris wheel,skating,28.095416666666658,32.09541666666666,test,0.9015151515151515,skating
+hdKp7yc9,Skating ferris wheel,skating,32.09541666666666,36.09541666666666,test,0.8383838383838383,skating
+hdKp7yc9,Skating ferris wheel,skating,36.09541666666666,40.09541666666666,test,0.7484848484848485,skating
+hdKp7yc9,Skating ferris wheel,skating,40.09541666666665,44.09541666666665,test,0.8590909090909091,skating
+hdKp7yc9,Skating ferris wheel,skating,44.09541666666665,48.09541666666665,test,0.9916666666666667,skating
+hw8FpIkh,Super crunch,abdominal crunch,7.640966666666667,11.640966666666667,test,0.7878787878787878,abdominal crunch
+hw8FpIkh,Super crunch,abdominal crunch,11.640966666666667,15.640966666666667,test,0.7924242424242425,abdominal crunch
+hw8FpIkh,Super crunch,abdominal crunch,15.640966666666667,19.640966666666667,test,0.7916666666666666,abdominal crunch
+hw8FpIkh,Super crunch,abdominal crunch,19.640966666666667,23.640966666666667,test,0.771969696969697,abdominal crunch
+hw8FpIkh,Super crunch,abdominal crunch,23.640966666666667,27.640966666666667,test,0.7558080808080808,abdominal crunch
+igSP9QNo,Skating pulse,skating,16.193333333333335,20.193333333333335,test,0.7588383838383839,skating
+igSP9QNo,Skating pulse,skating,20.193333333333335,24.193333333333335,test,0.7441919191919192,skating
+igSP9QNo,Skating pulse,skating,24.19333333333334,28.19333333333334,test,0.7532828282828283,skating
+igSP9QNo,Skating pulse,skating,28.193333333333342,32.19333333333334,test,0.7482323232323232,skating
+igSP9QNo,Skating pulse,skating,32.19333333333334,36.19333333333334,test,0.746969696969697,skating
+igSP9QNo,Skating pulse,skating,36.19333333333334,40.19333333333334,test,0.7449494949494949,skating
+igSP9QNo,Skating pulse,skating,40.19333333333334,44.19333333333334,test,0.7568181818181818,skating
+igSP9QNo,Skating pulse,skating,44.19333333333335,48.19333333333335,test,0.7547979797979798,skating
+kd1Zcz1I,Reverse plank to pike calf raise hand,plank to pike,19.48,23.48,test,0.8032828282828283,plank to pike
+kd1Zcz1I,Reverse plank to pike calf raise hand,plank to pike,23.48,27.48,test,0.827020202020202,plank to pike
+kd1Zcz1I,Reverse plank to pike calf raise hand,plank to pike,27.48,31.48,test,0.8734848484848485,plank to pike
+kd1Zcz1I,Reverse plank to pike calf raise hand,plank to pike,43.480000000000004,47.480000000000004,test,0.7785353535353535,plank to pike
+kd1Zcz1I,Reverse plank to pike calf raise hand,plank to pike,47.480000000000004,51.480000000000004,test,0.8376262626262626,plank to pike
+kd1Zcz1I,Reverse plank to pike calf raise hand,plank to pike,51.480000000000004,55.480000000000004,test,0.8227272727272728,plank to pike
+kd1Zcz1I,Reverse plank to pike calf raise hand,plank to pike,67.48,71.48,test,0.7621212121212121,plank to pike
+kd1Zcz1I,Reverse plank to pike calf raise hand,plank to pike,71.48,75.48,test,0.8093434343434344,plank to pike
+lCIMhfgW,Elevator heavy plus carriage kick,elevator lunge,24.833333333333336,28.833333333333336,test,0.8414141414141414,runner lunge
+lCIMhfgW,Elevator heavy plus carriage kick,elevator lunge,28.833333333333336,32.833333333333336,test,0.8414141414141414,elevator lunge
+lCIMhfgW,Elevator heavy plus carriage kick,elevator lunge,32.833333333333336,36.833333333333336,test,0.8414141414141414,elevator lunge
+lCIMhfgW,Elevator heavy plus carriage kick,elevator lunge,36.833333333333336,40.833333333333336,test,0.8414141414141414,elevator lunge
+lCIMhfgW,Elevator heavy plus carriage kick,elevator lunge,40.833333333333336,44.833333333333336,test,0.8414141414141414,runner lunge
+lCIMhfgW,Elevator heavy plus carriage kick,elevator lunge,44.833333333333336,48.833333333333336,test,0.8414141414141414,runner lunge
+lCIMhfgW,Elevator heavy plus carriage kick,elevator lunge,48.833333333333336,52.833333333333336,test,0.8320707070707071,runner lunge
+lCIMhfgW,Elevator heavy plus carriage kick,elevator lunge,52.833333333333336,56.833333333333336,test,0.8590909090909091,elevator lunge
+lCIMhfgW,Elevator heavy plus carriage kick,elevator lunge,56.833333333333336,60.833333333333336,test,0.8646464646464647,elevator lunge
+lCIMhfgW,Elevator heavy plus carriage kick,elevator lunge,60.833333333333336,64.83333333333334,test,0.8787878787878788,elevator lunge
+lCIMhfgW,Elevator heavy plus carriage kick,elevator lunge,64.83333333333334,68.83333333333334,test,0.898989898989899,runner lunge
+lCIMhfgW,Elevator heavy plus carriage kick,elevator lunge,68.83333333333334,72.83333333333334,test,0.8954545454545455,runner lunge
+lCIMhfgW,Elevator heavy plus carriage kick,elevator lunge,72.83333333333334,76.83333333333334,test,0.8898989898989899,elevator lunge
+lCIMhfgW,Elevator heavy plus carriage kick,elevator lunge,76.83333333333334,80.83333333333334,test,0.8335858585858585,elevator lunge
+lCIMhfgW,Elevator heavy plus carriage kick,elevator lunge,80.83333333333334,84.83333333333334,test,0.9035353535353535,elevator lunge
+lCIMhfgW,Elevator heavy plus carriage kick,elevator lunge,84.83333333333334,88.83333333333334,test,0.9012626262626262,elevator lunge
+lCIMhfgW,Elevator heavy plus carriage kick,elevator lunge,88.83333333333334,92.83333333333334,test,0.8459595959595959,runner lunge
+lCIMhfgW,Elevator heavy plus carriage kick,elevator lunge,92.83333333333334,96.83333333333334,test,0.8595959595959596,runner lunge
+mV2D1E38,Reverse side plank elbow and foot leg circle,side plank,8.35835,12.35835,test,0.9916666666666667,side plank
+mV2D1E38,Reverse side plank elbow and foot leg circle,side plank,12.35835,16.35835,test,0.9916666666666667,side plank
+mV2D1E38,Reverse side plank elbow and foot leg circle,side plank,16.35835,20.35835,test,0.9873737373737373,side plank
+mV2D1E38,Reverse side plank elbow and foot leg circle,side plank,24.35835,28.35835,test,0.9138888888888889,side plank
+nC4ZFnMV,Plank to pike 2,plank to pike,11.966666666666667,15.966666666666667,test,0.9244949494949495,plank to pike
+nC4ZFnMV,Plank to pike 2,plank to pike,15.966666666666667,19.96666666666667,test,0.9737373737373738,plank to pike
+nC4ZFnMV,Plank to pike 2,plank to pike,35.96666666666667,39.96666666666667,test,0.8469696969696969,plank to pike
+np4TUOZs,Giant side plank hand and knee,side plank,12.620000000000001,16.62,test,0.8113636363636364,side plank
+np4TUOZs,Giant side plank hand and knee,side plank,16.62,20.62,test,0.8113636363636364,side plank
+np4TUOZs,Giant side plank hand and knee,side plank,20.62,24.62,test,0.8113636363636364,side plank
+np4TUOZs,Giant side plank hand and knee,side plank,24.62,28.62,test,0.8113636363636364,side plank
+np4TUOZs,Giant side plank hand and knee,side plank,28.62,32.620000000000005,test,0.7906565656565656,side plank
+np4TUOZs,Giant side plank hand and knee,side plank,32.620000000000005,36.620000000000005,test,0.7858585858585858,plank to pike
+np4TUOZs,Giant side plank hand and knee,side plank,36.620000000000005,40.620000000000005,test,0.7351010101010101,bear
+np4TUOZs,Giant side plank hand and knee,side plank,40.620000000000005,44.620000000000005,test,0.7606060606060606,side plank
+np4TUOZs,Giant side plank hand and knee,side plank,44.620000000000005,48.620000000000005,test,0.8113636363636364,side plank
+oNSh8YJA,Reverse twisted plank to pike hand,plank to pike,23.12,27.12,test,0.7376262626262626,plank to pike
+oNSh8YJA,Reverse twisted plank to pike hand,plank to pike,27.12,31.12,test,0.7893939393939394,plank to pike
+oNSh8YJA,Reverse twisted plank to pike hand,plank to pike,39.120000000000005,43.120000000000005,test,0.7699494949494949,plank to pike
+oNSh8YJA,Reverse twisted plank to pike hand,plank to pike,43.120000000000005,47.120000000000005,test,0.8459595959595959,plank to pike
+oNSh8YJA,Reverse twisted plank to pike hand,plank to pike,47.120000000000005,51.120000000000005,test,0.7358585858585859,plank to pike
+opFsntPQ,Giant super crunch oblique twist,abdominal crunch,13.346666666666668,17.346666666666668,test,0.8098484848484848,abdominal crunch
+opFsntPQ,Giant super crunch oblique twist,abdominal crunch,17.346666666666668,21.346666666666668,test,0.7954545454545454,abdominal crunch
+opFsntPQ,Giant super crunch oblique twist,abdominal crunch,21.346666666666668,25.346666666666668,test,0.7967171717171717,abdominal crunch
+opFsntPQ,Giant super crunch oblique twist,abdominal crunch,29.346666666666668,33.346666666666664,test,0.7689393939393939,abdominal crunch
+opFsntPQ,Giant super crunch oblique twist,abdominal crunch,37.346666666666664,41.346666666666664,test,0.7674242424242425,abdominal crunch
+opFsntPQ,Giant super crunch oblique twist,abdominal crunch,41.346666666666664,45.346666666666664,test,0.7598484848484849,abdominal crunch
+opFsntPQ,Giant super crunch oblique twist,abdominal crunch,45.346666666666664,49.346666666666664,test,0.802020202020202,abdominal crunch
+opFsntPQ,Giant super crunch oblique twist,abdominal crunch,49.346666666666664,53.346666666666664,test,0.8154040404040404,abdominal crunch
+pPyigBEa,Reverse side plank elbow and knee leg circle,side plank,12.8128,16.8128,test,0.8931818181818182,side plank
+pPyigBEa,Reverse side plank elbow and knee leg circle,side plank,16.8128,20.8128,test,0.8664141414141414,side plank
+pPyigBEa,Reverse side plank elbow and knee leg circle,side plank,20.8128,24.8128,test,0.8691919191919192,side plank
+pPyigBEa,Reverse side plank elbow and knee leg circle,side plank,32.812799999999996,36.812799999999996,test,0.9184343434343434,side plank
+pPyigBEa,Reverse side plank elbow and knee leg circle,side plank,36.812799999999996,40.812799999999996,test,0.922979797979798,side plank
+pPyigBEa,Reverse side plank elbow and knee leg circle,side plank,40.812799999999996,44.812799999999996,test,0.9227272727272727,side plank
+pPyigBEa,Reverse side plank elbow and knee leg circle,side plank,44.812799999999996,48.812799999999996,test,0.9217171717171717,side plank
+qd3IZeIv,Giant super crunch leg static oblique twist,abdominal crunch,11.2112,15.2112,test,0.7800505050505051,abdominal crunch
+qd3IZeIv,Giant super crunch leg static oblique twist,abdominal crunch,15.2112,19.211199999999998,test,0.795959595959596,abdominal crunch
+qd3IZeIv,Giant super crunch leg static oblique twist,abdominal crunch,19.211199999999998,23.211199999999998,test,0.8323232323232324,abdominal crunch
+qd3IZeIv,Giant super crunch leg static oblique twist,abdominal crunch,23.211199999999998,27.211199999999998,test,0.8502525252525253,abdominal crunch
+qd3IZeIv,Giant super crunch leg static oblique twist,abdominal crunch,27.211199999999998,31.211199999999998,test,0.7891414141414141,abdominal crunch
+qd3IZeIv,Giant super crunch leg static oblique twist,abdominal crunch,31.211199999999998,35.2112,test,0.8065656565656566,abdominal crunch
+qd3IZeIv,Giant super crunch leg static oblique twist,abdominal crunch,35.2112,39.2112,test,0.7984848484848485,abdominal crunch
+qd3IZeIv,Giant super crunch leg static oblique twist,abdominal crunch,39.2112,43.2112,test,0.8088383838383838,abdominal crunch
+rBtQ60Nc,Side plank elbow and foot torso twist,side plank,11.703358333333334,15.703358333333334,test,0.9714646464646465,side plank
+rBtQ60Nc,Side plank elbow and foot torso twist,side plank,15.703358333333334,19.703358333333334,test,0.9686868686868687,side plank
+rBtQ60Nc,Side plank elbow and foot torso twist,side plank,19.703358333333334,23.703358333333334,test,0.7310606060606061,plank to pike
+rBtQ60Nc,Side plank elbow and foot torso twist,side plank,35.703358333333334,39.703358333333334,test,0.9194444444444444,side plank
+rBtQ60Nc,Side plank elbow and foot torso twist,side plank,39.703358333333334,43.703358333333334,test,0.9421717171717172,side plank
+s21aGUZW,Reverse super crunch oblique crunch,abdominal crunch,13.722041666666668,17.72204166666667,test,0.782070707070707,abdominal crunch
+s21aGUZW,Reverse super crunch oblique crunch,abdominal crunch,17.72204166666667,21.72204166666667,test,0.8194444444444444,abdominal crunch
+s21aGUZW,Reverse super crunch oblique crunch,abdominal crunch,21.72204166666667,25.72204166666667,test,0.8393939393939394,abdominal crunch
+s21aGUZW,Reverse super crunch oblique crunch,abdominal crunch,25.722041666666673,29.722041666666673,test,0.8181818181818182,abdominal crunch
+s21aGUZW,Reverse super crunch oblique crunch,abdominal crunch,29.722041666666676,33.72204166666668,test,0.8234848484848485,abdominal crunch
+s21aGUZW,Reverse super crunch oblique crunch,abdominal crunch,33.72204166666668,37.72204166666668,test,0.8333333333333334,abdominal crunch
+s21aGUZW,Reverse super crunch oblique crunch,abdominal crunch,37.72204166666668,41.72204166666668,test,0.818939393939394,abdominal crunch
+s21aGUZW,Reverse super crunch oblique crunch,abdominal crunch,41.722041666666684,45.722041666666684,test,0.8212121212121212,abdominal crunch
+s21aGUZW,Reverse super crunch oblique crunch,abdominal crunch,45.722041666666684,49.722041666666684,test,0.8931818181818182,abdominal crunch
+s21aGUZW,Reverse super crunch oblique crunch,abdominal crunch,49.722041666666684,53.722041666666684,test,0.9042929292929293,abdominal crunch
+tBLyLLc3,Reverse runner lunge stay hinge double kick and twist,runner lunge,20.853333333333335,24.853333333333335,test,0.8414141414141414,runner lunge
+tBLyLLc3,Reverse runner lunge stay hinge double kick and twist,runner lunge,24.853333333333335,28.853333333333335,test,0.8414141414141414,runner lunge
+tBLyLLc3,Reverse runner lunge stay hinge double kick and twist,runner lunge,28.853333333333335,32.85333333333334,test,0.8436868686868687,runner lunge
+tBLyLLc3,Reverse runner lunge stay hinge double kick and twist,runner lunge,32.85333333333334,36.85333333333334,test,0.9717171717171718,runner lunge
+tBLyLLc3,Reverse runner lunge stay hinge double kick and twist,runner lunge,36.85333333333334,40.85333333333334,test,0.8474747474747475,runner lunge
+tBLyLLc3,Reverse runner lunge stay hinge double kick and twist,runner lunge,40.85333333333334,44.85333333333334,test,0.8161616161616162,runner lunge
+tBLyLLc3,Reverse runner lunge stay hinge double kick and twist,runner lunge,44.85333333333334,48.85333333333334,test,0.8414141414141414,runner lunge
+tBLyLLc3,Reverse runner lunge stay hinge double kick and twist,runner lunge,48.85333333333334,52.85333333333334,test,0.8737373737373737,runner lunge
+tBLyLLc3,Reverse runner lunge stay hinge double kick and twist,runner lunge,52.85333333333334,56.85333333333334,test,0.8883838383838384,runner lunge
+tBLyLLc3,Reverse runner lunge stay hinge double kick and twist,runner lunge,56.85333333333334,60.85333333333334,test,0.9714646464646465,runner lunge
+tBLyLLc3,Reverse runner lunge stay hinge double kick and twist,runner lunge,60.85333333333334,64.85333333333334,test,0.9916666666666667,runner lunge
+tBLyLLc3,Reverse runner lunge stay hinge double kick and twist,runner lunge,64.85333333333334,68.85333333333334,test,0.9883838383838384,runner lunge
+tBLyLLc3,Reverse runner lunge stay hinge double kick and twist,runner lunge,68.85333333333334,72.85333333333334,test,0.9916666666666667,runner lunge
+tBLyLLc3,Reverse runner lunge stay hinge double kick and twist,runner lunge,72.85333333333334,76.85333333333334,test,0.9916666666666667,runner lunge
+tBLyLLc3,Reverse runner lunge stay hinge double kick and twist,runner lunge,76.85333333333334,80.85333333333334,test,0.9916666666666667,runner lunge
+vUbV0CvV,Runner lunge integrated double kick and hinge,runner lunge,19.873333333333335,23.873333333333335,test,0.8414141414141414,runner lunge
+vUbV0CvV,Runner lunge integrated double kick and hinge,runner lunge,23.873333333333335,27.873333333333335,test,0.8414141414141414,runner lunge
+vUbV0CvV,Runner lunge integrated double kick and hinge,runner lunge,27.873333333333335,31.873333333333335,test,0.8414141414141414,runner lunge
+vUbV0CvV,Runner lunge integrated double kick and hinge,runner lunge,31.873333333333335,35.873333333333335,test,0.8414141414141414,runner lunge
+vUbV0CvV,Runner lunge integrated double kick and hinge,runner lunge,35.873333333333335,39.873333333333335,test,0.8414141414141414,runner lunge
+vUbV0CvV,Runner lunge integrated double kick and hinge,runner lunge,39.873333333333335,43.873333333333335,test,0.8414141414141414,runner lunge
+vUbV0CvV,Runner lunge integrated double kick and hinge,runner lunge,43.873333333333335,47.873333333333335,test,0.8386363636363636,runner lunge
+vUbV0CvV,Runner lunge integrated double kick and hinge,runner lunge,47.873333333333335,51.873333333333335,test,0.8414141414141414,runner lunge
+vUbV0CvV,Runner lunge integrated double kick and hinge,runner lunge,51.873333333333335,55.873333333333335,test,0.8414141414141414,runner lunge
+vUbV0CvV,Runner lunge integrated double kick and hinge,runner lunge,55.873333333333335,59.873333333333335,test,0.8414141414141414,runner lunge
+vUbV0CvV,Runner lunge integrated double kick and hinge,runner lunge,59.873333333333335,63.873333333333335,test,0.8414141414141414,runner lunge
+yXja57xW,Reverse super crunch oblique twist,abdominal crunch,12.670991666666666,16.670991666666666,test,0.7512626262626263,abdominal crunch
+yXja57xW,Reverse super crunch oblique twist,abdominal crunch,16.670991666666666,20.670991666666666,test,0.7512626262626263,abdominal crunch
+yXja57xW,Reverse super crunch oblique twist,abdominal crunch,20.670991666666666,24.670991666666666,test,0.7333333333333333,abdominal crunch
+yXja57xW,Reverse super crunch oblique twist,abdominal crunch,24.670991666666666,28.670991666666666,test,0.776010101010101,abdominal crunch
+yXja57xW,Reverse super crunch oblique twist,abdominal crunch,28.670991666666666,32.670991666666666,test,0.782070707070707,abdominal crunch
+yXja57xW,Reverse super crunch oblique twist,abdominal crunch,32.670991666666666,36.670991666666666,test,0.7676767676767676,abdominal crunch
+yXja57xW,Reverse super crunch oblique twist,abdominal crunch,44.670991666666666,48.670991666666666,test,0.7540404040404041,abdominal crunch
+ygttQC3Q,Giant bear 2,bear,10.193333333333333,14.193333333333333,test,0.8297979797979798,bear
+ygttQC3Q,Giant bear 2,bear,14.193333333333333,18.193333333333335,test,0.8148989898989899,bear
+ygttQC3Q,Giant bear 2,bear,18.193333333333335,22.193333333333335,test,0.7714646464646465,bear
+ygttQC3Q,Giant bear 2,bear,22.193333333333335,26.193333333333335,test,0.806060606060606,bear
+ygttQC3Q,Giant bear 2,bear,30.193333333333335,34.193333333333335,test,0.8330808080808081,bear
+ygttQC3Q,Giant bear 2,bear,34.193333333333335,38.193333333333335,test,0.8305555555555556,bear
