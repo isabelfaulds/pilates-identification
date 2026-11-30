@@ -80,3 +80,16 @@ A six-class LSTM pilot uses 60-frame windows with training-only scaling and
 protected same-recording test chunks. See [training, paired noisy tests, saved
 model prediction and limitations](docs/pose-classification.md). The completed
 revised run is local at `data/processed/experiments/lstm_pilot_v2/`.
+
+
+## Python formatting
+
+Install the pinned development formatter and run Black from the repository root:
+
+```sh
+.venv/bin/python -m pip install -r requirements-dev.txt
+.venv/bin/python -m black .
+.venv/bin/python -m black --check .
+```
+
+Settings are in `pyproject.toml` (88-character lines, Python 3.12). Black formats Python scripts and tests; JavaScript tooling is unchanged.
