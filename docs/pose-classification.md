@@ -161,7 +161,7 @@ have different limitations; see [scikit-learn's guidance](https://scikit-learn.o
 
 Install analysis dependencies with `.venv/bin/python -m pip install -r requirements-analysis.txt`.
 
-The current group baseline consumes nonoverlapping four-second snippets from the central 60% of each recording. It summarizes all native-rate extracted frames using 80 angle features, then trains a Random Forest with a whole-video holdout. This does not preserve within-snippet order. The next planned sequence experiment is a four-second CNN–LSTM using 120 temporal samples and landmark coordinates, following Zhao et al.; it is not implemented in this update. Native extraction remains at each source video's frame rate.
+The current group baseline consumes nonoverlapping four-second snippets from the central 60% of each recording. It summarizes all native-rate extracted frames using 80 angle features, then trains a Random Forest with a whole-video holdout. This does not preserve within-snippet order. A separate four-second CNN–LSTM experiment uses 120 temporal samples and landmark coordinates, following the sequence structure described by Zhao et al. See the sequence experiment below. Native extraction remains at each source video's frame rate.
 
 ```sh
 .venv/bin/python tools/pose/train_group_baseline.py --library data/processed/library/20261127T194602Z/landmarks --output data/processed/experiments/group_rf_baseline
@@ -172,3 +172,18 @@ The current group baseline consumes nonoverlapping four-second snippets from the
 `plot_video_clusters.py` only renders saved coordinates and labels; it does not refit clustering or t-SNE. Video profiles use six angle-bin ratios, three percentiles, and standard deviation for each of eight angle measurements. The snapshot and exclusion files record which videos contribute. Dataset names, IDs, and group labels are metadata rather than clustering inputs. Generated datasets, trained models, and HTML outputs remain local. The baseline metrics, source/split manifest, and held-out video predictions are retained in `reports/group_rf_baseline/` for review.
 
 The library processor reads a fixed `input_manifest.json` of source paths and byte sizes under its `--output` directory. It checks existing extraction hashes/settings before skipping, writes progress to `status.json`, then combines landmarks and derives temporal features. Existing output directories with incompatible metadata require explicit handling rather than silent reuse.
+
+
+## Four-second group CNN–LSTM
+
+`tools/pose/train_group_cnn_lstm.py` reads the baseline clip/source manifest so the original whole-video test assignment stays fixed. A stratified 20% of the original training videos is reserved for validation. It uses the same three groups: bear, lunge, and quadruped kick.
+
+Each four-second clip is resampled to 120 time steps at 30 Hz from the saved native-frame landmarks. Input shape is `(120, 33, 3)`, using MediaPipe world XYZ. Coordinates are centered at the hip midpoint and divided by shoulder-to-hip distance while retaining body orientation. Low-confidence landmarks are missing; interpolation only bridges gaps of at most 0.15 seconds within the clip. Remaining values use training-only median imputation, followed by training-only standardization. Clips with less than 60% observed body-coordinate coverage are excluded. This normalization/masking and the smaller architecture differ from the paper, so this is an inspired pilot rather than a reproduction.
+
+TimeDistributed Conv1D layers learn features over the landmark axis per frame; an LSTM reads the ordered frame features and produces class probabilities. Training uses per-video/per-class weighting, validation-loss early stopping, a maximum of 40 epochs, and a fixed seed. The test set is evaluated after training. There is no unknown class, and title labels, camera cuts and the central-60% trim remain limitations.
+
+```sh
+.venv/bin/python tools/pose/train_group_cnn_lstm.py --library data/processed/library/20261127T194602Z/landmarks --baseline data/processed/experiments/group_rf_baseline --output data/processed/experiments/group_cnn_lstm
+```
+
+Outputs include the Keras model, preprocessing parameters, clip split/coverage manifest, history, held-out clip/video predictions and metrics. Generated files remain under the ignored experiment directory. Validation is withheld from the forest's original training pool, and confidence exclusions can change the usable clips, so model scores are not a strictly identical-data comparison.
