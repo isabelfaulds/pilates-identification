@@ -51,6 +51,17 @@ class CombineTests(unittest.TestCase):
             self.assertEqual(rows[0]["image_nose_x"], "")
             self.assertEqual(rows[2]["timestamp_s"], "0.0")
 
+    def test_ignores_unfinished_hidden_extraction_folders(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            self.make_sequence(root, "complete", [(0, 0.0, 0.5)])
+            unfinished = root / ".extract-interrupted"
+            unfinished.mkdir()
+            (unfinished / "frames.csv").write_text("unfinished data")
+            result = combine_csvs(root, root / "combined.csv")
+            self.assertEqual(result["videos"], 1)
+            self.assertEqual(result["frames"], 1)
+
     def test_invalid_sequence_does_not_replace_existing_combined_output(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

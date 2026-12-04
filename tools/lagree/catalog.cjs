@@ -93,29 +93,49 @@ async function main() {
       [/elevator/i, 'elevator lunge'],
       [/lunge|escalator/i, 'lunge'],
       [/plank to pike/i, 'plank to pike'],
+      [/side plank/i, 'side plank'],
+      [/super crunch|abdominal crunch/i, 'abdominal crunch'],
       [/spider kick/i, 'spider kick'],
       [/standing (?:inner|outer) thighs?/i, 'standing thigh'],
       [/side sweep/i, 'side sweep'],
       [/saw/i, 'saw'],
     ];
-    for (const row of rows) row.group = groupRules.filter(([pattern]) => pattern.test(row.name)).map(([,group]) => group).join('; ');
+    for (const row of rows) {
+      let groups = groupRules.filter(([pattern]) => pattern.test(row.name)).map(([,group]) => group);
+      if (/skating/i.test(row.name)) {
+        groups = groups.filter(group => !/lunge/i.test(group));
+        groups.push('skating');
+      }
+      if (/runner/i.test(row.name) && /lunge/i.test(row.name)) {
+        groups = groups.filter(group => group !== 'lunge');
+        groups.push('runner lunge');
+      }
+      // Individually reviewed abdominal crunch examples.
+      if (new Set(["asc5T4RD", "1BFtNZ54", "vtqegktY", "aoRB5fq5", "2q8Cw2HR", "cCsle7Fk"]).has(row.id)) groups.push('abdominal crunch');
+      row.group = [...new Set(groups)].join('; ');
+    }
     const dir = path.resolve(__dirname, '../../output/lagree');
     await fs.mkdir(dir, {recursive:true});
     // Keep manual selections from the CSV when refreshing the catalog.
     const { parse } = require('csv-parse/sync');
     let priorSelections = new Map();
+    let priorIgnored = new Map();
     try {
       const previous = parse(await fs.readFile(path.join(dir, 'micro-exercises.csv'), 'utf8'), { columns: true, skip_empty_lines: true, bom: true });
       priorSelections = new Map(previous.map(row => [row.id, row.training_data || '0']));
+      priorIgnored = new Map(previous.map(row => [row.id, row.ignore || '0']));
     } catch (error) { if (error.code !== 'ENOENT') throw error; }
     for (const row of rows) {
       const selected = priorSelections.get(row.id) || '0';
       if (!['0', '1'].includes(selected)) throw new Error(`Invalid training_data selection for ${row.id}`);
       row.training_data = Number(selected);
+      const ignored = priorIgnored.get(row.id) || '0';
+      if (!['0', '1'].includes(ignored)) throw new Error(`Invalid ignore selection for ${row.id}`);
+      row.ignore = Number(ignored);
     }
 
     await fs.writeFile(path.join(dir, 'micro-exercises.json'), JSON.stringify({source:target,retrieved_at:new Date().toISOString(),count:rows.length,pages,complete:true,exercises:rows},null,2)+'\n');
-    const columns = ['name','group','training_data','duration','difficulty','machine','body_position','url','id'];
+    const columns = ['name','group','training_data','ignore','duration','difficulty','machine','body_position','url','id'];
     const csv = value => '"'+String(value).replaceAll('"','""')+'"';
     await fs.writeFile(path.join(dir, 'micro-exercises.csv'), [columns.map(csv).join(','), ...rows.map(row => columns.map(col => csv(row[col])).join(','))].join('\n')+'\n');
     const lines = rows.map((r,i) => `${i+1}. [${r.name}](${r.url}) — ${r.duration}; ${r.difficulty}; ${r.body_position}`);

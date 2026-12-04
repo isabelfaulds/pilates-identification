@@ -1,0 +1,80 @@
+{
+  "classes": [
+    "bear",
+    "lunge",
+    "quadruped kick"
+  ],
+  "split_clips": {
+    "train": 332,
+    "validation": 70,
+    "test": 110
+  },
+  "split_videos": {
+    "train": 55,
+    "validation": 15,
+    "test": 24
+  },
+  "epochs": 18,
+  "clip_accuracy": 0.8909090909090909,
+  "clip_macro_f1": 0.6688371330162375,
+  "video_accuracy": 0.875,
+  "video_macro_f1": 0.6172839506172839,
+  "video_report": {
+    "bear": {
+      "precision": 0.9285714285714286,
+      "recall": 1.0,
+      "f1-score": 0.9629629629629629,
+      "support": 13.0
+    },
+    "lunge": {
+      "precision": 0.8,
+      "recall": 1.0,
+      "f1-score": 0.8888888888888888,
+      "support": 8.0
+    },
+    "quadruped kick": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 3.0
+    },
+    "accuracy": 0.875,
+    "macro avg": {
+      "precision": 0.5761904761904763,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.6172839506172839,
+      "support": 24.0
+    },
+    "weighted avg": {
+      "precision": 0.7696428571428572,
+      "recall": 0.875,
+      "f1-score": 0.8179012345679011,
+      "support": 24.0
+    }
+  },
+  "video_confusion_matrix": [
+    [
+      13,
+      0,
+      0
+    ],
+    [
+      0,
+      8,
+      0
+    ],
+    [
+      1,
+      2,
+      0
+    ]
+  ],
+  "skipped_clips": 1,
+  "limitations": [
+    "Small same-library pilot; not unseen-person evaluation.",
+    "Central trim and title-derived group labels not frame verified.",
+    "Inspired by Zhao, not exact reproduction: smaller model, world-coordinate normalization, confidence masking and training-only imputation.",
+    "Same source holdout as forest, but coverage exclusions and validation withholding change usable data.",
+    "Missing coordinates imputed without explicit model mask; camera cuts and left/right errors may matter."
+  ]
+}

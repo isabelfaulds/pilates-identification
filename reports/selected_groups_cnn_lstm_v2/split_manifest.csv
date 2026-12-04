@@ -1,0 +1,730 @@
+video_id,exercise_name,group,start_s,end_s,split,observed_fraction
+08iGNrmM,Assisted froggy kick,quadruped kick,13.3,17.3,train,0.9376262626262626
+08iGNrmM,Assisted froggy kick,quadruped kick,17.3,21.3,train,0.7638888888888888
+08iGNrmM,Assisted froggy kick,quadruped kick,21.3,25.3,train,0.8108585858585858
+08iGNrmM,Assisted froggy kick,quadruped kick,25.3,29.3,train,0.7934343434343434
+08iGNrmM,Assisted froggy kick,quadruped kick,29.3,33.3,train,0.86489898989899
+08iGNrmM,Assisted froggy kick,quadruped kick,33.3,37.3,train,0.8063131313131313
+08iGNrmM,Assisted froggy kick,quadruped kick,37.3,41.3,train,1.0
+08iGNrmM,Assisted froggy kick,quadruped kick,41.3,45.3,train,0.9363636363636364
+08iGNrmM,Assisted froggy kick,quadruped kick,45.3,49.3,train,0.8704545454545455
+1BFtNZ54,Abdominal crunch oblique twist,abdominal crunch,8.750408333333333,12.750408333333333,test,0.770959595959596
+1BFtNZ54,Abdominal crunch oblique twist,abdominal crunch,12.750408333333333,16.750408333333333,test,0.7694444444444445
+1BFtNZ54,Abdominal crunch oblique twist,abdominal crunch,16.750408333333333,20.750408333333333,test,0.804040404040404
+1BFtNZ54,Abdominal crunch oblique twist,abdominal crunch,20.750408333333333,24.750408333333333,test,0.8396464646464646
+1BFtNZ54,Abdominal crunch oblique twist,abdominal crunch,24.750408333333333,28.750408333333333,test,0.8123737373737374
+1BFtNZ54,Abdominal crunch oblique twist,abdominal crunch,28.750408333333333,32.75040833333333,test,0.8497474747474747
+1TAI6cLp,Elevator split squat heavy,elevator lunge,17.893333333333334,21.893333333333334,validation,0.8414141414141414
+1TAI6cLp,Elevator split squat heavy,elevator lunge,21.893333333333334,25.893333333333334,validation,0.8414141414141414
+1TAI6cLp,Elevator split squat heavy,elevator lunge,25.893333333333334,29.893333333333334,validation,0.8414141414141414
+1TAI6cLp,Elevator split squat heavy,elevator lunge,29.893333333333334,33.89333333333333,validation,0.8414141414141414
+1TAI6cLp,Elevator split squat heavy,elevator lunge,33.89333333333333,37.89333333333333,validation,0.8414141414141414
+1TAI6cLp,Elevator split squat heavy,elevator lunge,37.89333333333333,41.89333333333333,validation,0.8537878787878788
+1TAI6cLp,Elevator split squat heavy,elevator lunge,41.89333333333333,45.89333333333333,validation,0.8542929292929293
+1TAI6cLp,Elevator split squat heavy,elevator lunge,45.89333333333333,49.89333333333333,validation,0.8414141414141414
+1TAI6cLp,Elevator split squat heavy,elevator lunge,49.89333333333333,53.89333333333333,validation,0.8936868686868686
+1TAI6cLp,Elevator split squat heavy,elevator lunge,53.89333333333333,57.89333333333333,validation,0.9361111111111111
+1TAI6cLp,Elevator split squat heavy,elevator lunge,57.89333333333333,61.89333333333333,validation,0.8654040404040404
+1TAI6cLp,Elevator split squat heavy,elevator lunge,61.89333333333333,65.89333333333333,validation,0.8891414141414141
+1TAI6cLp,Elevator split squat heavy,elevator lunge,65.89333333333333,69.89333333333333,validation,0.9368686868686869
+1c0zcylk,Bear press heavy,bear,14.213333333333333,18.21333333333333,train,0.9467171717171717
+1c0zcylk,Bear press heavy,bear,18.21333333333333,22.21333333333333,train,0.8631313131313131
+1c0zcylk,Bear press heavy,bear,22.21333333333333,26.21333333333333,train,0.9578282828282828
+1c0zcylk,Bear press heavy,bear,26.213333333333328,30.213333333333328,train,0.8724747474747475
+1c0zcylk,Bear press heavy,bear,30.213333333333324,34.213333333333324,train,0.9585858585858585
+1c0zcylk,Bear press heavy,bear,34.213333333333324,38.213333333333324,train,0.9285353535353535
+1c0zcylk,Bear press heavy,bear,38.213333333333324,42.213333333333324,train,0.9585858585858585
+1c0zcylk,Bear press heavy,bear,42.213333333333324,46.213333333333324,train,0.8492424242424242
+1c0zcylk,Bear press heavy,bear,46.21333333333332,50.21333333333332,train,0.7873737373737374
+1c0zcylk,Bear press heavy,bear,50.21333333333332,54.21333333333332,train,0.7901515151515152
+2L8vwYpm,Froggy kick,quadruped kick,12.433333333333334,16.433333333333334,train,0.9732323232323232
+2L8vwYpm,Froggy kick,quadruped kick,40.43333333333334,44.43333333333334,train,0.9916666666666667
+2L8vwYpm,Froggy kick,quadruped kick,44.43333333333334,48.43333333333334,train,0.9916666666666667
+2M2nnUv6,Reverse bear press heavy,bear,16.566666666666666,20.566666666666666,train,0.8383838383838383
+2M2nnUv6,Reverse bear press heavy,bear,20.566666666666666,24.566666666666666,train,0.7570707070707071
+2M2nnUv6,Reverse bear press heavy,bear,24.566666666666666,28.566666666666666,train,0.7757575757575758
+2M2nnUv6,Reverse bear press heavy,bear,28.566666666666666,32.56666666666666,train,0.7742424242424243
+2M2nnUv6,Reverse bear press heavy,bear,32.56666666666666,36.56666666666666,train,0.783080808080808
+2M2nnUv6,Reverse bear press heavy,bear,36.56666666666666,40.56666666666666,train,0.7542929292929293
+2M2nnUv6,Reverse bear press heavy,bear,40.56666666666666,44.56666666666666,train,0.7813131313131313
+2M2nnUv6,Reverse bear press heavy,bear,44.56666666666666,48.56666666666666,train,0.753030303030303
+2M2nnUv6,Reverse bear press heavy,bear,60.56666666666666,64.56666666666666,train,0.7931818181818182
+2q8Cw2HR,Giant super crunch moving,abdominal crunch,9.906666666666666,13.906666666666666,train,0.8148989898989899
+2q8Cw2HR,Giant super crunch moving,abdominal crunch,13.906666666666666,17.906666666666666,train,0.796969696969697
+2q8Cw2HR,Giant super crunch moving,abdominal crunch,17.906666666666666,21.906666666666666,train,0.805050505050505
+2q8Cw2HR,Giant super crunch moving,abdominal crunch,21.906666666666666,25.906666666666666,train,0.8292929292929293
+2q8Cw2HR,Giant super crunch moving,abdominal crunch,25.906666666666666,29.906666666666666,train,0.7666666666666667
+2q8Cw2HR,Giant super crunch moving,abdominal crunch,29.906666666666666,33.906666666666666,train,0.7934343434343434
+2q8Cw2HR,Giant super crunch moving,abdominal crunch,33.906666666666666,37.906666666666666,train,0.8358585858585859
+6YAVxQGg,Giant side plank elbow and foot clam,side plank,11.753408333333333,15.753408333333333,test,0.9555555555555556
+6YAVxQGg,Giant side plank elbow and foot clam,side plank,15.753408333333333,19.753408333333333,test,0.9547979797979798
+6YAVxQGg,Giant side plank elbow and foot clam,side plank,19.753408333333333,23.753408333333333,test,0.9532828282828283
+6YAVxQGg,Giant side plank elbow and foot clam,side plank,23.753408333333333,27.753408333333333,test,0.9674242424242424
+6YAVxQGg,Giant side plank elbow and foot clam,side plank,27.753408333333333,31.753408333333333,test,0.9287878787878788
+6YAVxQGg,Giant side plank elbow and foot clam,side plank,31.753408333333333,35.75340833333333,test,0.9611111111111111
+6YAVxQGg,Giant side plank elbow and foot clam,side plank,35.75340833333333,39.75340833333333,test,0.9654040404040404
+6YAVxQGg,Giant side plank elbow and foot clam,side plank,39.75340833333333,43.75340833333333,test,0.9585858585858585
+86CDXD6D,Reverse bear pulse heavy,bear,18.38,22.38,test,0.7702020202020202
+86CDXD6D,Reverse bear pulse heavy,bear,22.38,26.38,test,0.7704545454545455
+86CDXD6D,Reverse bear pulse heavy,bear,26.38,30.38,test,0.7757575757575758
+86CDXD6D,Reverse bear pulse heavy,bear,30.38,34.379999999999995,test,0.7656565656565657
+86CDXD6D,Reverse bear pulse heavy,bear,34.379999999999995,38.379999999999995,test,0.7813131313131313
+86CDXD6D,Reverse bear pulse heavy,bear,38.379999999999995,42.379999999999995,test,0.7813131313131313
+86CDXD6D,Reverse bear pulse heavy,bear,42.379999999999995,46.379999999999995,test,0.7813131313131313
+86CDXD6D,Reverse bear pulse heavy,bear,46.379999999999995,50.379999999999995,test,0.8108585858585858
+86CDXD6D,Reverse bear pulse heavy,bear,50.379999999999995,54.379999999999995,test,0.7727272727272727
+86CDXD6D,Reverse bear pulse heavy,bear,54.379999999999995,58.379999999999995,test,0.7813131313131313
+86CDXD6D,Reverse bear pulse heavy,bear,58.379999999999995,62.379999999999995,test,0.7813131313131313
+86CDXD6D,Reverse bear pulse heavy,bear,62.379999999999995,66.38,test,0.7813131313131313
+86CDXD6D,Reverse bear pulse heavy,bear,66.38,70.38,test,0.7813131313131313
+8jQKWb7p,Flying froggy kick butterfly,quadruped kick,11.961950000000002,15.961950000000002,train,0.8151515151515152
+8jQKWb7p,Flying froggy kick butterfly,quadruped kick,15.961950000000002,19.96195,train,0.8242424242424242
+8jQKWb7p,Flying froggy kick butterfly,quadruped kick,19.96195,23.96195,train,0.7734848484848484
+8jQKWb7p,Flying froggy kick butterfly,quadruped kick,23.96195,27.96195,train,0.9308080808080809
+8jQKWb7p,Flying froggy kick butterfly,quadruped kick,27.96195,31.96195,train,0.9169191919191919
+8jQKWb7p,Flying froggy kick butterfly,quadruped kick,31.96195,35.96195,train,0.9042929292929293
+8jQKWb7p,Flying froggy kick butterfly,quadruped kick,35.96195,39.96195,train,0.8646464646464647
+8jQKWb7p,Flying froggy kick butterfly,quadruped kick,39.96195,43.96195,train,0.8267676767676768
+8xPLaxYx,Flying froggy with push up,quadruped kick,9.15915,13.15915,train,0.8972222222222223
+8xPLaxYx,Flying froggy with push up,quadruped kick,13.15915,17.15915,train,0.9742424242424242
+8xPLaxYx,Flying froggy with push up,quadruped kick,17.15915,21.15915,train,0.9078282828282829
+8xPLaxYx,Flying froggy with push up,quadruped kick,21.15915,25.15915,train,0.9272727272727272
+8xPLaxYx,Flying froggy with push up,quadruped kick,25.15915,29.15915,train,0.9058080808080808
+8xPLaxYx,Flying froggy with push up,quadruped kick,29.15915,33.15915,train,0.8964646464646465
+9U5lkANG,Elevator lunge descending twist,elevator lunge,15.198516666666666,19.198516666666666,train,0.7767676767676768
+9U5lkANG,Elevator lunge descending twist,elevator lunge,19.198516666666666,23.198516666666666,train,0.8292929292929293
+9U5lkANG,Elevator lunge descending twist,elevator lunge,23.198516666666666,27.198516666666666,train,0.8383838383838383
+9U5lkANG,Elevator lunge descending twist,elevator lunge,27.198516666666666,31.198516666666666,train,0.822979797979798
+9U5lkANG,Elevator lunge descending twist,elevator lunge,31.198516666666666,35.19851666666666,train,0.8267676767676768
+9U5lkANG,Elevator lunge descending twist,elevator lunge,35.19851666666666,39.19851666666666,train,0.8272727272727273
+9U5lkANG,Elevator lunge descending twist,elevator lunge,39.19851666666666,43.19851666666666,train,0.8924242424242425
+9U5lkANG,Elevator lunge descending twist,elevator lunge,43.19851666666666,47.19851666666666,train,0.8765151515151515
+9U5lkANG,Elevator lunge descending twist,elevator lunge,47.19851666666666,51.19851666666666,train,0.8833333333333333
+9U5lkANG,Elevator lunge descending twist,elevator lunge,51.19851666666666,55.19851666666666,train,0.7404040404040404
+9U5lkANG,Elevator lunge descending twist,elevator lunge,55.19851666666666,59.19851666666666,train,0.9893939393939394
+9sJiBAfJ,Bear pulse and push,bear,12.726666666666667,16.726666666666667,train,0.9409090909090909
+9sJiBAfJ,Bear pulse and push,bear,16.726666666666667,20.726666666666667,train,0.9108585858585858
+9sJiBAfJ,Bear pulse and push,bear,20.726666666666667,24.726666666666667,train,0.9441919191919191
+9sJiBAfJ,Bear pulse and push,bear,24.726666666666667,28.726666666666667,train,0.9810606060606061
+9sJiBAfJ,Bear pulse and push,bear,28.726666666666667,32.72666666666667,train,0.9704545454545455
+9sJiBAfJ,Bear pulse and push,bear,32.72666666666667,36.72666666666667,train,0.9050505050505051
+9sJiBAfJ,Bear pulse and push,bear,36.72666666666667,40.72666666666667,train,0.821969696969697
+9sJiBAfJ,Bear pulse and push,bear,40.72666666666667,44.72666666666667,train,0.8146464646464646
+9sJiBAfJ,Bear pulse and push,bear,44.72666666666667,48.72666666666667,train,0.8146464646464646
+9uiKXYvG,Donkey kick,quadruped kick,22.680991666666667,26.680991666666667,validation,0.8714646464646465
+9uiKXYvG,Donkey kick,quadruped kick,26.680991666666667,30.680991666666667,validation,0.8714646464646465
+9uiKXYvG,Donkey kick,quadruped kick,30.680991666666667,34.68099166666667,validation,0.8765151515151515
+9uiKXYvG,Donkey kick,quadruped kick,34.68099166666667,38.68099166666667,validation,0.8714646464646465
+9uiKXYvG,Donkey kick,quadruped kick,38.68099166666667,42.68099166666667,validation,0.8744949494949495
+9uiKXYvG,Donkey kick,quadruped kick,42.68099166666667,46.68099166666667,validation,0.9916666666666667
+9uiKXYvG,Donkey kick,quadruped kick,46.68099166666667,50.68099166666667,validation,0.9595959595959596
+9uiKXYvG,Donkey kick,quadruped kick,50.68099166666667,54.68099166666667,validation,0.9328282828282828
+9uiKXYvG,Donkey kick,quadruped kick,54.68099166666667,58.68099166666667,validation,0.9717171717171718
+9uiKXYvG,Donkey kick,quadruped kick,58.68099166666667,62.68099166666667,validation,0.9265151515151515
+9uiKXYvG,Donkey kick,quadruped kick,62.68099166666667,66.68099166666667,validation,0.9409090909090909
+9uiKXYvG,Donkey kick,quadruped kick,66.68099166666667,70.68099166666667,validation,0.9881313131313131
+9uiKXYvG,Donkey kick,quadruped kick,70.68099166666667,74.68099166666667,validation,0.9419191919191919
+9uiKXYvG,Donkey kick,quadruped kick,74.68099166666667,78.68099166666667,validation,0.9232323232323232
+9uiKXYvG,Donkey kick,quadruped kick,78.68099166666667,82.68099166666667,validation,0.9406565656565656
+9uiKXYvG,Donkey kick,quadruped kick,82.68099166666667,86.68099166666667,validation,0.9633838383838383
+9uiKXYvG,Donkey kick,quadruped kick,86.68099166666667,90.68099166666667,validation,0.9315656565656566
+A3wc9bbe,Donkey kick pulse,quadruped kick,7.574233333333334,11.574233333333334,train,0.8505050505050505
+A3wc9bbe,Donkey kick pulse,quadruped kick,11.574233333333334,15.574233333333334,train,0.8308080808080808
+A3wc9bbe,Donkey kick pulse,quadruped kick,15.574233333333334,19.574233333333332,train,0.9196969696969697
+A3wc9bbe,Donkey kick pulse,quadruped kick,19.574233333333332,23.574233333333332,train,0.9315656565656566
+A3wc9bbe,Donkey kick pulse,quadruped kick,23.574233333333332,27.574233333333332,train,0.9315656565656566
+BrTfHrxI,Froggy kick right MPC,quadruped kick,10.653333333333334,14.653333333333334,test,0.8772727272727273
+BrTfHrxI,Froggy kick right MPC,quadruped kick,14.653333333333334,18.653333333333336,test,0.8123737373737374
+BrTfHrxI,Froggy kick right MPC,quadruped kick,18.653333333333336,22.653333333333336,test,0.8618686868686869
+BrTfHrxI,Froggy kick right MPC,quadruped kick,22.653333333333336,26.653333333333336,test,0.8694444444444445
+BrTfHrxI,Froggy kick right MPC,quadruped kick,26.653333333333336,30.653333333333336,test,0.9138888888888889
+BrTfHrxI,Froggy kick right MPC,quadruped kick,30.653333333333336,34.653333333333336,test,0.853030303030303
+BrTfHrxI,Froggy kick right MPC,quadruped kick,34.653333333333336,38.653333333333336,test,0.8664141414141414
+BxOjOSud,Elevator heavy integrated carriage kick and hinge,elevator lunge,27.380000000000003,31.380000000000003,test,0.8414141414141414
+BxOjOSud,Elevator heavy integrated carriage kick and hinge,elevator lunge,31.380000000000003,35.38,test,0.8414141414141414
+BxOjOSud,Elevator heavy integrated carriage kick and hinge,elevator lunge,35.38,39.38,test,0.8414141414141414
+BxOjOSud,Elevator heavy integrated carriage kick and hinge,elevator lunge,39.38,43.38,test,0.8414141414141414
+BxOjOSud,Elevator heavy integrated carriage kick and hinge,elevator lunge,43.38,47.38,test,0.8414141414141414
+BxOjOSud,Elevator heavy integrated carriage kick and hinge,elevator lunge,47.38,51.38,test,0.8414141414141414
+BxOjOSud,Elevator heavy integrated carriage kick and hinge,elevator lunge,51.38,55.38,test,0.8414141414141414
+BxOjOSud,Elevator heavy integrated carriage kick and hinge,elevator lunge,55.38,59.38,test,0.945959595959596
+BxOjOSud,Elevator heavy integrated carriage kick and hinge,elevator lunge,59.38,63.38,test,0.9585858585858585
+BxOjOSud,Elevator heavy integrated carriage kick and hinge,elevator lunge,63.38,67.38,test,0.8694444444444445
+BxOjOSud,Elevator heavy integrated carriage kick and hinge,elevator lunge,67.38,71.38,test,0.9244949494949495
+BxOjOSud,Elevator heavy integrated carriage kick and hinge,elevator lunge,71.38,75.38,test,0.930050505050505
+BxOjOSud,Elevator heavy integrated carriage kick and hinge,elevator lunge,75.38,79.38,test,0.9196969696969697
+BxOjOSud,Elevator heavy integrated carriage kick and hinge,elevator lunge,79.38,83.38,test,0.9570707070707071
+BxOjOSud,Elevator heavy integrated carriage kick and hinge,elevator lunge,83.38,87.38,test,0.9101010101010101
+BxOjOSud,Elevator heavy integrated carriage kick and hinge,elevator lunge,87.38,91.38,test,0.9482323232323232
+BxOjOSud,Elevator heavy integrated carriage kick and hinge,elevator lunge,91.38,95.38,test,0.9474747474747475
+BxOjOSud,Elevator heavy integrated carriage kick and hinge,elevator lunge,95.38,99.38,test,0.9303030303030303
+BxOjOSud,Elevator heavy integrated carriage kick and hinge,elevator lunge,99.38,103.38,test,0.9169191919191919
+BxOjOSud,Elevator heavy integrated carriage kick and hinge,elevator lunge,103.38,107.38,test,0.8535353535353535
+DN5juReE,Flying froggy kick,quadruped kick,15.281933333333335,19.281933333333335,test,0.8712121212121212
+DN5juReE,Flying froggy kick,quadruped kick,19.281933333333335,23.281933333333335,test,0.9588383838383838
+DN5juReE,Flying froggy kick,quadruped kick,23.281933333333335,27.281933333333335,test,0.9563131313131313
+DN5juReE,Flying froggy kick,quadruped kick,27.281933333333335,31.281933333333335,test,0.8727272727272727
+DN5juReE,Flying froggy kick,quadruped kick,31.281933333333335,35.281933333333335,test,0.8143939393939394
+DN5juReE,Flying froggy kick,quadruped kick,35.281933333333335,39.281933333333335,test,0.8343434343434344
+DN5juReE,Flying froggy kick,quadruped kick,39.281933333333335,43.281933333333335,test,0.8414141414141414
+DN5juReE,Flying froggy kick,quadruped kick,43.281933333333335,47.281933333333335,test,0.8414141414141414
+DN5juReE,Flying froggy kick,quadruped kick,47.281933333333335,51.281933333333335,test,0.8414141414141414
+DN5juReE,Flying froggy kick,quadruped kick,51.281933333333335,55.281933333333335,test,0.8414141414141414
+DYtHV4xM,Giant side plank elbow and knee clam,side plank,11.786775,15.786775,train,0.9916666666666667
+DYtHV4xM,Giant side plank elbow and knee clam,side plank,15.786775,19.786775,train,0.9916666666666667
+DYtHV4xM,Giant side plank elbow and knee clam,side plank,19.786775,23.786775,train,0.9727272727272728
+DYtHV4xM,Giant side plank elbow and knee clam,side plank,23.786775,27.786775,train,0.9363636363636364
+DYtHV4xM,Giant side plank elbow and knee clam,side plank,27.786775,31.786775,train,0.9636363636363636
+DYtHV4xM,Giant side plank elbow and knee clam,side plank,31.786775,35.786775,train,0.9434343434343434
+DYtHV4xM,Giant side plank elbow and knee clam,side plank,35.786775,39.786775,train,0.9267676767676768
+DYtHV4xM,Giant side plank elbow and knee clam,side plank,39.786775,43.786775,train,0.9553030303030303
+FmGlfIah,Bear,bear,11.333333333333334,15.333333333333334,test,0.8085858585858586
+FmGlfIah,Bear,bear,15.333333333333334,19.333333333333336,test,0.8626262626262626
+FmGlfIah,Bear,bear,19.333333333333336,23.333333333333336,test,0.777020202020202
+FmGlfIah,Bear,bear,23.333333333333336,27.333333333333336,test,0.7595959595959596
+FmGlfIah,Bear,bear,31.333333333333336,35.333333333333336,test,0.7929292929292929
+FmGlfIah,Bear,bear,39.333333333333336,43.333333333333336,test,0.7575757575757576
+H5sESMJO,Elevator lunge kick and twist,elevator lunge,13.063050000000002,17.063050000000004,validation,0.8113636363636364
+H5sESMJO,Elevator lunge kick and twist,elevator lunge,17.063050000000004,21.063050000000004,validation,0.8679292929292929
+H5sESMJO,Elevator lunge kick and twist,elevator lunge,21.063050000000004,25.063050000000004,validation,0.829040404040404
+H5sESMJO,Elevator lunge kick and twist,elevator lunge,25.063050000000008,29.063050000000008,validation,0.8272727272727273
+H5sESMJO,Elevator lunge kick and twist,elevator lunge,29.06305000000001,33.06305000000001,validation,0.8984848484848484
+H5sESMJO,Elevator lunge kick and twist,elevator lunge,33.06305000000001,37.06305000000001,validation,0.8330808080808081
+H5sESMJO,Elevator lunge kick and twist,elevator lunge,37.06305000000001,41.06305000000001,validation,0.807070707070707
+H5sESMJO,Elevator lunge kick and twist,elevator lunge,41.06305000000002,45.06305000000002,validation,0.8878787878787879
+H5sESMJO,Elevator lunge kick and twist,elevator lunge,45.06305000000002,49.06305000000002,validation,0.8525252525252526
+HzeSeGN4,Extended bear,bear,16.408058333333333,20.408058333333333,train,0.9308080808080809
+HzeSeGN4,Extended bear,bear,20.408058333333333,24.408058333333333,train,0.9702020202020202
+HzeSeGN4,Extended bear,bear,24.408058333333333,28.408058333333333,train,0.9916666666666667
+HzeSeGN4,Extended bear,bear,28.408058333333333,32.40805833333333,train,0.9583333333333334
+HzeSeGN4,Extended bear,bear,32.40805833333333,36.40805833333333,train,0.8
+HzeSeGN4,Extended bear,bear,36.40805833333333,40.40805833333333,train,0.9
+HzeSeGN4,Extended bear,bear,40.40805833333333,44.40805833333333,train,0.9888888888888889
+HzeSeGN4,Extended bear,bear,44.40805833333333,48.40805833333333,train,0.9494949494949495
+HzeSeGN4,Extended bear,bear,48.40805833333333,52.40805833333333,train,0.8191919191919191
+HzeSeGN4,Extended bear,bear,52.40805833333333,56.40805833333333,train,0.8580808080808081
+HzeSeGN4,Extended bear,bear,56.40805833333333,60.40805833333333,train,0.8893939393939394
+HzeSeGN4,Extended bear,bear,60.40805833333333,64.40805833333333,train,0.9194444444444444
+I7Mmt5tG,Reverse bear 2,bear,11.833333333333334,15.833333333333334,train,0.8469696969696969
+I7Mmt5tG,Reverse bear 2,bear,15.833333333333334,19.833333333333336,train,0.8
+I7Mmt5tG,Reverse bear 2,bear,19.833333333333336,23.833333333333336,train,0.8631313131313131
+I7Mmt5tG,Reverse bear 2,bear,23.833333333333336,27.833333333333336,train,0.8714646464646465
+I7Mmt5tG,Reverse bear 2,bear,27.833333333333336,31.833333333333336,train,0.8202020202020202
+I7Mmt5tG,Reverse bear 2,bear,31.833333333333336,35.833333333333336,train,0.7646464646464647
+I7Mmt5tG,Reverse bear 2,bear,35.833333333333336,39.833333333333336,train,0.8714646464646465
+I7Mmt5tG,Reverse bear 2,bear,39.833333333333336,43.833333333333336,train,0.8661616161616161
+KaDDV7hp,Bear pulse heavy,bear,15.353333333333333,19.35333333333333,test,0.9553030303030303
+KaDDV7hp,Bear pulse heavy,bear,19.35333333333333,23.35333333333333,test,0.9532828282828283
+KaDDV7hp,Bear pulse heavy,bear,23.35333333333333,27.35333333333333,test,0.9515151515151515
+KaDDV7hp,Bear pulse heavy,bear,27.353333333333328,31.353333333333328,test,0.9527777777777777
+KaDDV7hp,Bear pulse heavy,bear,31.353333333333325,35.353333333333325,test,0.9616161616161616
+KaDDV7hp,Bear pulse heavy,bear,35.353333333333325,39.353333333333325,test,0.9568181818181818
+KaDDV7hp,Bear pulse heavy,bear,39.353333333333325,43.353333333333325,test,0.9575757575757575
+KaDDV7hp,Bear pulse heavy,bear,43.353333333333325,47.353333333333325,test,0.9664141414141414
+KaDDV7hp,Bear pulse heavy,bear,47.35333333333332,51.35333333333332,test,0.9707070707070707
+KaDDV7hp,Bear pulse heavy,bear,51.35333333333332,55.35333333333332,test,0.9583333333333334
+KaDDV7hp,Bear pulse heavy,bear,55.35333333333332,59.35333333333332,test,0.9356060606060606
+KjbVmiBZ,Giant side plank hand and foot,side plank,11.186666666666667,15.186666666666667,validation,0.9805555555555555
+KjbVmiBZ,Giant side plank hand and foot,side plank,15.186666666666667,19.186666666666667,validation,0.9654040404040404
+KjbVmiBZ,Giant side plank hand and foot,side plank,19.186666666666667,23.186666666666667,validation,0.9656565656565657
+KjbVmiBZ,Giant side plank hand and foot,side plank,23.186666666666667,27.186666666666667,validation,0.9835858585858586
+KjbVmiBZ,Giant side plank hand and foot,side plank,27.186666666666667,31.186666666666667,validation,0.9618686868686869
+KjbVmiBZ,Giant side plank hand and foot,side plank,31.186666666666667,35.18666666666667,validation,0.9305555555555556
+KjbVmiBZ,Giant side plank hand and foot,side plank,35.18666666666667,39.18666666666667,validation,0.8414141414141414
+KjbVmiBZ,Giant side plank hand and foot,side plank,39.18666666666667,43.18666666666667,validation,0.8237373737373738
+NiST1hfl,Giant super crunch oblique crunch,abdominal crunch,11.336325,15.336325,train,0.8414141414141414
+NiST1hfl,Giant super crunch oblique crunch,abdominal crunch,15.336325,19.336325000000002,train,0.805050505050505
+NiST1hfl,Giant super crunch oblique crunch,abdominal crunch,19.336325000000002,23.336325000000002,train,0.7787878787878788
+NiST1hfl,Giant super crunch oblique crunch,abdominal crunch,23.336325000000002,27.336325000000002,train,0.7909090909090909
+NiST1hfl,Giant super crunch oblique crunch,abdominal crunch,27.336325000000002,31.336325000000002,train,0.7659090909090909
+NiST1hfl,Giant super crunch oblique crunch,abdominal crunch,31.336325000000002,35.336325,train,0.7957070707070707
+NiST1hfl,Giant super crunch oblique crunch,abdominal crunch,35.336325,39.336325,train,0.7411616161616161
+NzXSl1Du,Giant side plank elbow and knee leg raise,side plank,12.846166666666669,16.84616666666667,test,0.8227272727272728
+NzXSl1Du,Giant side plank elbow and knee leg raise,side plank,16.84616666666667,20.84616666666667,test,0.9282828282828283
+NzXSl1Du,Giant side plank elbow and knee leg raise,side plank,20.84616666666667,24.84616666666667,test,0.906060606060606
+NzXSl1Du,Giant side plank elbow and knee leg raise,side plank,24.84616666666667,28.84616666666667,test,0.9343434343434344
+NzXSl1Du,Giant side plank elbow and knee leg raise,side plank,36.84616666666667,40.84616666666667,test,0.9015151515151515
+NzXSl1Du,Giant side plank elbow and knee leg raise,side plank,40.84616666666667,44.84616666666667,test,0.9237373737373737
+NzXSl1Du,Giant side plank elbow and knee leg raise,side plank,44.84616666666667,48.84616666666667,test,0.9047979797979798
+OV3XzVp2,Abdominal crunch oblique crunch,abdominal crunch,8.625283333333334,12.625283333333334,validation,0.8095959595959596
+OV3XzVp2,Abdominal crunch oblique crunch,abdominal crunch,12.625283333333334,16.625283333333336,validation,0.782070707070707
+OV3XzVp2,Abdominal crunch oblique crunch,abdominal crunch,16.625283333333336,20.625283333333336,validation,0.8315656565656566
+OV3XzVp2,Abdominal crunch oblique crunch,abdominal crunch,20.625283333333336,24.625283333333336,validation,0.8234848484848485
+OV3XzVp2,Abdominal crunch oblique crunch,abdominal crunch,24.625283333333336,28.625283333333336,validation,0.9381313131313131
+OV3XzVp2,Abdominal crunch oblique crunch,abdominal crunch,28.625283333333336,32.625283333333336,validation,0.8638888888888889
+RGRo3AYd,Giant side plank nighthawk elbow and foot,side plank,16.383033333333334,20.383033333333334,train,0.9916666666666667
+RGRo3AYd,Giant side plank nighthawk elbow and foot,side plank,20.383033333333334,24.383033333333334,train,0.9891414141414141
+RGRo3AYd,Giant side plank nighthawk elbow and foot,side plank,24.383033333333334,28.383033333333334,train,0.8972222222222223
+RGRo3AYd,Giant side plank nighthawk elbow and foot,side plank,28.383033333333334,32.38303333333333,train,0.9916666666666667
+RGRo3AYd,Giant side plank nighthawk elbow and foot,side plank,32.38303333333333,36.38303333333333,train,0.9916666666666667
+RGRo3AYd,Giant side plank nighthawk elbow and foot,side plank,36.38303333333333,40.38303333333333,train,0.9313131313131313
+RGRo3AYd,Giant side plank nighthawk elbow and foot,side plank,40.38303333333333,44.38303333333333,train,0.9641414141414142
+RGRo3AYd,Giant side plank nighthawk elbow and foot,side plank,44.38303333333333,48.38303333333333,train,0.9833333333333333
+RGRo3AYd,Giant side plank nighthawk elbow and foot,side plank,48.38303333333333,52.38303333333333,train,0.975
+RGRo3AYd,Giant side plank nighthawk elbow and foot,side plank,52.38303333333333,56.38303333333333,train,0.9732323232323232
+RGRo3AYd,Giant side plank nighthawk elbow and foot,side plank,56.38303333333333,60.38303333333333,train,0.9916666666666667
+RGRo3AYd,Giant side plank nighthawk elbow and foot,side plank,60.38303333333333,64.38303333333333,train,0.9916666666666667
+RPb5RKnz,Bear pulse,bear,8.906666666666666,12.906666666666666,test,0.7464646464646465
+RPb5RKnz,Bear pulse,bear,28.906666666666666,32.906666666666666,test,0.9340909090909091
+Rr4tU2x8,Reverse alternate side plank with push up,side plank,14.072391666666668,18.072391666666668,train,0.8113636363636364
+Rr4tU2x8,Reverse alternate side plank with push up,side plank,18.072391666666668,22.072391666666668,train,0.8113636363636364
+Rr4tU2x8,Reverse alternate side plank with push up,side plank,22.072391666666668,26.072391666666668,train,0.8090909090909091
+Rr4tU2x8,Reverse alternate side plank with push up,side plank,26.072391666666668,30.072391666666668,train,0.8868686868686869
+Rr4tU2x8,Reverse alternate side plank with push up,side plank,30.072391666666668,34.07239166666667,train,0.7994949494949495
+Rr4tU2x8,Reverse alternate side plank with push up,side plank,34.07239166666667,38.07239166666667,train,0.8858585858585859
+Rr4tU2x8,Reverse alternate side plank with push up,side plank,38.07239166666667,42.07239166666667,train,0.75
+Rr4tU2x8,Reverse alternate side plank with push up,side plank,42.07239166666667,46.07239166666667,train,0.8386363636363636
+Rr4tU2x8,Reverse alternate side plank with push up,side plank,46.07239166666667,50.07239166666667,train,0.7080808080808081
+Rr4tU2x8,Reverse alternate side plank with push up,side plank,50.07239166666667,54.07239166666667,train,0.8376262626262626
+RxNliLIE,Giant side plank elbow and foot,side plank,11.019341666666667,15.019341666666667,test,0.9833333333333333
+RxNliLIE,Giant side plank elbow and foot,side plank,15.019341666666667,19.01934166666667,test,0.9833333333333333
+RxNliLIE,Giant side plank elbow and foot,side plank,23.01934166666667,27.01934166666667,test,0.9234848484848485
+RxNliLIE,Giant side plank elbow and foot,side plank,27.01934166666667,31.01934166666667,test,0.9916666666666667
+RxNliLIE,Giant side plank elbow and foot,side plank,31.01934166666667,35.01934166666667,test,0.9916666666666667
+RxNliLIE,Giant side plank elbow and foot,side plank,35.01934166666667,39.01934166666667,test,0.9916666666666667
+RxNliLIE,Giant side plank elbow and foot,side plank,39.01934166666667,43.01934166666667,test,0.9916666666666667
+TsLByceb,Giant side plank elbow and foot leg raise,side plank,9.134125000000001,13.134125000000001,train,0.9916666666666667
+TsLByceb,Giant side plank elbow and foot leg raise,side plank,13.134125000000001,17.134125,train,0.9833333333333333
+TsLByceb,Giant side plank elbow and foot leg raise,side plank,17.134125,21.134125,train,0.9916666666666667
+TsLByceb,Giant side plank elbow and foot leg raise,side plank,21.134125,25.134125,train,0.9916666666666667
+TsLByceb,Giant side plank elbow and foot leg raise,side plank,25.134125,29.134125,train,0.9916666666666667
+TsLByceb,Giant side plank elbow and foot leg raise,side plank,29.134125,33.134125,train,0.9916666666666667
+U9v5PNVw,Elevator heavy integrated carriage kick,elevator lunge,24.353333333333335,28.353333333333335,train,0.8414141414141414
+U9v5PNVw,Elevator heavy integrated carriage kick,elevator lunge,28.353333333333335,32.35333333333334,train,0.8265151515151515
+U9v5PNVw,Elevator heavy integrated carriage kick,elevator lunge,32.35333333333334,36.35333333333334,train,0.8388888888888889
+U9v5PNVw,Elevator heavy integrated carriage kick,elevator lunge,36.35333333333334,40.35333333333334,train,0.8414141414141414
+U9v5PNVw,Elevator heavy integrated carriage kick,elevator lunge,40.35333333333334,44.35333333333334,train,0.8414141414141414
+U9v5PNVw,Elevator heavy integrated carriage kick,elevator lunge,44.35333333333334,48.35333333333334,train,0.8414141414141414
+U9v5PNVw,Elevator heavy integrated carriage kick,elevator lunge,48.35333333333334,52.35333333333334,train,0.8414141414141414
+U9v5PNVw,Elevator heavy integrated carriage kick,elevator lunge,52.35333333333334,56.35333333333334,train,0.8414141414141414
+U9v5PNVw,Elevator heavy integrated carriage kick,elevator lunge,56.35333333333334,60.35333333333334,train,0.8414141414141414
+U9v5PNVw,Elevator heavy integrated carriage kick,elevator lunge,60.35333333333334,64.35333333333334,train,0.8414141414141414
+U9v5PNVw,Elevator heavy integrated carriage kick,elevator lunge,64.35333333333334,68.35333333333334,train,0.8414141414141414
+U9v5PNVw,Elevator heavy integrated carriage kick,elevator lunge,68.35333333333334,72.35333333333334,train,0.8414141414141414
+U9v5PNVw,Elevator heavy integrated carriage kick,elevator lunge,72.35333333333334,76.35333333333334,train,0.8414141414141414
+U9v5PNVw,Elevator heavy integrated carriage kick,elevator lunge,76.35333333333334,80.35333333333334,train,0.8414141414141414
+U9v5PNVw,Elevator heavy integrated carriage kick,elevator lunge,80.35333333333334,84.35333333333334,train,0.8414141414141414
+U9v5PNVw,Elevator heavy integrated carriage kick,elevator lunge,84.35333333333334,88.35333333333334,train,0.8181818181818182
+U9v5PNVw,Elevator heavy integrated carriage kick,elevator lunge,88.35333333333334,92.35333333333334,train,0.88510101010101
+U9v5PNVw,Elevator heavy integrated carriage kick,elevator lunge,92.35333333333334,96.35333333333334,train,0.9371212121212121
+UYNvFFW8,Giant side plank elbow and foot leg circle,side plank,8.75875,12.75875,test,0.9820707070707071
+UYNvFFW8,Giant side plank elbow and foot leg circle,side plank,12.75875,16.75875,test,0.9803030303030303
+UYNvFFW8,Giant side plank elbow and foot leg circle,side plank,16.75875,20.75875,test,0.9916666666666667
+UYNvFFW8,Giant side plank elbow and foot leg circle,side plank,20.75875,24.75875,test,0.9916666666666667
+UYNvFFW8,Giant side plank elbow and foot leg circle,side plank,24.75875,28.75875,test,0.9916666666666667
+UYNvFFW8,Giant side plank elbow and foot leg circle,side plank,28.75875,32.75875,test,0.9916666666666667
+VEFoXCLk,Giant side plank nighthawk elbow and knee,side plank,9.300958333333332,13.300958333333332,train,0.9452020202020202
+VEFoXCLk,Giant side plank nighthawk elbow and knee,side plank,13.300958333333332,17.300958333333334,train,0.8936868686868686
+VEFoXCLk,Giant side plank nighthawk elbow and knee,side plank,17.300958333333334,21.300958333333334,train,0.9058080808080808
+VEFoXCLk,Giant side plank nighthawk elbow and knee,side plank,21.300958333333334,25.300958333333334,train,0.9482323232323232
+VEFoXCLk,Giant side plank nighthawk elbow and knee,side plank,25.300958333333334,29.300958333333334,train,0.9454545454545454
+VEFoXCLk,Giant side plank nighthawk elbow and knee,side plank,29.300958333333334,33.300958333333334,train,0.9194444444444444
+VSfgWIPX,Elevator lunge carriage kick,elevator lunge,13.700000000000001,17.700000000000003,train,0.8484848484848485
+VSfgWIPX,Elevator lunge carriage kick,elevator lunge,17.700000000000003,21.700000000000003,train,0.8414141414141414
+VSfgWIPX,Elevator lunge carriage kick,elevator lunge,21.700000000000003,25.700000000000003,train,0.8414141414141414
+VSfgWIPX,Elevator lunge carriage kick,elevator lunge,25.700000000000006,29.700000000000006,train,0.8414141414141414
+VSfgWIPX,Elevator lunge carriage kick,elevator lunge,29.70000000000001,33.70000000000001,train,0.8414141414141414
+VSfgWIPX,Elevator lunge carriage kick,elevator lunge,33.70000000000001,37.70000000000001,train,0.8414141414141414
+VSfgWIPX,Elevator lunge carriage kick,elevator lunge,37.70000000000001,41.70000000000001,train,0.8414141414141414
+VSfgWIPX,Elevator lunge carriage kick,elevator lunge,41.70000000000002,45.70000000000002,train,0.8414141414141414
+VSfgWIPX,Elevator lunge carriage kick,elevator lunge,45.70000000000002,49.70000000000002,train,0.8414141414141414
+VSfgWIPX,Elevator lunge carriage kick,elevator lunge,49.70000000000002,53.70000000000002,train,0.8414141414141414
+W8nnnXj9,Reverse bear heavy,bear,15.846666666666668,19.846666666666668,validation,0.7757575757575758
+W8nnnXj9,Reverse bear heavy,bear,19.846666666666668,23.846666666666668,validation,0.7813131313131313
+W8nnnXj9,Reverse bear heavy,bear,23.846666666666668,27.846666666666668,validation,0.7813131313131313
+W8nnnXj9,Reverse bear heavy,bear,27.846666666666668,31.846666666666668,validation,0.7813131313131313
+W8nnnXj9,Reverse bear heavy,bear,31.846666666666668,35.846666666666664,validation,0.7797979797979798
+W8nnnXj9,Reverse bear heavy,bear,35.846666666666664,39.846666666666664,validation,0.7747474747474747
+W8nnnXj9,Reverse bear heavy,bear,39.846666666666664,43.846666666666664,validation,0.7833333333333333
+W8nnnXj9,Reverse bear heavy,bear,43.846666666666664,47.846666666666664,validation,0.8984848484848484
+W8nnnXj9,Reverse bear heavy,bear,47.846666666666664,51.846666666666664,validation,0.9383838383838384
+W8nnnXj9,Reverse bear heavy,bear,51.846666666666664,55.846666666666664,validation,0.7348484848484849
+XobODNyy,Giant side plank elbow and knee leg circle,side plank,8.533525000000001,12.533525000000001,train,0.9368686868686869
+XobODNyy,Giant side plank elbow and knee leg circle,side plank,12.533525000000001,16.533525,train,0.9638888888888889
+XobODNyy,Giant side plank elbow and knee leg circle,side plank,16.533525,20.533525,train,0.9840909090909091
+XobODNyy,Giant side plank elbow and knee leg circle,side plank,20.533525,24.533525,train,0.9744949494949495
+XobODNyy,Giant side plank elbow and knee leg circle,side plank,24.533525,28.533525,train,0.9704545454545455
+XobODNyy,Giant side plank elbow and knee leg circle,side plank,28.533525,32.533525,train,0.954040404040404
+YCIJktT6,Bear push extended,bear,16.933333333333334,20.933333333333334,train,0.8588383838383838
+YCIJktT6,Bear push extended,bear,20.933333333333334,24.933333333333334,train,0.9755050505050505
+YCIJktT6,Bear push extended,bear,24.933333333333334,28.933333333333334,train,0.9138888888888889
+YCIJktT6,Bear push extended,bear,28.933333333333334,32.93333333333334,train,0.9684343434343434
+YCIJktT6,Bear push extended,bear,32.93333333333334,36.93333333333334,train,0.9757575757575757
+YCIJktT6,Bear push extended,bear,36.93333333333334,40.93333333333334,train,0.9472222222222222
+YCIJktT6,Bear push extended,bear,40.93333333333334,44.93333333333334,train,0.8954545454545455
+YCIJktT6,Bear push extended,bear,44.93333333333334,48.93333333333334,train,0.9762626262626263
+YCIJktT6,Bear push extended,bear,48.93333333333334,52.93333333333334,train,0.98989898989899
+YCIJktT6,Bear push extended,bear,52.93333333333334,56.93333333333334,train,0.9285353535353535
+YCIJktT6,Bear push extended,bear,56.93333333333334,60.93333333333334,train,0.9797979797979798
+YCIJktT6,Bear push extended,bear,60.93333333333334,64.93333333333334,train,0.9881313131313131
+YEMC5OsE,Elevator lunge static twist,elevator lunge,9.200858333333334,13.200858333333334,test,0.8414141414141414
+YEMC5OsE,Elevator lunge static twist,elevator lunge,13.200858333333334,17.200858333333336,test,0.8330808080808081
+YEMC5OsE,Elevator lunge static twist,elevator lunge,17.200858333333336,21.200858333333336,test,0.8161616161616162
+YEMC5OsE,Elevator lunge static twist,elevator lunge,21.200858333333336,25.200858333333336,test,0.8414141414141414
+YEMC5OsE,Elevator lunge static twist,elevator lunge,25.200858333333336,29.200858333333336,test,0.8414141414141414
+YEMC5OsE,Elevator lunge static twist,elevator lunge,29.200858333333336,33.200858333333336,test,0.8616161616161616
+aoRB5fq5,Giant super crunch leg static,abdominal crunch,8.600258333333334,12.600258333333334,train,0.8343434343434344
+aoRB5fq5,Giant super crunch leg static,abdominal crunch,12.600258333333334,16.600258333333336,train,0.8045454545454546
+aoRB5fq5,Giant super crunch leg static,abdominal crunch,16.600258333333336,20.600258333333336,train,0.7893939393939394
+aoRB5fq5,Giant super crunch leg static,abdominal crunch,20.600258333333336,24.600258333333336,train,0.8232323232323232
+aoRB5fq5,Giant super crunch leg static,abdominal crunch,24.600258333333336,28.600258333333336,train,0.7977272727272727
+aoRB5fq5,Giant super crunch leg static,abdominal crunch,28.600258333333336,32.600258333333336,train,0.7722222222222223
+cCsle7Fk,Giant tailbone biceps body crunch,abdominal crunch,9.743066666666667,13.743066666666667,test,0.8457070707070707
+cCsle7Fk,Giant tailbone biceps body crunch,abdominal crunch,13.743066666666667,17.743066666666667,test,0.8800505050505051
+cCsle7Fk,Giant tailbone biceps body crunch,abdominal crunch,17.743066666666667,21.743066666666667,test,0.8351010101010101
+cCsle7Fk,Giant tailbone biceps body crunch,abdominal crunch,21.743066666666667,25.743066666666667,test,0.8616161616161616
+cCsle7Fk,Giant tailbone biceps body crunch,abdominal crunch,25.743066666666667,29.743066666666667,test,0.8396464646464646
+cCsle7Fk,Giant tailbone biceps body crunch,abdominal crunch,29.743066666666667,33.743066666666664,test,0.8810606060606061
+cCsle7Fk,Giant tailbone biceps body crunch,abdominal crunch,33.743066666666664,37.743066666666664,test,0.8224747474747475
+clfdSBJO,Giant side plank elbow and knee,side plank,10.869191666666667,14.869191666666667,test,0.9916666666666667
+clfdSBJO,Giant side plank elbow and knee,side plank,14.869191666666667,18.869191666666666,test,0.9916666666666667
+clfdSBJO,Giant side plank elbow and knee,side plank,18.869191666666666,22.869191666666666,test,0.9916666666666667
+clfdSBJO,Giant side plank elbow and knee,side plank,22.869191666666666,26.869191666666666,test,0.9916666666666667
+clfdSBJO,Giant side plank elbow and knee,side plank,26.869191666666666,30.869191666666666,test,0.9916666666666667
+clfdSBJO,Giant side plank elbow and knee,side plank,30.869191666666666,34.869191666666666,test,0.9833333333333333
+clfdSBJO,Giant side plank elbow and knee,side plank,34.869191666666666,38.869191666666666,test,0.975
+clfdSBJO,Giant side plank elbow and knee,side plank,38.869191666666666,42.869191666666666,test,0.9833333333333333
+dyYV80Yz,Elevator lunge pulse,elevator lunge,13.126666666666665,17.126666666666665,train,0.8792929292929293
+dyYV80Yz,Elevator lunge pulse,elevator lunge,17.126666666666665,21.126666666666665,train,0.8414141414141414
+dyYV80Yz,Elevator lunge pulse,elevator lunge,21.126666666666665,25.126666666666665,train,0.8414141414141414
+dyYV80Yz,Elevator lunge pulse,elevator lunge,25.126666666666665,29.126666666666665,train,0.8414141414141414
+dyYV80Yz,Elevator lunge pulse,elevator lunge,29.126666666666665,33.126666666666665,train,0.8414141414141414
+dyYV80Yz,Elevator lunge pulse,elevator lunge,33.126666666666665,37.126666666666665,train,0.8414141414141414
+dyYV80Yz,Elevator lunge pulse,elevator lunge,37.126666666666665,41.126666666666665,train,0.8414141414141414
+dyYV80Yz,Elevator lunge pulse,elevator lunge,41.126666666666665,45.126666666666665,train,0.8414141414141414
+dyYV80Yz,Elevator lunge pulse,elevator lunge,45.126666666666665,49.126666666666665,train,0.8414141414141414
+ev4pEQrg,Extended bear press,bear,24.366666666666667,28.366666666666667,validation,0.8957070707070707
+ev4pEQrg,Extended bear press,bear,28.366666666666667,32.36666666666667,validation,0.9845959595959596
+ev4pEQrg,Extended bear press,bear,32.36666666666667,36.36666666666667,validation,0.8891414141414141
+ev4pEQrg,Extended bear press,bear,36.36666666666667,40.36666666666667,validation,0.9376262626262626
+ev4pEQrg,Extended bear press,bear,40.36666666666667,44.36666666666667,validation,0.8987373737373737
+ev4pEQrg,Extended bear press,bear,44.36666666666667,48.36666666666667,validation,0.9078282828282829
+ev4pEQrg,Extended bear press,bear,48.36666666666667,52.36666666666667,validation,0.9585858585858585
+ev4pEQrg,Extended bear press,bear,52.36666666666667,56.36666666666667,validation,0.865909090909091
+ev4pEQrg,Extended bear press,bear,56.36666666666667,60.36666666666667,validation,0.9901515151515151
+ev4pEQrg,Extended bear press,bear,60.36666666666667,64.36666666666667,validation,0.8896464646464647
+ev4pEQrg,Extended bear press,bear,64.36666666666667,68.36666666666667,validation,0.9676767676767677
+ev4pEQrg,Extended bear press,bear,68.36666666666667,72.36666666666667,validation,0.9045454545454545
+ev4pEQrg,Extended bear press,bear,72.36666666666667,76.36666666666667,validation,0.9916666666666667
+ev4pEQrg,Extended bear press,bear,76.36666666666667,80.36666666666667,validation,0.9845959595959596
+ev4pEQrg,Extended bear press,bear,80.36666666666667,84.36666666666667,validation,0.9659090909090909
+ev4pEQrg,Extended bear press,bear,84.36666666666667,88.36666666666667,validation,0.9292929292929293
+ev4pEQrg,Extended bear press,bear,88.36666666666667,92.36666666666667,validation,0.8921717171717172
+ev4pEQrg,Extended bear press,bear,92.36666666666667,96.36666666666667,validation,0.9613636363636363
+fk0JJgUK,Giant side plank elbow and knee torso twist,side plank,10.343666666666667,14.343666666666667,validation,0.8196969696969697
+fk0JJgUK,Giant side plank elbow and knee torso twist,side plank,14.343666666666667,18.343666666666667,validation,0.8164141414141414
+fk0JJgUK,Giant side plank elbow and knee torso twist,side plank,18.343666666666667,22.343666666666667,validation,0.8207070707070707
+fk0JJgUK,Giant side plank elbow and knee torso twist,side plank,26.343666666666667,30.343666666666667,validation,0.7553030303030303
+fk0JJgUK,Giant side plank elbow and knee torso twist,side plank,30.343666666666667,34.343666666666664,validation,0.8138888888888889
+fk0JJgUK,Giant side plank elbow and knee torso twist,side plank,34.343666666666664,38.343666666666664,validation,0.8118686868686869
+gKL8VOgx,Elevator lunge deep lunge,elevator lunge,19.906666666666666,23.906666666666666,train,0.8414141414141414
+gKL8VOgx,Elevator lunge deep lunge,elevator lunge,23.906666666666666,27.906666666666666,train,0.8414141414141414
+gKL8VOgx,Elevator lunge deep lunge,elevator lunge,27.906666666666666,31.906666666666666,train,0.8414141414141414
+gKL8VOgx,Elevator lunge deep lunge,elevator lunge,31.906666666666666,35.906666666666666,train,0.8414141414141414
+gKL8VOgx,Elevator lunge deep lunge,elevator lunge,35.906666666666666,39.906666666666666,train,0.8414141414141414
+gKL8VOgx,Elevator lunge deep lunge,elevator lunge,39.906666666666666,43.906666666666666,train,0.8414141414141414
+gKL8VOgx,Elevator lunge deep lunge,elevator lunge,43.906666666666666,47.906666666666666,train,0.8547979797979798
+gKL8VOgx,Elevator lunge deep lunge,elevator lunge,47.906666666666666,51.906666666666666,train,0.8527777777777777
+gKL8VOgx,Elevator lunge deep lunge,elevator lunge,51.906666666666666,55.906666666666666,train,0.9573232323232324
+gKL8VOgx,Elevator lunge deep lunge,elevator lunge,55.906666666666666,59.906666666666666,train,0.9318181818181818
+gKL8VOgx,Elevator lunge deep lunge,elevator lunge,59.906666666666666,63.906666666666666,train,0.8575757575757575
+gKL8VOgx,Elevator lunge deep lunge,elevator lunge,63.906666666666666,67.90666666666667,train,0.8414141414141414
+gKL8VOgx,Elevator lunge deep lunge,elevator lunge,67.90666666666667,71.90666666666667,train,0.8414141414141414
+gKL8VOgx,Elevator lunge deep lunge,elevator lunge,71.90666666666667,75.90666666666667,train,0.8414141414141414
+i3DEyd4y,Giant super crunch leg static oblique crunch,abdominal crunch,9.225883333333334,13.225883333333334,test,0.831060606060606
+i3DEyd4y,Giant super crunch leg static oblique crunch,abdominal crunch,13.225883333333334,17.225883333333336,test,0.7904040404040404
+i3DEyd4y,Giant super crunch leg static oblique crunch,abdominal crunch,17.225883333333336,21.225883333333336,test,0.8138888888888889
+i3DEyd4y,Giant super crunch leg static oblique crunch,abdominal crunch,21.225883333333336,25.225883333333336,test,0.8712121212121212
+i3DEyd4y,Giant super crunch leg static oblique crunch,abdominal crunch,25.225883333333336,29.225883333333336,test,0.7502525252525253
+i3DEyd4y,Giant super crunch leg static oblique crunch,abdominal crunch,29.225883333333336,33.225883333333336,test,0.7537878787878788
+jMjQb1wQ,Elevator lunge,elevator lunge,15.379999999999999,19.38,test,0.9452020202020202
+jMjQb1wQ,Elevator lunge,elevator lunge,19.38,23.38,test,0.9616161616161616
+jMjQb1wQ,Elevator lunge,elevator lunge,23.38,27.38,test,0.7808080808080808
+jMjQb1wQ,Elevator lunge,elevator lunge,27.38,31.38,test,0.7886363636363637
+jMjQb1wQ,Elevator lunge,elevator lunge,31.38,35.379999999999995,test,0.7843434343434343
+jMjQb1wQ,Elevator lunge,elevator lunge,35.379999999999995,39.379999999999995,test,0.7492424242424243
+jMjQb1wQ,Elevator lunge,elevator lunge,39.379999999999995,43.379999999999995,test,0.9553030303030303
+jMjQb1wQ,Elevator lunge,elevator lunge,43.379999999999995,47.379999999999995,test,0.9166666666666666
+jMjQb1wQ,Elevator lunge,elevator lunge,47.379999999999995,51.379999999999995,test,0.7631313131313131
+jMjQb1wQ,Elevator lunge,elevator lunge,51.379999999999995,55.379999999999995,test,0.8275252525252526
+jMjQb1wQ,Elevator lunge,elevator lunge,55.379999999999995,59.379999999999995,test,0.746969696969697
+jhE18Fhu,Bear 2,bear,12.066666666666666,16.066666666666666,train,0.9388888888888889
+jhE18Fhu,Bear 2,bear,16.066666666666666,20.066666666666666,train,0.7459595959595959
+jhE18Fhu,Bear 2,bear,20.066666666666666,24.066666666666666,train,0.8146464646464646
+jhE18Fhu,Bear 2,bear,24.066666666666666,28.066666666666666,train,0.7843434343434343
+jhE18Fhu,Bear 2,bear,28.066666666666666,32.06666666666666,train,0.8888888888888888
+jhE18Fhu,Bear 2,bear,32.06666666666666,36.06666666666666,train,0.7613636363636364
+jhE18Fhu,Bear 2,bear,36.06666666666666,40.06666666666666,train,0.803030303030303
+jhE18Fhu,Bear 2,bear,40.06666666666666,44.06666666666666,train,0.9146464646464646
+jhE18Fhu,Bear 2,bear,44.06666666666666,48.06666666666666,train,0.9383838383838384
+kJejGPBb,Giant bear,bear,11.46,15.46,train,0.8712121212121212
+kJejGPBb,Giant bear,bear,15.46,19.46,train,0.902020202020202
+kJejGPBb,Giant bear,bear,19.46,23.46,train,0.7742424242424243
+kJejGPBb,Giant bear,bear,31.46,35.46,train,0.8171717171717172
+kJejGPBb,Giant bear,bear,35.46,39.46,train,0.8974747474747474
+kJejGPBb,Giant bear,bear,39.46,43.46,train,0.7623737373737374
+kQjbv6bm,Bear heavy,bear,16.206666666666667,20.206666666666667,train,0.9616161616161616
+kQjbv6bm,Bear heavy,bear,20.206666666666667,24.206666666666667,train,0.9580808080808081
+kQjbv6bm,Bear heavy,bear,24.206666666666667,28.206666666666667,train,0.9555555555555556
+kQjbv6bm,Bear heavy,bear,28.206666666666667,32.20666666666666,train,0.9616161616161616
+kQjbv6bm,Bear heavy,bear,32.20666666666666,36.20666666666666,train,0.9616161616161616
+kQjbv6bm,Bear heavy,bear,36.20666666666666,40.20666666666666,train,0.9795454545454545
+kQjbv6bm,Bear heavy,bear,40.20666666666666,44.20666666666666,train,0.9636363636363636
+kQjbv6bm,Bear heavy,bear,44.20666666666666,48.20666666666666,train,0.9767676767676767
+kQjbv6bm,Bear heavy,bear,48.20666666666666,52.20666666666666,train,0.9916666666666667
+kQjbv6bm,Bear heavy,bear,52.20666666666666,56.20666666666666,train,0.9654040404040404
+kQjbv6bm,Bear heavy,bear,56.20666666666666,60.20666666666666,train,0.9419191919191919
+kQjbv6bm,Bear heavy,bear,60.20666666666666,64.20666666666666,train,0.8414141414141414
+lCIMhfgW,Elevator heavy plus carriage kick,elevator lunge,24.833333333333336,28.833333333333336,test,0.8414141414141414
+lCIMhfgW,Elevator heavy plus carriage kick,elevator lunge,28.833333333333336,32.833333333333336,test,0.8414141414141414
+lCIMhfgW,Elevator heavy plus carriage kick,elevator lunge,32.833333333333336,36.833333333333336,test,0.8414141414141414
+lCIMhfgW,Elevator heavy plus carriage kick,elevator lunge,36.833333333333336,40.833333333333336,test,0.8414141414141414
+lCIMhfgW,Elevator heavy plus carriage kick,elevator lunge,40.833333333333336,44.833333333333336,test,0.8414141414141414
+lCIMhfgW,Elevator heavy plus carriage kick,elevator lunge,44.833333333333336,48.833333333333336,test,0.8414141414141414
+lCIMhfgW,Elevator heavy plus carriage kick,elevator lunge,48.833333333333336,52.833333333333336,test,0.8320707070707071
+lCIMhfgW,Elevator heavy plus carriage kick,elevator lunge,52.833333333333336,56.833333333333336,test,0.8590909090909091
+lCIMhfgW,Elevator heavy plus carriage kick,elevator lunge,56.833333333333336,60.833333333333336,test,0.8646464646464647
+lCIMhfgW,Elevator heavy plus carriage kick,elevator lunge,60.833333333333336,64.83333333333334,test,0.8787878787878788
+lCIMhfgW,Elevator heavy plus carriage kick,elevator lunge,64.83333333333334,68.83333333333334,test,0.898989898989899
+lCIMhfgW,Elevator heavy plus carriage kick,elevator lunge,68.83333333333334,72.83333333333334,test,0.8954545454545455
+lCIMhfgW,Elevator heavy plus carriage kick,elevator lunge,72.83333333333334,76.83333333333334,test,0.8898989898989899
+lCIMhfgW,Elevator heavy plus carriage kick,elevator lunge,76.83333333333334,80.83333333333334,test,0.8335858585858585
+lCIMhfgW,Elevator heavy plus carriage kick,elevator lunge,80.83333333333334,84.83333333333334,test,0.9035353535353535
+lCIMhfgW,Elevator heavy plus carriage kick,elevator lunge,84.83333333333334,88.83333333333334,test,0.9012626262626262
+lCIMhfgW,Elevator heavy plus carriage kick,elevator lunge,88.83333333333334,92.83333333333334,test,0.8459595959595959
+lCIMhfgW,Elevator heavy plus carriage kick,elevator lunge,92.83333333333334,96.83333333333334,test,0.8595959595959596
+m5BmmjJ8,Elevator lunge deep descending twist,elevator lunge,17.740000000000002,21.740000000000002,train,0.9578282828282828
+m5BmmjJ8,Elevator lunge deep descending twist,elevator lunge,21.740000000000002,25.740000000000002,train,0.925
+m5BmmjJ8,Elevator lunge deep descending twist,elevator lunge,25.740000000000002,29.740000000000002,train,0.8414141414141414
+m5BmmjJ8,Elevator lunge deep descending twist,elevator lunge,29.740000000000002,33.74,train,0.8414141414141414
+m5BmmjJ8,Elevator lunge deep descending twist,elevator lunge,33.74,37.74,train,0.8462121212121212
+m5BmmjJ8,Elevator lunge deep descending twist,elevator lunge,37.74,41.74,train,0.9512626262626263
+m5BmmjJ8,Elevator lunge deep descending twist,elevator lunge,41.74,45.74,train,0.8545454545454545
+m5BmmjJ8,Elevator lunge deep descending twist,elevator lunge,45.74,49.74,train,0.8888888888888888
+m5BmmjJ8,Elevator lunge deep descending twist,elevator lunge,49.74,53.74,train,0.8598484848484849
+m5BmmjJ8,Elevator lunge deep descending twist,elevator lunge,53.74,57.74,train,0.8414141414141414
+m5BmmjJ8,Elevator lunge deep descending twist,elevator lunge,57.74,61.74,train,0.8237373737373738
+m5BmmjJ8,Elevator lunge deep descending twist,elevator lunge,61.74,65.74000000000001,train,0.7073232323232324
+mFfBEC8u,Donkey kick pulse and push,quadruped kick,9.476133333333333,13.476133333333333,train,0.932070707070707
+mFfBEC8u,Donkey kick pulse and push,quadruped kick,13.476133333333333,17.476133333333333,train,0.928030303030303
+mFfBEC8u,Donkey kick pulse and push,quadruped kick,17.476133333333333,21.476133333333333,train,0.9113636363636364
+mFfBEC8u,Donkey kick pulse and push,quadruped kick,21.476133333333333,25.476133333333333,train,0.9244949494949495
+mFfBEC8u,Donkey kick pulse and push,quadruped kick,25.476133333333333,29.476133333333333,train,0.9179292929292929
+mFfBEC8u,Donkey kick pulse and push,quadruped kick,29.476133333333333,33.47613333333334,train,0.9275252525252525
+mFfBEC8u,Donkey kick pulse and push,quadruped kick,33.47613333333334,37.47613333333334,train,0.929040404040404
+nJlVRhR4,Deep donkey kick,quadruped kick,26.760066666666667,30.760066666666667,train,0.9404040404040404
+nJlVRhR4,Deep donkey kick,quadruped kick,30.760066666666667,34.76006666666667,train,0.9654040404040404
+nJlVRhR4,Deep donkey kick,quadruped kick,34.76006666666667,38.76006666666667,train,0.9454545454545454
+nJlVRhR4,Deep donkey kick,quadruped kick,38.76006666666667,42.76006666666667,train,0.9616161616161616
+nJlVRhR4,Deep donkey kick,quadruped kick,42.76006666666667,46.76006666666667,train,0.9616161616161616
+nJlVRhR4,Deep donkey kick,quadruped kick,46.76006666666667,50.76006666666667,train,0.9765151515151516
+nJlVRhR4,Deep donkey kick,quadruped kick,50.76006666666667,54.76006666666667,train,0.9661616161616161
+nJlVRhR4,Deep donkey kick,quadruped kick,54.76006666666667,58.76006666666667,train,0.9535353535353536
+nJlVRhR4,Deep donkey kick,quadruped kick,58.76006666666667,62.76006666666667,train,0.9616161616161616
+nJlVRhR4,Deep donkey kick,quadruped kick,62.76006666666667,66.76006666666666,train,0.9777777777777777
+nJlVRhR4,Deep donkey kick,quadruped kick,66.76006666666666,70.76006666666666,train,0.9901515151515151
+nJlVRhR4,Deep donkey kick,quadruped kick,70.76006666666666,74.76006666666666,train,0.9489898989898989
+nJlVRhR4,Deep donkey kick,quadruped kick,74.76006666666666,78.76006666666666,train,0.9477272727272728
+nJlVRhR4,Deep donkey kick,quadruped kick,78.76006666666666,82.76006666666666,train,0.9835858585858586
+nJlVRhR4,Deep donkey kick,quadruped kick,82.76006666666666,86.76006666666666,train,0.9699494949494949
+nJlVRhR4,Deep donkey kick,quadruped kick,86.76006666666666,90.76006666666666,train,0.9376262626262626
+nJlVRhR4,Deep donkey kick,quadruped kick,90.76006666666666,94.76006666666666,train,0.953030303030303
+nJlVRhR4,Deep donkey kick,quadruped kick,94.76006666666666,98.76006666666666,train,0.9833333333333333
+nJlVRhR4,Deep donkey kick,quadruped kick,98.76006666666666,102.76006666666666,train,0.9525252525252526
+nJlVRhR4,Deep donkey kick,quadruped kick,102.76006666666666,106.76006666666666,train,0.9532828282828283
+nbU0Oq0H,Reverse bear,bear,12.553333333333335,16.553333333333335,train,0.86489898989899
+nbU0Oq0H,Reverse bear,bear,16.553333333333335,20.553333333333335,train,0.7901515151515152
+nbU0Oq0H,Reverse bear,bear,20.553333333333335,24.553333333333335,train,0.8714646464646465
+nbU0Oq0H,Reverse bear,bear,24.553333333333335,28.553333333333335,train,0.8714646464646465
+nbU0Oq0H,Reverse bear,bear,28.553333333333335,32.553333333333335,train,0.8275252525252526
+nbU0Oq0H,Reverse bear,bear,32.553333333333335,36.553333333333335,train,0.8714646464646465
+nbU0Oq0H,Reverse bear,bear,36.553333333333335,40.553333333333335,train,0.8714646464646465
+nbU0Oq0H,Reverse bear,bear,40.553333333333335,44.553333333333335,train,0.8575757575757575
+np4TUOZs,Giant side plank hand and knee,side plank,12.620000000000001,16.62,train,0.8113636363636364
+np4TUOZs,Giant side plank hand and knee,side plank,16.62,20.62,train,0.8113636363636364
+np4TUOZs,Giant side plank hand and knee,side plank,20.62,24.62,train,0.8113636363636364
+np4TUOZs,Giant side plank hand and knee,side plank,24.62,28.62,train,0.8113636363636364
+np4TUOZs,Giant side plank hand and knee,side plank,28.62,32.620000000000005,train,0.7906565656565656
+np4TUOZs,Giant side plank hand and knee,side plank,32.620000000000005,36.620000000000005,train,0.7858585858585858
+np4TUOZs,Giant side plank hand and knee,side plank,36.620000000000005,40.620000000000005,train,0.7351010101010101
+np4TUOZs,Giant side plank hand and knee,side plank,40.620000000000005,44.620000000000005,train,0.7606060606060606
+np4TUOZs,Giant side plank hand and knee,side plank,44.620000000000005,48.620000000000005,train,0.8113636363636364
+oP9iXQ3S,Bear press,bear,24.613333333333333,28.613333333333333,train,0.853030303030303
+oP9iXQ3S,Bear press,bear,28.613333333333333,32.61333333333333,train,0.9583333333333334
+oP9iXQ3S,Bear press,bear,32.61333333333333,36.61333333333333,train,0.9396464646464646
+oP9iXQ3S,Bear press,bear,36.61333333333333,40.61333333333333,train,0.8585858585858586
+oP9iXQ3S,Bear press,bear,40.61333333333333,44.61333333333333,train,0.977020202020202
+oP9iXQ3S,Bear press,bear,44.61333333333333,48.61333333333333,train,0.878030303030303
+oP9iXQ3S,Bear press,bear,48.61333333333333,52.61333333333333,train,0.9378787878787879
+oP9iXQ3S,Bear press,bear,52.61333333333333,56.61333333333333,train,0.8131313131313131
+oP9iXQ3S,Bear press,bear,56.61333333333333,60.61333333333333,train,0.7575757575757576
+oP9iXQ3S,Bear press,bear,60.61333333333333,64.61333333333333,train,0.8017676767676768
+oP9iXQ3S,Bear press,bear,64.61333333333333,68.61333333333333,train,0.9095959595959596
+oP9iXQ3S,Bear press,bear,68.61333333333333,72.61333333333333,train,0.9757575757575757
+oP9iXQ3S,Bear press,bear,72.61333333333333,76.61333333333333,train,0.9696969696969697
+oP9iXQ3S,Bear press,bear,76.61333333333333,80.61333333333333,train,0.9207070707070707
+oP9iXQ3S,Bear press,bear,80.61333333333333,84.61333333333333,train,0.8929292929292929
+oP9iXQ3S,Bear press,bear,84.61333333333333,88.61333333333333,train,0.8431818181818181
+oP9iXQ3S,Bear press,bear,88.61333333333333,92.61333333333333,train,0.8434343434343434
+oP9iXQ3S,Bear press,bear,92.61333333333333,96.61333333333333,train,0.8133838383838384
+opFsntPQ,Giant super crunch oblique twist,abdominal crunch,13.346666666666668,17.346666666666668,train,0.8098484848484848
+opFsntPQ,Giant super crunch oblique twist,abdominal crunch,17.346666666666668,21.346666666666668,train,0.7954545454545454
+opFsntPQ,Giant super crunch oblique twist,abdominal crunch,21.346666666666668,25.346666666666668,train,0.7967171717171717
+opFsntPQ,Giant super crunch oblique twist,abdominal crunch,29.346666666666668,33.346666666666664,train,0.7689393939393939
+opFsntPQ,Giant super crunch oblique twist,abdominal crunch,37.346666666666664,41.346666666666664,train,0.7674242424242425
+opFsntPQ,Giant super crunch oblique twist,abdominal crunch,41.346666666666664,45.346666666666664,train,0.7598484848484849
+opFsntPQ,Giant super crunch oblique twist,abdominal crunch,45.346666666666664,49.346666666666664,train,0.802020202020202
+opFsntPQ,Giant super crunch oblique twist,abdominal crunch,49.346666666666664,53.346666666666664,train,0.8154040404040404
+pBQNKQB4,Flying donkey kick pulse,quadruped kick,20.111758333333334,24.111758333333334,test,0.9813131313131314
+pBQNKQB4,Flying donkey kick pulse,quadruped kick,24.111758333333334,28.111758333333334,test,0.9181818181818182
+pBQNKQB4,Flying donkey kick pulse,quadruped kick,28.111758333333334,32.111758333333334,test,0.9159090909090909
+pBQNKQB4,Flying donkey kick pulse,quadruped kick,32.111758333333334,36.111758333333334,test,0.9237373737373737
+pBQNKQB4,Flying donkey kick pulse,quadruped kick,36.111758333333334,40.111758333333334,test,0.9315656565656566
+pBQNKQB4,Flying donkey kick pulse,quadruped kick,40.111758333333334,44.111758333333334,test,0.930050505050505
+pBQNKQB4,Flying donkey kick pulse,quadruped kick,44.111758333333334,48.111758333333334,test,0.8742424242424243
+pBQNKQB4,Flying donkey kick pulse,quadruped kick,48.111758333333334,52.111758333333334,test,0.871969696969697
+pBQNKQB4,Flying donkey kick pulse,quadruped kick,52.111758333333334,56.111758333333334,test,0.875
+pBQNKQB4,Flying donkey kick pulse,quadruped kick,56.111758333333334,60.111758333333334,test,0.8714646464646465
+pBQNKQB4,Flying donkey kick pulse,quadruped kick,60.111758333333334,64.11175833333334,test,0.8714646464646465
+pBQNKQB4,Flying donkey kick pulse,quadruped kick,64.11175833333334,68.11175833333334,test,0.8944444444444445
+pBQNKQB4,Flying donkey kick pulse,quadruped kick,68.11175833333334,72.11175833333334,test,0.9159090909090909
+pBQNKQB4,Flying donkey kick pulse,quadruped kick,72.11175833333334,76.11175833333334,test,0.9237373737373737
+pBQNKQB4,Flying donkey kick pulse,quadruped kick,76.11175833333334,80.11175833333334,test,0.8934343434343435
+pZiK2TXW,Elevator lunge deep pulse,elevator lunge,11.413333333333334,15.413333333333334,train,0.8689393939393939
+pZiK2TXW,Elevator lunge deep pulse,elevator lunge,15.413333333333334,19.413333333333334,train,0.9616161616161616
+pZiK2TXW,Elevator lunge deep pulse,elevator lunge,19.413333333333334,23.413333333333334,train,0.9616161616161616
+pZiK2TXW,Elevator lunge deep pulse,elevator lunge,23.413333333333334,27.413333333333334,train,0.9441919191919191
+pZiK2TXW,Elevator lunge deep pulse,elevator lunge,27.413333333333334,31.413333333333334,train,0.956060606060606
+pZiK2TXW,Elevator lunge deep pulse,elevator lunge,31.413333333333334,35.413333333333334,train,0.9005050505050505
+pZiK2TXW,Elevator lunge deep pulse,elevator lunge,35.413333333333334,39.413333333333334,train,0.9255050505050505
+pZiK2TXW,Elevator lunge deep pulse,elevator lunge,39.413333333333334,43.413333333333334,train,0.9186868686868687
+pzMTUcs0,Flying froggy kick with push-ups,quadruped kick,15.757408333333334,19.757408333333334,train,0.9904040404040404
+pzMTUcs0,Flying froggy kick with push-ups,quadruped kick,19.757408333333334,23.757408333333334,train,0.9691919191919192
+pzMTUcs0,Flying froggy kick with push-ups,quadruped kick,23.757408333333334,27.757408333333334,train,0.9813131313131314
+pzMTUcs0,Flying froggy kick with push-ups,quadruped kick,27.757408333333334,31.757408333333334,train,0.9659090909090909
+pzMTUcs0,Flying froggy kick with push-ups,quadruped kick,31.757408333333334,35.75740833333333,train,0.9916666666666667
+pzMTUcs0,Flying froggy kick with push-ups,quadruped kick,35.75740833333333,39.75740833333333,train,0.9916666666666667
+pzMTUcs0,Flying froggy kick with push-ups,quadruped kick,39.75740833333333,43.75740833333333,train,0.9916666666666667
+pzMTUcs0,Flying froggy kick with push-ups,quadruped kick,43.75740833333333,47.75740833333333,train,0.9833333333333333
+pzMTUcs0,Flying froggy kick with push-ups,quadruped kick,47.75740833333333,51.75740833333333,train,0.975
+pzMTUcs0,Flying froggy kick with push-ups,quadruped kick,51.75740833333333,55.75740833333333,train,0.9833333333333333
+pzMTUcs0,Flying froggy kick with push-ups,quadruped kick,55.75740833333333,59.75740833333333,train,0.9916666666666667
+qd3IZeIv,Giant super crunch leg static oblique twist,abdominal crunch,11.2112,15.2112,train,0.7800505050505051
+qd3IZeIv,Giant super crunch leg static oblique twist,abdominal crunch,15.2112,19.211199999999998,train,0.795959595959596
+qd3IZeIv,Giant super crunch leg static oblique twist,abdominal crunch,19.211199999999998,23.211199999999998,train,0.8323232323232324
+qd3IZeIv,Giant super crunch leg static oblique twist,abdominal crunch,23.211199999999998,27.211199999999998,train,0.8502525252525253
+qd3IZeIv,Giant super crunch leg static oblique twist,abdominal crunch,27.211199999999998,31.211199999999998,train,0.7891414141414141
+qd3IZeIv,Giant super crunch leg static oblique twist,abdominal crunch,31.211199999999998,35.2112,train,0.8065656565656566
+qd3IZeIv,Giant super crunch leg static oblique twist,abdominal crunch,35.2112,39.2112,train,0.7984848484848485
+qd3IZeIv,Giant super crunch leg static oblique twist,abdominal crunch,39.2112,43.2112,train,0.8088383838383838
+sR0Sv7r2,Giant side plank elbow and foot torso twist,side plank,12.829483333333336,16.829483333333336,train,0.9916666666666667
+sR0Sv7r2,Giant side plank elbow and foot torso twist,side plank,16.829483333333336,20.829483333333336,train,0.9916666666666667
+sR0Sv7r2,Giant side plank elbow and foot torso twist,side plank,20.829483333333336,24.829483333333336,train,0.9916666666666667
+sR0Sv7r2,Giant side plank elbow and foot torso twist,side plank,24.829483333333336,28.829483333333336,train,0.9916666666666667
+sR0Sv7r2,Giant side plank elbow and foot torso twist,side plank,28.829483333333336,32.829483333333336,train,0.9916666666666667
+sR0Sv7r2,Giant side plank elbow and foot torso twist,side plank,32.829483333333336,36.829483333333336,train,0.9833333333333333
+sR0Sv7r2,Giant side plank elbow and foot torso twist,side plank,36.829483333333336,40.829483333333336,train,0.975
+tHLbuVfP,Alternate side plank with push up,side plank,11.344666666666667,15.344666666666667,train,0.9598484848484848
+tHLbuVfP,Alternate side plank with push up,side plank,15.344666666666667,19.34466666666667,train,0.7578282828282829
+tHLbuVfP,Alternate side plank with push up,side plank,19.34466666666667,23.34466666666667,train,0.8340909090909091
+tHLbuVfP,Alternate side plank with push up,side plank,23.34466666666667,27.34466666666667,train,0.9053030303030303
+tHLbuVfP,Alternate side plank with push up,side plank,27.34466666666667,31.34466666666667,train,0.8426767676767677
+tHLbuVfP,Alternate side plank with push up,side plank,31.34466666666667,35.34466666666667,train,0.9260101010101011
+tHLbuVfP,Alternate side plank with push up,side plank,39.34466666666667,43.34466666666667,train,0.7696969696969697
+trKbtOSG,Giant side plank elbow and knee side crunch,side plank,13.355008333333334,17.355008333333334,train,0.9603535353535354
+trKbtOSG,Giant side plank elbow and knee side crunch,side plank,17.355008333333334,21.355008333333334,train,0.9833333333333333
+trKbtOSG,Giant side plank elbow and knee side crunch,side plank,21.355008333333334,25.355008333333334,train,0.975
+trKbtOSG,Giant side plank elbow and knee side crunch,side plank,25.355008333333334,29.355008333333334,train,0.9833333333333333
+trKbtOSG,Giant side plank elbow and knee side crunch,side plank,29.355008333333334,33.35500833333333,train,0.9916666666666667
+trKbtOSG,Giant side plank elbow and knee side crunch,side plank,33.35500833333333,37.35500833333333,train,0.9916666666666667
+trKbtOSG,Giant side plank elbow and knee side crunch,side plank,37.35500833333333,41.35500833333333,train,0.9916666666666667
+trKbtOSG,Giant side plank elbow and knee side crunch,side plank,41.35500833333333,45.35500833333333,train,0.9916666666666667
+trKbtOSG,Giant side plank elbow and knee side crunch,side plank,45.35500833333333,49.35500833333333,train,0.9916666666666667
+trKbtOSG,Giant side plank elbow and knee side crunch,side plank,49.35500833333333,53.35500833333333,train,0.9916666666666667
+vBgktKip,Reverse bear pulse,bear,12.337325,16.337325,validation,0.7512626262626263
+vBgktKip,Reverse bear pulse,bear,16.337325,20.337325,validation,0.7542929292929293
+vBgktKip,Reverse bear pulse,bear,20.337325,24.337325,validation,0.7782828282828282
+vBgktKip,Reverse bear pulse,bear,24.337325,28.337325,validation,0.9434343434343434
+vBgktKip,Reverse bear pulse,bear,28.337325,32.337325,validation,0.9005050505050505
+vBgktKip,Reverse bear pulse,bear,32.337325,36.337325,validation,0.7638888888888888
+vBgktKip,Reverse bear pulse,bear,36.337325,40.337325,validation,0.7595959595959596
+vBgktKip,Reverse bear pulse,bear,40.337325,44.337325,validation,0.7573232323232323
+vBgktKip,Reverse bear pulse,bear,44.337325,48.337325,validation,0.7669191919191919
+vtqegktY,Giant S crunch,abdominal crunch,14.076733333333333,18.076733333333333,validation,0.7373737373737373
+vtqegktY,Giant S crunch,abdominal crunch,22.076733333333333,26.076733333333333,validation,0.7691919191919192
+vtqegktY,Giant S crunch,abdominal crunch,30.076733333333333,34.07673333333334,validation,0.7310606060606061
+vtqegktY,Giant S crunch,abdominal crunch,34.07673333333334,38.07673333333334,validation,0.7492424242424243
+wMvhmg6b,Giant side plank elbow and foot side crunch,side plank,11.219541666666666,15.219541666666666,validation,0.9916666666666667
+wMvhmg6b,Giant side plank elbow and foot side crunch,side plank,15.219541666666666,19.219541666666665,validation,0.9833333333333333
+wMvhmg6b,Giant side plank elbow and foot side crunch,side plank,19.219541666666665,23.219541666666665,validation,0.9916666666666667
+wMvhmg6b,Giant side plank elbow and foot side crunch,side plank,23.219541666666665,27.219541666666665,validation,0.9916666666666667
+wMvhmg6b,Giant side plank elbow and foot side crunch,side plank,27.219541666666665,31.219541666666665,validation,0.9916666666666667
+wMvhmg6b,Giant side plank elbow and foot side crunch,side plank,31.219541666666665,35.219541666666665,validation,0.9916666666666667
+wMvhmg6b,Giant side plank elbow and foot side crunch,side plank,35.219541666666665,39.219541666666665,validation,0.9916666666666667
+wMvhmg6b,Giant side plank elbow and foot side crunch,side plank,39.219541666666665,43.219541666666665,validation,0.9916666666666667
+xfZFJYro,Elevator lunge carriage kick with oblique twist,elevator lunge,18.802116666666667,22.802116666666667,validation,0.8414141414141414
+xfZFJYro,Elevator lunge carriage kick with oblique twist,elevator lunge,22.802116666666667,26.802116666666667,validation,0.8414141414141414
+xfZFJYro,Elevator lunge carriage kick with oblique twist,elevator lunge,26.802116666666667,30.802116666666667,validation,0.8414141414141414
+xfZFJYro,Elevator lunge carriage kick with oblique twist,elevator lunge,30.802116666666667,34.80211666666666,validation,0.8414141414141414
+xfZFJYro,Elevator lunge carriage kick with oblique twist,elevator lunge,34.80211666666666,38.80211666666666,validation,0.8414141414141414
+xfZFJYro,Elevator lunge carriage kick with oblique twist,elevator lunge,38.80211666666666,42.80211666666666,validation,0.8414141414141414
+xfZFJYro,Elevator lunge carriage kick with oblique twist,elevator lunge,42.80211666666666,46.80211666666666,validation,0.8414141414141414
+xfZFJYro,Elevator lunge carriage kick with oblique twist,elevator lunge,46.80211666666666,50.80211666666666,validation,0.8343434343434344
+xfZFJYro,Elevator lunge carriage kick with oblique twist,elevator lunge,50.80211666666666,54.80211666666666,validation,0.841919191919192
+xfZFJYro,Elevator lunge carriage kick with oblique twist,elevator lunge,54.80211666666666,58.80211666666666,validation,0.8343434343434344
+xfZFJYro,Elevator lunge carriage kick with oblique twist,elevator lunge,58.80211666666666,62.80211666666666,validation,0.8025252525252525
+xfZFJYro,Elevator lunge carriage kick with oblique twist,elevator lunge,62.80211666666666,66.80211666666666,validation,0.8116161616161616
+xfZFJYro,Elevator lunge carriage kick with oblique twist,elevator lunge,66.80211666666666,70.80211666666666,validation,0.8414141414141414
+xfZFJYro,Elevator lunge carriage kick with oblique twist,elevator lunge,70.80211666666666,74.80211666666666,validation,0.8315656565656566
+y519I2PH,Flying froggy kick pulse,quadruped kick,9.042366666666666,13.042366666666666,validation,0.8366161616161616
+y519I2PH,Flying froggy kick pulse,quadruped kick,13.042366666666666,17.042366666666666,validation,0.8414141414141414
+y519I2PH,Flying froggy kick pulse,quadruped kick,17.042366666666666,21.042366666666666,validation,0.8414141414141414
+y519I2PH,Flying froggy kick pulse,quadruped kick,21.042366666666666,25.042366666666666,validation,0.8414141414141414
+y519I2PH,Flying froggy kick pulse,quadruped kick,25.042366666666666,29.042366666666666,validation,0.7292929292929293
+y519I2PH,Flying froggy kick pulse,quadruped kick,29.042366666666666,33.042366666666666,validation,0.946969696969697
+ygttQC3Q,Giant bear 2,bear,10.193333333333333,14.193333333333333,train,0.8297979797979798
+ygttQC3Q,Giant bear 2,bear,14.193333333333333,18.193333333333335,train,0.8148989898989899
+ygttQC3Q,Giant bear 2,bear,18.193333333333335,22.193333333333335,train,0.7714646464646465
+ygttQC3Q,Giant bear 2,bear,22.193333333333335,26.193333333333335,train,0.806060606060606
+ygttQC3Q,Giant bear 2,bear,30.193333333333335,34.193333333333335,train,0.8330808080808081
+ygttQC3Q,Giant bear 2,bear,34.193333333333335,38.193333333333335,train,0.8305555555555556
+zG6ZedHW,Reverse bear press,bear,23.733333333333334,27.733333333333334,test,0.8113636363636364
+zG6ZedHW,Reverse bear press,bear,27.733333333333334,31.733333333333334,test,0.8037878787878788
+zG6ZedHW,Reverse bear press,bear,31.733333333333334,35.733333333333334,test,0.8075757575757576
+zG6ZedHW,Reverse bear press,bear,35.733333333333334,39.733333333333334,test,0.7797979797979798
+zG6ZedHW,Reverse bear press,bear,39.733333333333334,43.733333333333334,test,0.7356060606060606
+zG6ZedHW,Reverse bear press,bear,51.733333333333334,55.733333333333334,test,0.748989898989899
+zG6ZedHW,Reverse bear press,bear,55.733333333333334,59.733333333333334,test,0.8212121212121212
+zG6ZedHW,Reverse bear press,bear,59.733333333333334,63.733333333333334,test,0.9954545454545455
+zG6ZedHW,Reverse bear press,bear,63.733333333333334,67.73333333333333,test,0.8315656565656566
+zG6ZedHW,Reverse bear press,bear,67.73333333333333,71.73333333333333,test,0.8181818181818182
+zG6ZedHW,Reverse bear press,bear,71.73333333333333,75.73333333333333,test,0.819949494949495
+zG6ZedHW,Reverse bear press,bear,75.73333333333333,79.73333333333333,test,0.9343434343434344
+zG6ZedHW,Reverse bear press,bear,79.73333333333333,83.73333333333333,test,0.8994949494949495
+zG6ZedHW,Reverse bear press,bear,83.73333333333333,87.73333333333333,test,0.942929292929293
+zG6ZedHW,Reverse bear press,bear,87.73333333333333,91.73333333333333,test,0.9207070707070707
+zK5OT0zr,Flying mega donkey kick,quadruped kick,10.385375000000002,14.385375000000002,test,0.8563131313131314
+zK5OT0zr,Flying mega donkey kick,quadruped kick,14.385375000000002,18.385375000000003,test,0.9484848484848485
+zK5OT0zr,Flying mega donkey kick,quadruped kick,18.385375000000003,22.385375000000003,test,0.8098484848484848
+zK5OT0zr,Flying mega donkey kick,quadruped kick,22.385375000000003,26.385375000000003,test,0.923989898989899
+zK5OT0zr,Flying mega donkey kick,quadruped kick,26.385375000000003,30.385375000000003,test,0.9121212121212121
+zK5OT0zr,Flying mega donkey kick,quadruped kick,30.385375000000003,34.385375,test,0.8492424242424242
+zK5OT0zr,Flying mega donkey kick,quadruped kick,34.385375,38.385375,test,0.9613636363636363
+zci3dzvN,Elevator split squat,elevator lunge,25.266666666666666,29.266666666666666,train,0.8484848484848485
+zci3dzvN,Elevator split squat,elevator lunge,29.266666666666666,33.266666666666666,train,0.8484848484848485
+zci3dzvN,Elevator split squat,elevator lunge,33.266666666666666,37.266666666666666,train,0.8484848484848485
+zci3dzvN,Elevator split squat,elevator lunge,37.266666666666666,41.266666666666666,train,0.8484848484848485
+zci3dzvN,Elevator split squat,elevator lunge,41.266666666666666,45.266666666666666,train,0.8484848484848485
+zci3dzvN,Elevator split squat,elevator lunge,45.266666666666666,49.266666666666666,train,0.8484848484848485
+zci3dzvN,Elevator split squat,elevator lunge,49.266666666666666,53.266666666666666,train,0.8484848484848485
+zci3dzvN,Elevator split squat,elevator lunge,53.266666666666666,57.266666666666666,train,0.8484848484848485
+zci3dzvN,Elevator split squat,elevator lunge,57.266666666666666,61.266666666666666,train,0.8484848484848485
+zci3dzvN,Elevator split squat,elevator lunge,61.266666666666666,65.26666666666667,train,0.8484848484848485
+zci3dzvN,Elevator split squat,elevator lunge,65.26666666666667,69.26666666666667,train,0.8484848484848485
+zci3dzvN,Elevator split squat,elevator lunge,69.26666666666667,73.26666666666667,train,0.8484848484848485
+zci3dzvN,Elevator split squat,elevator lunge,73.26666666666667,77.26666666666667,train,0.8366161616161616
+zci3dzvN,Elevator split squat,elevator lunge,77.26666666666667,81.26666666666667,train,0.8449494949494949
+zci3dzvN,Elevator split squat,elevator lunge,81.26666666666667,85.26666666666667,train,0.8696969696969697
+zci3dzvN,Elevator split squat,elevator lunge,85.26666666666667,89.26666666666667,train,0.8265151515151515
+zci3dzvN,Elevator split squat,elevator lunge,89.26666666666667,93.26666666666667,train,0.943939393939394
+zci3dzvN,Elevator split squat,elevator lunge,93.26666666666667,97.26666666666667,train,0.9532828282828283

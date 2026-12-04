@@ -1,0 +1,68 @@
+{
+  "created_at": "2026-11-30T04:15:30.637132+00:00",
+  "input_manifest": "data/processed/experiments/selected_groups_v2_inputs",
+  "selection": {
+    "processed_counts": {
+      "quadruped kick": 14,
+      "bear": 157,
+      "abdominal crunch": 11,
+      "elevator lunge": 15,
+      "plank to pike": 10,
+      "side plank": 18,
+      "skating": 3
+    },
+    "eligible_categories": [
+      "abdominal crunch",
+      "bear",
+      "elevator lunge",
+      "quadruped kick",
+      "side plank"
+    ],
+    "usable_video_counts": {
+      "abdominal crunch": 10,
+      "bear": 20,
+      "elevator lunge": 15,
+      "quadruped kick": 14,
+      "side plank": 18
+    },
+    "bear_preference_names": [
+      "Bear",
+      "Bear 2",
+      "Bear heavy",
+      "Bear press",
+      "Bear press heavy",
+      "Bear pulse",
+      "Bear pulse heavy",
+      "Bear pulse and push",
+      "Bear push extended",
+      "Extended bear",
+      "Extended bear press",
+      "Reverse bear",
+      "Reverse bear 2",
+      "Reverse bear heavy",
+      "Reverse bear press",
+      "Reverse bear press heavy",
+      "Reverse bear pulse",
+      "Reverse bear pulse heavy",
+      "Giant bear",
+      "Giant bear 2"
+    ],
+    "bear_selection": "Explicit name-based selection, not visual review. No kicks, twists, pikes or combination names.",
+    "excluded": [
+      {
+        "video_id": "asc5T4RD",
+        "name": "Abdominal crunch",
+        "group": "abdominal crunch",
+        "reason": "No clip with >=60% observed body coordinates"
+      }
+    ],
+    "trim": "Whole video if <30 s, otherwise central 60%; full native extraction unchanged.",
+    "clips": 729
+  },
+  "epochs_max": 40,
+  "selection_threshold": "strictly more than 10 processed videos before clip-coverage filtering",
+  "source_hashes": {
+    "tools/pose/train_group_cnn_lstm.py": "2b90266443e92f98c7039ccf73e8abb488475f76a54259c2dbedf110ffeffe4f",
+    "tools/pose/prepare_group_sequences.py": "c51164fe115b4a9d9fcda4f761d12d6ee57ccd3094b890b9f05e4c11eea88af2"
+  }
+}

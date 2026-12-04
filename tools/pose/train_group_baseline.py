@@ -68,7 +68,11 @@ def main():
     for path in paths:
         s = json.loads(path.read_text())
         row = catalog.get(s["video_id"])
-        group = resolve_group(row["group"]) if row else None
+        group = (
+            resolve_group(row["group"])
+            if row and row.get("ignore", "0") != "1"
+            else None
+        )
         if group is None:
             continue
         with np.load(path.parent / "sequence.npz", allow_pickle=False) as d:
